@@ -1,0 +1,1984 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "verify_file": "OddPartHooksQuZangConjectureFails/Verify.lean",
+  "declarations_verified": 7,
+  "axioms_stdout_sha256": "109dcf501b2925b60f165b6112842ca57b1865896898079a38a531013bb7d838",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "OddPartHooksQuZangConjectureFails.Spec",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "OddPartHooksQuZangConjectureFails.Spec",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 100,
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+      "snippet": "b k n < b (k + 1) n ↔ (k + 3 ≤ n ∧ (n - k) % 2 = 1 ∧ n - k ≤ cmax k)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 49,
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.cells",
+      "snippet": "(fun i => (List.range' 1 (l.getD (i - 1) 0)).map (fun j => (i, j)))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "OddPartHooksQuZangConjectureFails.Spec",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 35,
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.gen",
+      "snippet": "(fun a => (gen f (n + 1 - a) a).map (a :: ·))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 44,
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.hook",
+      "snippet": "def hook (l : List Nat) (i j : Nat) : Nat := (l.getD (i - 1) 0 - j) + (conj l j - i) + 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "OddPartHooksQuZangConjectureFails.Spec",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 68,
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.line",
+      "snippet": "theorem line (k : Nat) (hk : 3 ≤ k) : b k (k + 3) = 5 ∧ b (k + 1) (k + 3) = (k + 3) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": null,
+  "fidelity_evidence_sha256": "c0644ee8d2144552a0d2521201ad26a232c4b9b88a3ba839d20b23a401421fb4",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "OddPartHooksQuZangConjectureFails.Spec.witness": "And (Eq (OddPartHooksQuZangConjectureFails.Spec.b 10 13) 5) (Eq (OddPartHooksQuZangConjectureFails.Spec.b 11 13) 6)",
+      "OddPartHooksQuZangConjectureFails.Spec.line": "∀ (k : Nat),   instLENat.le 3 k →     And (Eq (OddPartHooksQuZangConjectureFails.Spec.b k (instHAdd.hAdd k 3)) 5)       (Eq (OddPartHooksQuZangConjectureFails.Spec.b (instHAdd.hAdd k 1) (instHAdd.hAdd k 3))         (instHDiv.hDiv (instHAdd.hAdd k 3) 2))",
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": "∀ (k : Nat),   Eq (instHMod.hMod k 2) 0 →     instLENat.le 10 k →       instLTNat.lt (OddPartHooksQuZangConjectureFails.Spec.b k (instHAdd.hAdd k 3))         (OddPartHooksQuZangConjectureFails.Spec.b (instHAdd.hAdd k 1) (instHAdd.hAdd k 3))",
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": "Not OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": "∀ (k n : Nat),   Eq (instHMod.hMod k 2) 0 →     instLENat.le 8 k →       Ne n (instHAdd.hAdd k 1) →         instLTNat.lt (OddPartHooksQuZangConjectureFails.Spec.b k n)             (OddPartHooksQuZangConjectureFails.Spec.b (instHAdd.hAdd k 1) n) →           instLENat.le 13 n",
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": "∀ (n : Nat),   Ne n 9 → instLENat.le (OddPartHooksQuZangConjectureFails.Spec.b 9 n) (OddPartHooksQuZangConjectureFails.Spec.b 8 n)",
+      "OddPartHooksQuZangConjectureFails.Spec.bands": "∀ (k n : Nat),   Eq (instHMod.hMod k 2) 0 →     instLENat.le 8 k →       instLENat.le k 60 →         Ne n (instHAdd.hAdd k 1) →           Iff             (instLTNat.lt (OddPartHooksQuZangConjectureFails.Spec.b k n)               (OddPartHooksQuZangConjectureFails.Spec.b (instHAdd.hAdd k 1) n))             (And (instLENat.le (instHAdd.hAdd k 3) n)               (And (Eq (instHMod.hMod (instHSub.hSub n k) 2) 1)                 (instLENat.le (instHSub.hSub n k) (OddPartHooksQuZangConjectureFails.Spec.cmax k))))"
+    },
+    "trusted_definition_surface": [
+      "OddPartHooksQuZangConjectureFails.Spec.Conjecture17 (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.b (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.cells (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.cmax (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.cmax.match_1 (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.conj (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.gen (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.gen._f (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.gen.match_1 (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.hook (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.hooks (OddPartHooksQuZangConjectureFails.SpecDefs)",
+      "OddPartHooksQuZangConjectureFails.Spec.oddParts (OddPartHooksQuZangConjectureFails.SpecDefs)"
+    ],
+    "custom_definition_count": 12,
+    "spec_comparator_checked": 19,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "OddPartHooksQuZangConjectureFails.Spec",
+    "statements": {
+      "OddPartHooksQuZangConjectureFails.Spec.witness": "OddPartHooksQuZangConjectureFails.Spec.b 10 13 = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.b 11 13 = 6",
+      "OddPartHooksQuZangConjectureFails.Spec.line": "∀ (k : Nat), 3 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) = (k + 3) / 2",
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": "∀ (k : Nat), k % 2 = 0 → 10 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3)",
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": "¬OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": "∀ (k n : Nat), k % 2 = 0 → 8 ≤ k → n ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n → 13 ≤ n",
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": "∀ (n : Nat), n ≠ 9 → OddPartHooksQuZangConjectureFails.Spec.b 9 n ≤ OddPartHooksQuZangConjectureFails.Spec.b 8 n",
+      "OddPartHooksQuZangConjectureFails.Spec.bands": "∀ (k n : Nat), k % 2 = 0 → 8 ≤ k → k ≤ 60 → n ≠ k + 1 → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 3 ≤ n ∧ (n - k) % 2 = 1 ∧ n - k ≤ OddPartHooksQuZangConjectureFails.Spec.cmax k)"
+    },
+    "statement_sha256": {
+      "OddPartHooksQuZangConjectureFails.Spec.witness": "4c8d1da3611956c1660ead4c21af72210a77d456249c5de367711b8e9a1812e7",
+      "OddPartHooksQuZangConjectureFails.Spec.line": "370b98a6040c9bb7438f463436d67119c653da16f959f1c4e7e7016ed041fdaf",
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": "f01b0b62712ac3a293efc46d79888163cb38ab234b162b947b80c58edbf1c521",
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": "9a3d31f854d28a7797e45c36e37889227f3f932f71b583f039df09f7eec17338",
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": "378b377caeeb34c6f352d00faaadd54cf672ee2e2c74c0ed87f5347e9b52ca8f",
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": "8aaa1ea4bd83bcd0121cf6002f4265d9982cd4097b0194feb090173080e0483b",
+      "OddPartHooksQuZangConjectureFails.Spec.bands": "ffef79a7a4f2464cded03fd54b10b0fb4e08f00826b612c5ff7cb79803e25df1"
+    },
+    "binders": {
+      "OddPartHooksQuZangConjectureFails.Spec.witness": 0,
+      "OddPartHooksQuZangConjectureFails.Spec.line": 2,
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": 3,
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": 0,
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": 6,
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": 2,
+      "OddPartHooksQuZangConjectureFails.Spec.bands": 6
+    },
+    "nonvacuity": {
+      "OddPartHooksQuZangConjectureFails.Spec.witness": "True",
+      "OddPartHooksQuZangConjectureFails.Spec.line": "∃ (k : Nat), ∃ (hk : 3 ≤ k), True",
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": "∃ (k : Nat), ∃ (he : k % 2 = 0), ∃ (hk : 10 ≤ k), True",
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": "True",
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": "∃ (k : Nat), ∃ (n : Nat), ∃ (he : k % 2 = 0), ∃ (hk : 8 ≤ k), ∃ (hn : n ≠ k + 1), ∃ (hfail : OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n), True",
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": "∃ (n : Nat), ∃ (hn : n ≠ 9), True",
+      "OddPartHooksQuZangConjectureFails.Spec.bands": "∃ (k : Nat), ∃ (n : Nat), ∃ (he : k % 2 = 0), ∃ (hk₁ : 8 ≤ k), ∃ (hk₂ : k ≤ 60), ∃ (hn : n ≠ k + 1), True"
+    },
+    "witnesses": {
+      "OddPartHooksQuZangConjectureFails.Spec.bands": [
+        "OddPartHooksQuZangConjectureFails.Sanity.bands_nonvacuous"
+      ],
+      "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false": [],
+      "OddPartHooksQuZangConjectureFails.Spec.fails_at_line": [
+        "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_nonvacuous"
+      ],
+      "OddPartHooksQuZangConjectureFails.Spec.k_eight": [
+        "OddPartHooksQuZangConjectureFails.Sanity.k_eight_nonvacuous"
+      ],
+      "OddPartHooksQuZangConjectureFails.Spec.least_failure": [
+        "OddPartHooksQuZangConjectureFails.Sanity.least_failure_nonvacuous"
+      ],
+      "OddPartHooksQuZangConjectureFails.Spec.line": [
+        "OddPartHooksQuZangConjectureFails.Sanity.line_nonvacuous"
+      ],
+      "OddPartHooksQuZangConjectureFails.Spec.witness": []
+    },
+    "surface": [
+      "OddPartHooksQuZangConjectureFails.Spec.b",
+      "OddPartHooksQuZangConjectureFails.Spec.oddParts",
+      "OddPartHooksQuZangConjectureFails.Spec.gen",
+      "OddPartHooksQuZangConjectureFails.Spec.hooks",
+      "OddPartHooksQuZangConjectureFails.Spec.cells",
+      "OddPartHooksQuZangConjectureFails.Spec.hook",
+      "OddPartHooksQuZangConjectureFails.Spec.conj",
+      "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+      "OddPartHooksQuZangConjectureFails.Spec.cmax"
+    ],
+    "footguns": [
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.cells",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.hook",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "OddPartHooksQuZangConjectureFails.Spec",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OddPartHooksQuZangConjectureFails.Spec.line",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (_he : k % 2 = 0), ∃ (_hk : 10 ≤ k), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.oddParts"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.oddParts_five",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.oddParts 5 = [[1, 1, 1, 1, 1], [3, 1, 1], [5]]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.bands_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (n : Nat), ∃ (_he : k % 2 = 0), ∃ (_hk₁ : 8 ≤ k), ∃ (_hk₂ : k ≤ 60), ∃ (_hn : n ≠ k + 1), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.hook"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.hook_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.hook [5, 3, 1] 1 1 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.Conjecture17"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.conjecture17_refuted_neg",
+        "statement": "¬OddPartHooksQuZangConjectureFails.Spec.Conjecture17"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.hooks"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.hooks_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.hooks [3, 1] = [4, 2, 1, 1]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.least_instance",
+        "statement": "([8, 10, 12].all fun (k : Nat) => (List.range 13).all fun (n : Nat) => n == k + 1 || decide (OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ≤ OddPartHooksQuZangConjectureFails.Spec.b k n)) = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.gen"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.gen_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.gen 3 3 3 = [[1, 1, 1], [3]]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.cells"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.cells_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.cells [3, 1] = [(1, 1), (1, 2), (1, 3), (2, 1)]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.cmax"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.cmax_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.cmax 10 = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.cmax 60 = 129"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.k_eight_nonvacuous",
+        "statement": "∃ (n : Nat), ∃ (_hn : n ≠ 9), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.b_ten_small",
+        "statement": "List.map (OddPartHooksQuZangConjectureFails.Spec.b 10) (List.range' 10 4) = [5, 2, 6, 5]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.oddParts"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.oddParts_length",
+        "statement": "List.map (fun (n : Nat) => (OddPartHooksQuZangConjectureFails.Spec.oddParts n).length) (List.range 14) = [1, 1, 1, 2, 2, 3, 4, 5, 6, 8, 10, 12, 15, 18]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.conj"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.conj_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.conj [5, 3, 1] 2 = 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.conjecture17_not_vacuous_pos",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17 → OddPartHooksQuZangConjectureFails.Spec.b 11 13 ≤ OddPartHooksQuZangConjectureFails.Spec.b 10 13"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.gen"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.gen_neg",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.gen 3 3 1 ≠ [[1, 1, 1], [3]]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.k_eight_instance",
+        "statement": "((List.range 16).all fun (n : Nat) => n == 9 || decide (OddPartHooksQuZangConjectureFails.Spec.b 9 n ≤ OddPartHooksQuZangConjectureFails.Spec.b 8 n)) = true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.least_failure_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (n : Nat), ∃ (_he : k % 2 = 0), ∃ (_hk : 8 ≤ k), ∃ (_hn : n ≠ k + 1), ∃ (_hfail : OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.line_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (_hk : 3 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.hooks"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.hooks_neg",
+        "statement": "¬3 ∈ OddPartHooksQuZangConjectureFails.Spec.hooks [3, 1]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.hook"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.hook_neg",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.hook [5, 3, 1] 1 1 ≠ 6"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Sanity.bMutant",
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.mutant_rejected",
+        "statement": "OddPartHooksQuZangConjectureFails.Sanity.bMutant 10 13 ≠ OddPartHooksQuZangConjectureFails.Spec.b 10 13 ∨ OddPartHooksQuZangConjectureFails.Sanity.bMutant 11 13 ≠ OddPartHooksQuZangConjectureFails.Spec.b 11 13"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.k_ten_band_instance",
+        "statement": "List.filter (fun (n : Nat) => decide (OddPartHooksQuZangConjectureFails.Spec.b 10 n < OddPartHooksQuZangConjectureFails.Spec.b 11 n)) (List.range 16) = [11, 13, 15]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.witness_instance",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.b 10 13 = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.b 11 13 = 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.conj"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.conj_neg",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.conj [5, 3, 1] 2 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.cells"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.cells_neg",
+        "statement": "¬(2, 2) ∈ OddPartHooksQuZangConjectureFails.Spec.cells [3, 1]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.cmax"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.cmax_neg",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.cmax 8 ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.oddParts"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.oddParts_neg",
+        "statement": "¬[4, 1] ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts 5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.line_instance",
+        "statement": "((List.range' 3 7).all fun (k : Nat) => OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) == 5 && OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) == (k + 3) / 2) = true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.b_eleven_small",
+        "statement": "List.map (OddPartHooksQuZangConjectureFails.Spec.b 11) (List.range' 11 3) = [6, 1, 6]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddPartHooksQuZangConjectureFails.Spec.b"
+        ],
+        "name": "OddPartHooksQuZangConjectureFails.Sanity.b_neg",
+        "statement": "OddPartHooksQuZangConjectureFails.Spec.b 10 13 ≠ 6"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "1798ce908f8145b4c53ec8e154123c4e535753df917612de1b523f310e3695f5"
+  },
+  "target": "OddPartHooksQuZangConjectureFails",
+  "spec_file": "OddPartHooksQuZangConjectureFails/Spec.lean",
+  "blind_spec_file": null,
+  "sanity_file": "OddPartHooksQuZangConjectureFails/Sanity.lean",
+  "source_doc": "/Users/tyler/labs/e2e-v1/.wts/lean-factory-odd-part-hooks/pods/odd-part-hooks-qu-zang-conjecture-fails/theoretician/report.md",
+  "source_files": 30,
+  "sources_sha256": "43be365ef231e368ea700f84bdedd8508f75137e500377c8b89c9a9605d5da1c",
+  "per_file_sha256": {
+    "OddPartHooksQuZangConjectureFails.lean": "599778a6841b9b0653b7c44097d7ece5dad6252e3bf9f416cc16bb2dbdc59a4a",
+    "OddPartHooksQuZangConjectureFails/Basic.lean": "217e9d415b22928392ca6452717026de395f7179a3765f4be1d6ce01fd00ab0d",
+    "OddPartHooksQuZangConjectureFails/Cert30.lean": "59bf66405a9f2778e9c58972210feeb1c9fd8f3cebd5d1073b77840a84adf792",
+    "OddPartHooksQuZangConjectureFails/Cert32.lean": "3f6bf823bc4bc98e2b3a3ff72626dc2212c639e6cbca1dc1ecce804d054a308c",
+    "OddPartHooksQuZangConjectureFails/Cert34.lean": "37f6be6f438b3d7bb1e2a15ecb2c39a0135e71fc466998f7b187a76576108cde",
+    "OddPartHooksQuZangConjectureFails/Cert36.lean": "eb1c8381a26faedd282468c76a399caed77af81127c17cc2d025b47c71c8653c",
+    "OddPartHooksQuZangConjectureFails/Cert38.lean": "eed51610a0dd825d7ca37ccb4ba806215f08f39f36582ba5990a778793ee032d",
+    "OddPartHooksQuZangConjectureFails/Cert40.lean": "292b5368278749d9085893081463dd83f428414693318595b9c7bfa20a24fa8c",
+    "OddPartHooksQuZangConjectureFails/Cert42.lean": "9cbea35ab656509c009afaec841983c288e559a5a0ea5ef26648a2a7a1bf1a4e",
+    "OddPartHooksQuZangConjectureFails/Cert44.lean": "ac58246cc5367a5367c3ca0cdfb44a814481259d26a30541cf9e5b3286310d74",
+    "OddPartHooksQuZangConjectureFails/Cert46.lean": "1ce991f4285f43385b27c0332dcd88a2a3e9825a45a7ef044a2ea09153f936b3",
+    "OddPartHooksQuZangConjectureFails/Cert48.lean": "9b6ec186424641c9c47c024399ad22bc6767d22dbccaaf4fa52fc2958eaacf14",
+    "OddPartHooksQuZangConjectureFails/Cert50.lean": "7e515a61e23c3c5e2aaf33201032f74126550f845b9aa78ffb8cd4355a6307ef",
+    "OddPartHooksQuZangConjectureFails/Cert52.lean": "8f1ce149d0bb901271564ef1668a70f084bd0400974db44b8fa025dcb58ccf17",
+    "OddPartHooksQuZangConjectureFails/Cert54.lean": "ec9b8ff98d9da2d79ff67fefd1e078daba3a475a5ca504611a1be38e9624fe35",
+    "OddPartHooksQuZangConjectureFails/Cert56.lean": "6b4310f32dcb331e3ef5c0685be786a1d6e253f44d3660f967b7dae5b5e6cd08",
+    "OddPartHooksQuZangConjectureFails/Cert58.lean": "82284f71dcecc2751353c476229b295eee4e2c103044f17dfb0fc280f35ec851",
+    "OddPartHooksQuZangConjectureFails/Cert60.lean": "91dffb79d35dcf14ec00afda3d716fd5882070d075a267ca138f83da44d34863",
+    "OddPartHooksQuZangConjectureFails/CertEngine.lean": "9648bde66fdf0c3e1e188691c31a5a019e33f0372604ca74a8d419a0b9a8b1af",
+    "OddPartHooksQuZangConjectureFails/Certs1.lean": "2d36aa29f03703af99fb32cf7553e66932ad5934da98d82f4dc357819bc38c3f",
+    "OddPartHooksQuZangConjectureFails/Certs2.lean": "38bb0b783cddebeb085367bf8135fd6b8452f4c8a0b274272a99608720e94b13",
+    "OddPartHooksQuZangConjectureFails/Core.lean": "0611dd9c918fa8cfbaf11487398f65ec63a6cf140f2ab20b9889036cffebaac2",
+    "OddPartHooksQuZangConjectureFails/Defs.lean": "81fc8439c790d023f4034721957d2b1998571ae728e977ce37bc13fbafe0c19e",
+    "OddPartHooksQuZangConjectureFails/ListOps.lean": "015c508e9281b5f714f7d9b6c06e905c8e6c8e5ee519dd2bb1855362544377ed",
+    "OddPartHooksQuZangConjectureFails/Sanity.lean": "d026d1d5aaf3637409947ed409adfc0a3135d5ae47b297cc829eea5b40bb8aeb",
+    "OddPartHooksQuZangConjectureFails/Series.lean": "d0d9d79fd7289afba7a17cd9be3cb7d1602bc476225018ff40157d584c974645",
+    "OddPartHooksQuZangConjectureFails/Spec.lean": "35b33a582a64478ba9ba2f4ff164fb8ca826bbafb1452fba243601eccc0e15e3",
+    "OddPartHooksQuZangConjectureFails/SpecDefs.lean": "107f22eea018fb77fe1f1047ece36babae0a28c2863869b409090fa0d7f355b5",
+    "OddPartHooksQuZangConjectureFails/SpecExport.lean": "16b10bd066556838a369a8df277893d6fbe7f11fcaaeb9bc0eaf3d2c03656d56",
+    "OddPartHooksQuZangConjectureFails/Verify.lean": "e15e994787be9908ea777c952c903f19b531725ee995b208b1671076b06c5b7d"
+  },
+  "per_file_code_signatures": {
+    "OddPartHooksQuZangConjectureFails.lean": {
+      "code_sha256": "39d2b09af4fd9dc811900943fc2970bd2f8d40fd86b6238e4da831ccfe7615ee",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Basic.lean": {
+      "code_sha256": "94599a1c69e85f4d4972f8dced5a00941285c5f31ba8f6f818dafb553d383efe",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert30.lean": {
+      "code_sha256": "cbbf9a454813f85393bad4185d94b6c7ac8b28128f4e0b07cb8b52b95c5dc3f8",
+      "code_lines": 60,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert32.lean": {
+      "code_sha256": "7fdebdf692b81c29bafd76708fe085b33dda734c872254fd2ac8e3ce682e3dd2",
+      "code_lines": 326,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert34.lean": {
+      "code_sha256": "b6b424947191e52ae81ebac7065d4894bd112e09acb9f8820a71b4f626858034",
+      "code_lines": 394,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert36.lean": {
+      "code_sha256": "5e810536eae307a825e2e4d56a824b43c7a566b92ff6a72236f1869df8c72212",
+      "code_lines": 477,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert38.lean": {
+      "code_sha256": "62a779de7a320a919749b3fc7f0f13d2f3351f1afe0f45e5a6b613faee53524a",
+      "code_lines": 516,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert40.lean": {
+      "code_sha256": "f3eeb0c90c0e86a4000048f26b577d153bb1ad3747054be55f7630452cd5a7a1",
+      "code_lines": 654,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert42.lean": {
+      "code_sha256": "2b28023fc1bde43943f6e4f1e428eee3b4e2d04ebae7e504b07b0673a7a287f6",
+      "code_lines": 757,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert44.lean": {
+      "code_sha256": "016a31625c8b3d1b5d15124b2284bcc46ce5749ab294b7e15122f70e687b33ea",
+      "code_lines": 814,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert46.lean": {
+      "code_sha256": "e677a22300f9aeff07012ee92edb61880f37f87a3dd5e384c9358b414d6fab00",
+      "code_lines": 1130,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert48.lean": {
+      "code_sha256": "36034bfa8eb23566a4b837405ae635bd0bbe81e19abac50cacf088919938305c",
+      "code_lines": 1446,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert50.lean": {
+      "code_sha256": "04f9289c6b01e4d754d5d9bbd2649eeabf0b31b1a5d26e6c13140f8d82fd24fa",
+      "code_lines": 1694,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert52.lean": {
+      "code_sha256": "a6e7ad3f1550de51a46361d46868c3ffc78d238874a488c5de5421fa9f736253",
+      "code_lines": 1958,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert54.lean": {
+      "code_sha256": "1d3cac51507f68c846b7f12bb2c5053debd7adc282ab888e4d8ccb40f0ca6097",
+      "code_lines": 2181,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert56.lean": {
+      "code_sha256": "025385866ed9f41560a3e2d40ba0de76b92f4a056f3f26ffc31f340a3827bd89",
+      "code_lines": 2488,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert58.lean": {
+      "code_sha256": "369321b9d907186ce8ac91743ad97d3b8990c840ea36480d282cf219eb2e6950",
+      "code_lines": 3021,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Cert60.lean": {
+      "code_sha256": "efdf96598c906faa61edec3a8c2dc201dbca429f8b89b13d460af5d72fd5bea3",
+      "code_lines": 3307,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/CertEngine.lean": {
+      "code_sha256": "73be006bf4ccec730f1a63c4b8c75d7c58f7ab7cd06b80dee7abe87f0b33354f",
+      "code_lines": 3250,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "mod_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          275,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          458,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          538,
+          false,
+          "mod_doc"
+        ],
+        [
+          538,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          644,
+          false,
+          "decl_doc"
+        ],
+        [
+          739,
+          false,
+          "decl_doc"
+        ],
+        [
+          778,
+          false,
+          "decl_doc"
+        ],
+        [
+          791,
+          false,
+          "decl_doc"
+        ],
+        [
+          800,
+          false,
+          "decl_doc"
+        ],
+        [
+          810,
+          false,
+          "decl_doc"
+        ],
+        [
+          814,
+          false,
+          "decl_doc"
+        ],
+        [
+          822,
+          false,
+          "decl_doc"
+        ],
+        [
+          829,
+          false,
+          "decl_doc"
+        ],
+        [
+          832,
+          false,
+          "decl_doc"
+        ],
+        [
+          893,
+          false,
+          "mod_doc"
+        ],
+        [
+          1233,
+          false,
+          "mod_doc"
+        ],
+        [
+          1237,
+          false,
+          "decl_doc"
+        ],
+        [
+          1838,
+          false,
+          "mod_doc"
+        ],
+        [
+          1838,
+          false,
+          "decl_doc"
+        ],
+        [
+          1852,
+          false,
+          "decl_doc"
+        ],
+        [
+          1981,
+          false,
+          "decl_doc"
+        ],
+        [
+          1989,
+          false,
+          "decl_doc"
+        ],
+        [
+          2119,
+          false,
+          "decl_doc"
+        ],
+        [
+          2133,
+          false,
+          "decl_doc"
+        ],
+        [
+          2362,
+          false,
+          "decl_doc"
+        ],
+        [
+          2452,
+          false,
+          "decl_doc"
+        ],
+        [
+          2791,
+          false,
+          "decl_doc"
+        ],
+        [
+          2796,
+          false,
+          "decl_doc"
+        ],
+        [
+          2846,
+          false,
+          "decl_doc"
+        ],
+        [
+          3209,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Certs1.lean": {
+      "code_sha256": "ab0f14f9065642ba85cb7d60408bfdabafc9ace17c2b9af0595adb22c30348aa",
+      "code_lines": 254,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Certs2.lean": {
+      "code_sha256": "df4ef6dd080b37a3a065d40aa5f1b36a536f9595d8db34300648bd3a86312c3d",
+      "code_lines": 193,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Core.lean": {
+      "code_sha256": "09f560f716b8007f3c936784007d9bc8e427f3bfb2f921045f8aadab20737aa0",
+      "code_lines": 953,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "mod_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "mod_doc"
+        ],
+        [
+          337,
+          false,
+          "mod_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          706,
+          false,
+          "decl_doc"
+        ],
+        [
+          916,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Defs.lean": {
+      "code_sha256": "81d2b013dbba0095dbe7e67fb1bb9ddb9aeaa43365fddbf0350ce473b97132d5",
+      "code_lines": 29,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/ListOps.lean": {
+      "code_sha256": "23fb30354f15621df433f6a3d63654fc3189c01c2888f31203847ae00288a49e",
+      "code_lines": 2113,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          351,
+          false,
+          "mod_doc"
+        ],
+        [
+          447,
+          false,
+          "mod_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          498,
+          false,
+          "decl_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          549,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          721,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ],
+        [
+          737,
+          false,
+          "decl_doc"
+        ],
+        [
+          749,
+          false,
+          "decl_doc"
+        ],
+        [
+          771,
+          false,
+          "decl_doc"
+        ],
+        [
+          800,
+          false,
+          "decl_doc"
+        ],
+        [
+          804,
+          false,
+          "decl_doc"
+        ],
+        [
+          1361,
+          false,
+          "decl_doc"
+        ],
+        [
+          1385,
+          false,
+          "decl_doc"
+        ],
+        [
+          1403,
+          false,
+          "decl_doc"
+        ],
+        [
+          1625,
+          false,
+          "decl_doc"
+        ],
+        [
+          1683,
+          false,
+          "mod_doc"
+        ],
+        [
+          1754,
+          false,
+          "decl_doc"
+        ],
+        [
+          1861,
+          false,
+          "decl_doc"
+        ],
+        [
+          1934,
+          false,
+          "decl_doc"
+        ],
+        [
+          1959,
+          false,
+          "decl_doc"
+        ],
+        [
+          1984,
+          false,
+          "decl_doc"
+        ],
+        [
+          2010,
+          false,
+          "decl_doc"
+        ],
+        [
+          2071,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Sanity.lean": {
+      "code_sha256": "854d8647377e95dfa31254209e8210a4a46b4e403955ff97a85518a2ce87bd62",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Series.lean": {
+      "code_sha256": "e8a78656a66cdf2f17ce0d597e6b0b7f8caff6a2de221d3ea655c0e9dce42ae1",
+      "code_lines": 1943,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          360,
+          false,
+          "mod_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ],
+        [
+          788,
+          false,
+          "mod_doc"
+        ],
+        [
+          788,
+          false,
+          "decl_doc"
+        ],
+        [
+          898,
+          false,
+          "decl_doc"
+        ],
+        [
+          978,
+          false,
+          "decl_doc"
+        ],
+        [
+          1091,
+          false,
+          "decl_doc"
+        ],
+        [
+          1100,
+          false,
+          "decl_doc"
+        ],
+        [
+          1130,
+          false,
+          "decl_doc"
+        ],
+        [
+          1240,
+          false,
+          "mod_doc"
+        ],
+        [
+          1240,
+          false,
+          "decl_doc"
+        ],
+        [
+          1248,
+          false,
+          "decl_doc"
+        ],
+        [
+          1251,
+          false,
+          "decl_doc"
+        ],
+        [
+          1252,
+          false,
+          "decl_doc"
+        ],
+        [
+          1253,
+          false,
+          "decl_doc"
+        ],
+        [
+          1289,
+          false,
+          "decl_doc"
+        ],
+        [
+          1355,
+          false,
+          "decl_doc"
+        ],
+        [
+          1520,
+          false,
+          "decl_doc"
+        ],
+        [
+          1542,
+          false,
+          "decl_doc"
+        ],
+        [
+          1796,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Spec.lean": {
+      "code_sha256": "8845600bc4e69d1bd3d762f67b9fd230dfa12a918be30ab61102a2e809ea92b9",
+      "code_lines": 42,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/SpecDefs.lean": {
+      "code_sha256": "ca889ca7c3fe63201effd5f75d809b6341c62ff907068eadb24a7a6dbd30fc5e",
+      "code_lines": 25,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/SpecExport.lean": {
+      "code_sha256": "9adff2c9db9de54a240e7673a541ee6a7d86fdad196ffdeeca92122a973e01cd",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddPartHooksQuZangConjectureFails/Verify.lean": {
+      "code_sha256": "aa531d73ad46002cc12e80f4fd8dbef6ea5fcb6f9227f0be5bfb4eadb6bd0f21",
+      "code_lines": 9,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "031ee1cae9fa22fbe732fdc69043ff55e7abdcda8a917bdbf4b49a80464d840a",
+    "lakefile.toml": "f4cfe891c6a35a3978a24979ec29fe55bf37eafa3a31d723410ee1a4183e5d84"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": false,
+  "audit": null,
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Spec.lean",
+    "theorems": [
+      "OddPartHooksQuZangConjectureFails.Sanity.gen_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.gen_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.oddParts_length",
+      "OddPartHooksQuZangConjectureFails.Sanity.oddParts_five",
+      "OddPartHooksQuZangConjectureFails.Sanity.oddParts_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.conj_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.conj_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.hook_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.hook_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.cells_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.cells_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.hooks_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.hooks_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.b_ten_small",
+      "OddPartHooksQuZangConjectureFails.Sanity.b_eleven_small",
+      "OddPartHooksQuZangConjectureFails.Sanity.b_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.cmax_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.cmax_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.conjecture17_not_vacuous_pos",
+      "OddPartHooksQuZangConjectureFails.Sanity.conjecture17_refuted_neg",
+      "OddPartHooksQuZangConjectureFails.Sanity.mutant_rejected",
+      "OddPartHooksQuZangConjectureFails.Sanity.witness_instance",
+      "OddPartHooksQuZangConjectureFails.Sanity.line_instance",
+      "OddPartHooksQuZangConjectureFails.Sanity.least_instance",
+      "OddPartHooksQuZangConjectureFails.Sanity.k_eight_instance",
+      "OddPartHooksQuZangConjectureFails.Sanity.k_ten_band_instance",
+      "OddPartHooksQuZangConjectureFails.Sanity.line_nonvacuous",
+      "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_nonvacuous",
+      "OddPartHooksQuZangConjectureFails.Sanity.least_failure_nonvacuous",
+      "OddPartHooksQuZangConjectureFails.Sanity.k_eight_nonvacuous",
+      "OddPartHooksQuZangConjectureFails.Sanity.bands_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 19,
+    "negative_tests": 7,
+    "errors": []
+  },
+  "blind_spec": null
+}

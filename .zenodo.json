@@ -1,0 +1,98 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings",
+  "description": "Pure-kernel Lean 4 + Mathlib formalization (77 compared theorems; 10 of 13 main results unconditional in the kernel; zero sorry, zero native_decide, standard axioms only) refuting Qu-Zang Conjecture 1.7 on odd-part partition hooks: least witness b(10,13) = 5 < 6 = b(11,13), infinite failure line n = k+3 for even k >= 10, exact failure bands for even 8 <= k <= 60, fixed-complement decomposition through OEIS A090868, the near-band parity law for even k >= 20 (conditional in Lean on 644 externally checked endpoint signs), the finite odd-k classification for 3 <= k <= 13 (combining Lean deductions with external certificates and Dong-Ji log-concavity), and the written odd-k crossing asymptotic with compared algebraic lemmas. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jnt.2025.08.016",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2501.13753",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jnt.2024.05.001",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2404.07485",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jcta.2026.106176",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2311.15013",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jnt.2024.01.002",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2303.05243",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jmaa.2025.129599",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2501.10916",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s40687-023-00402-1",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2303.16512",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.2307/1968802",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://combinatorialpress.com/um/vol67/",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

@@ -1,0 +1,297 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
+  description: "Let b(k,n) count cells of hook length k over all partitions of n into odd parts. Qu and Zang conjectured b(k,n) >= b(k+1,n) for every even k >= 8 and n != k+1 (Conjecture 1.7). This fails for every even k >= 10: b(k,k+3) = 5 and b(k+1,k+3) = ⌊(k+3)/2⌋ for every k >= 3, with least failure b(10,13) = 5 < 6 = b(11,13). The conjecture holds at k = 8, and for even 10 <= k <= 60 the failures are exactly n = k+c with c odd and 3 <= c <= c_max(k), giving 31 failures in Qu and Zang's checked range. Companions give a fixed-complement decomposition of b(H,H+c) through OEIS A090868, a parity law for k < n <= 2k at even k >= 20, exact negative sets for odd 3 <= k <= 13, and the crossing asymptotic N^*(k) ∼ (π^2/12)k^3(k+1) for odd k. In Lean 4, 10 of 13 main results are kernel-checked unconditionally; the rest use written proofs, exact computation, and cited asymptotics. Companion page and archive: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05A17", "11P82", "68V15"]
+
+sources:
+  - title: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+    type: paper
+    location: "https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper states and proves in writing all main results, companion theorems, and the full ordered-field crossing root approximation lemma (Lemma 16, covering Fk_quadratic, crossing_main, Fk_half_pos, Fk_slope, Fk_y2, Fk_y2_small, root_near_y2, and nstar_coeff at their exact compared domains). Paywalled He-Liu (J. Number Theory 278, 2026, doi:10.1016/j.jnt.2025.04.020) is [to check] full text unread, publisher abstract checked (confirming non-strict b_{2,4}(n) >= b_{2,3}(n) for n >= 82), distinct from the companion strict-inequality and exact negative-set result with external checks. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Inequalities and asymptotics for hook numbers in restricted partitions"
+    authors:
+      - "W. Craig"
+      - "M. L. Dawsey"
+      - "G.-N. Han"
+    id: "doi:10.1016/j.jcta.2026.106176"
+    type: paper
+    location: "https://arxiv.org/abs/2311.15013"
+    relationship: adapts
+    note: "Original source of the restricted-partition hook generating function adapted in Series.lean and Spec.b_eq_conv_ratio and the leading residue connected to Spec.laurent_Da (Theorems 2.1, 2.2, 5.6)."
+  - title: "On the hook length biases of the 2- and 3-regular partitions"
+    authors:
+      - "W. Qu"
+      - "W. J. T. Zang"
+    id: "doi:10.1016/j.jnt.2025.08.016"
+    type: paper
+    location: "https://arxiv.org/abs/2501.13753"
+    relationship: adapts
+    note: "Proposes Conjecture 1.7 (even k >= 8) refuted by this package, restates the Craig-Dawsey-Han generating function as Theorem 3.1, derives the odd-index residue difference in Eq. (3.8) matched by Spec.laurent_Da, and proves Theorem 1.4 (odd k >= 3)."
+  - title: "Hook length biases in ordinary and t-regular partitions"
+    authors:
+      - "G. Singh"
+      - "R. Barman"
+    id: "doi:10.1016/j.jnt.2024.05.001"
+    type: paper
+    location: "https://arxiv.org/abs/2404.07485"
+    relationship: independently-proves
+    note: "Theorem 1.7 proves the diagonals b(H, H) = floor((H+1)/2) and b(H, H+1) in {1, 2}, which are the c = 0 and c = 1 specializations of Spec.compB; also poses Conjecture 1.6."
+  - title: "Inequalities and asymptotics for hook lengths in l-regular partitions and l-distinct partitions"
+    authors:
+      - "E. Kim"
+    id: "doi:10.1016/j.jmaa.2025.129599"
+    type: paper
+    location: "https://arxiv.org/abs/2501.10916"
+    relationship: independently-proves
+    note: "Section 1 unnumbered remark notes eventual nonnegativity b(k, n) >= b(k+1, n) for each fixed even k; Spec.bands independently proves this eventual nonnegativity (with exact finite exception sets) strictly for the finite range even 8 <= k <= 60 (no proof is supplied here for arbitrary even k > 60)."
+  - title: "Higher order Turan inequalities for the distinct partition function"
+    authors:
+      - "J. J. W. Dong"
+      - "K. Q. Ji"
+    id: "doi:10.1016/j.jnt.2024.01.002"
+    type: paper
+    location: "https://arxiv.org/abs/2303.05243"
+    relationship: background
+    note: "Proves log-concavity q(n)^2 >= q(n-1)q(n+1) for n >= 33 (Section 5, taken as an explicit hypothesis in Spec.compC_tail_neg and Spec.compC_neg_set) and quantitative Bessel asymptotics (Theorems 1.2-1.3)."
+  - title: "Hook length biases and general linear partition inequalities"
+    authors:
+      - "C. Ballantine"
+      - "H. Burson"
+      - "W. Craig"
+      - "A. Folsom"
+      - "B. Wen"
+    id: "doi:10.1007/s40687-023-00402-1"
+    type: paper
+    location: "https://arxiv.org/abs/2303.16512"
+    relationship: background
+    note: "Initiates hook-length bias comparisons between odd-part and distinct-part partitions and poses the Section 7.1 question on varying hook length with n."
+  - title: "Identities for the total number of parts in partitions of integers"
+    authors:
+      - "A. Knopfmacher"
+      - "N. Robbins"
+    id: "https://combinatorialpress.com/um/vol67/"
+    type: paper
+    location: "https://combinatorialpress.com/um/vol67/"
+    relationship: independently-proves
+    note: "Utilitas Mathematica 67 (2005), 9-18 (Introduction, p. 1 of preprint): derives the divisor-count convolution s(n) = sum_{i=1}^{n} d(i) p(n - i) for total parts in unrestricted partitions, matched by Spec.Tcount_eq_sum_tau (used in the divisor-cutoff lemma; no claims are made regarding other results of the paper or priority)."
+  - title: "On an elementary proof of some asymptotic formulas in the theory of partitions"
+    authors:
+      - "P. Erdos"
+    id: "doi:10.2307/1968802"
+    type: paper
+    location: "https://www.renyi.hu/~p_erdos/1942-02.pdf"
+    relationship: independently-proves
+    note: "Annals of Mathematics 43 (1942), no. 3, 437-450 (p. 437, Eq. (2)): states and proves by multiplicity counting the divisor-sum convolution n p(n) = sum_{j=1}^{n} sigma(j) p(n - j), matched by Spec.mul_pcount_eq_sum_sigma (used in the divisor-cutoff lemma; no claims are made regarding other results of the paper or priority)."
+  - title: "OEIS A090868: Number of partitions of n such that the set of odd parts has only one element"
+    authors:
+      - "V. Jovovic"
+    id: "https://oeis.org/A090868"
+    type: other
+    location: "https://oeis.org/A090868"
+    relationship: background
+    note: "Sequence matching the first-column count C(c) (Spec.Ccount) for c >= 1."
+
+related_formalizations: []
+
+status:
+  scope: "Pure-kernel Lean 4 + Mathlib formalization of 77 compared theorems (10 of 13 main results unconditional in the kernel; Theorem 11 conditional on 644 externally checked endpoint signs for 20 <= c <= 663; Theorem 12 deductions conditional on external certificates, prefix, and Dong-Ji log-concavity; Theorem 13 algebraic identities; zero sorry, zero native_decide, standard axioms only)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Spec.laurent_De and Spec.laurent_Df are proved as algebraic differences of laurentE and laurentF for all k >= 1, while the companion paper identifies laurentE and laurentF with the Laurent coefficients of R_H for H >= 3 (not at H = 1). All ordered-field crossing lemmas (Spec.Fk_quadratic through Spec.crossing_main) match Lemma 16 of the companion paper at their exact stated domains."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated review)"
+  notes: "Checked via OddPartHooksQuZangConjectureFails/Verify.lean (77 compared declarations, zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "OddPartHooksQuZangConjectureFails.Spec"
+  theorems:
+    - name: "witness"
+      informal: "Explicit counterexample witness: b(10, 13) = 5 and b(11, 13) = 6, so D(10, 13) = -1 < 0."
+    - name: "line"
+      informal: "For every k >= 3, b(k, k + 3) = 5 and b(k + 1, k + 3) = floor((k + 3)/2)."
+    - name: "fails_at_line"
+      informal: "For every even k >= 10, b(k, k + 3) < b(k + 1, k + 3)."
+    - name: "conjecture17_false"
+      informal: "Qu-Zang Conjecture 1.7 is false: there exist even k >= 8 and n != k + 1 with b(k, n) < b(k + 1, n)."
+    - name: "least_failure"
+      informal: "For every even k >= 8 and every n >= 0 with n != k + 1, if b(k, n) < b(k + 1, n) then n >= 13."
+    - name: "k_eight"
+      informal: "Conjecture 1.7 holds at k = 8: for every n >= 0 with n != 9, b(9, n) <= b(8, n)."
+    - name: "bands"
+      informal: "For every even 8 <= k <= 60 and every n >= 0 with n != k + 1, b(k, n) < b(k + 1, n) iff n = k + c with c odd and 3 <= c <= cmax(k)."
+    - name: "outside_corner"
+      informal: "Outside-Cell Lemma (a): for l in OddPart(n) with corner cell (1, 1), the complement n - h(1, 1) equals cornerRest l = sum_{r>=2}(lambda_r - 1) and is even."
+    - name: "outside_first_row"
+      informal: "Outside-Cell Lemma (b): for l in OddPart(n) and first-row cell (1, j) with j >= 2, the complement n - h(1, j) equals rowRest l j."
+    - name: "outside_first_col"
+      informal: "Outside-Cell Lemma (c): for l in OddPart(n) and first-column cell (i, 1) with i >= 2, the complement n - h(i, 1) equals colRest l i."
+    - name: "outside_interior"
+      informal: "Outside-Cell Lemma (d): for l in OddPart(n) and interior cell (i, j) with i, j >= 2, the complement satisfies n - h(i, j) >= h(i, j) + 2 and n - h(i, j) >= 4."
+    - name: "fails_at_line_iff"
+      informal: "For every k >= 3, b(k, k + 3) < b(k + 1, k + 3) if and only if k >= 9."
+    - name: "least_failure_unique"
+      informal: "If k >= 8 is even, 13 != k + 1, and b(k, 13) < b(k + 1, 13), then k = 10."
+    - name: "tau_sigma_tail"
+      informal: "Divisor bound tail: for every j >= 64, 8 * tau(j) <= sigma(j)."
+    - name: "tau_sigma_head"
+      informal: "Divisor excess head: sum_{j=1}^{63} max(8 * tau(j) - sigma(j), 0) = 199."
+    - name: "pcount_mono"
+      informal: "Monotonicity of the partition function: if s1 <= s2 then p(s1) <= p(s2)."
+    - name: "Tcount_eq_sum_tau"
+      informal: "Total-parts divisor convolution: for every s >= 0, T(s) = sum_{j=1}^{s} tau(j) p(s - j)."
+    - name: "mul_pcount_eq_sum_sigma"
+      informal: "Euler recurrence identity: for every s >= 0, s * p(s) = sum_{j=1}^{s} sigma(j) p(s - j)."
+    - name: "eight_T_le"
+      informal: "Divisor cutoff (a): for every s >= 0, 8 * T(s) <= (s + 199) * p(s)."
+    - name: "five_T_lt"
+      informal: "Divisor cutoff (b): for every s >= 332, 5 * T(s) < s * p(s)."
+    - name: "Ccount_odd_le"
+      informal: "First-column odd-index bound: for every s >= 0, C(2s + 1) <= p(s) + 2 * T(s)."
+    - name: "Plin_even"
+      informal: "Closed form of Plin for even H: for every even H >= 0 and natural c >= 0 (with s = floor(c / 2)), Plin(H, c) = p(s) * (H / 2) - T(s) - F(s)."
+    - name: "Plin_odd"
+      informal: "Closed form of Plin for odd H: for every odd H >= 1 and natural c >= 0 (with s = floor(c / 2)), Plin(H, c) = p(s) * ((H + 1) / 2) - 2 * T(s) + F(s)."
+    - name: "Ccol_eq_Ccount"
+      informal: "Generating-function identification: for every c >= 0, Ccol(c) = Ccount(c) (matching OEIS A090868 for c >= 1)."
+    - name: "compB"
+      informal: "Fixed-complement decomposition: for every c >= 0 and H >= max(c, 1), b(H, H + c) = [c even] Plin(H, c) + R_{H mod 2}(c) + C(c)."
+    - name: "compB_sharp"
+      informal: "Sharpness at H = c - 1: for every c >= 2, b(c - 1, 2c - 1) = ([c even] Plin(c - 1, c) + R_{(c-1) mod 2}(c) + C(c)) + (1 if c even else -1)."
+    - name: "compB_odd_parity"
+      informal: "Parity constancy for odd complements: for every odd c >= 1 and H >= c, b(H + 2, H + 2 + c) = b(H, H + c)."
+    - name: "compB_even_affine"
+      informal: "Affine growth for even complements: for every even c >= 0 and H >= max(c, 1), b(H + 2, H + 2 + c) = b(H, H + c) + p(c / 2)."
+    - name: "Rrow_one_le_zero"
+      informal: "First-row parity dominance: for every natural c >= 0, R_1(c) <= R_0(c + 1)."
+    - name: "Rrow_odd_excess_le"
+      informal: "First-row odd-excess bound: for every s >= 0, R_0(2s + 1) - R_1(2s) <= p(s) + T(s)."
+    - name: "compD_odd_endpoint"
+      informal: "Near-band odd-complement endpoint for large c: for every s >= 332, b(2s + 2, 4s + 3) < b(2s + 3, 4s + 3)."
+    - name: "compD_even_endpoint"
+      informal: "Near-band even-complement endpoint for large c: for every s >= 332, b(2s + 1, 4s) <= b(2s, 4s)."
+    - name: "compD_odd_step"
+      informal: "Odd-complement step monotonicity: for arbitrary natural k >= c and odd c >= 1, D(k + 2, k + 2 + c) = D(k, k + c) - p(floor(c / 2))."
+    - name: "compD_even_step"
+      informal: "Even-complement step monotonicity: for arbitrary natural k >= c and even c >= 2, D(k + 2, k + 2 + c) = D(k, k + c) + p(c / 2)."
+    - name: "compD_of_endpoints"
+      informal: "Near-band parity law (conditional on endpoint predicate): for even k >= 20 and 1 <= c <= k, if CompDEndpointAt c holds then b(k, k + c) < b(k + 1, k + c) iff c is odd."
+    - name: "compD_even_of_endpoints"
+      informal: "Even-complement near-band nonnegativity: for even k >= 2 and even c with 2 <= c <= k, if CompDEndpointAt c holds then b(k + 1, k + c) <= b(k, k + c)."
+    - name: "compD_diag_of_endpoints"
+      informal: "Diagonal failure bound: for every even k >= 20, if CompDEndpointAt (k - 1) holds then b(k, 2k - 1) < b(k + 1, 2k - 1)."
+    - name: "qodd_pos"
+      informal: "Positivity of odd-part partition counts: for every n >= 0, q(n) > 0."
+    - name: "qodd_ratio_mono"
+      informal: "Ratio monotonicity from bounded log-concavity: for j + 32 <= m <= n, if q(r - 1)*q(r + 1) <= q(r)^2 for all 33 <= r < n, then q(m - j)*q(n) <= q(n - j)*q(m)."
+    - name: "compC_tail_neg"
+      informal: "Odd-k tail negativity: for k >= 1, J + 32 <= M <= n, strict ratio floor C*q(M) < qWindow M J, log-concavity on 33 <= r < n, and hook margin 2k(k+1)D(k,n) <= C*q(n) - Q_1(n), we have b(k, n) < b(k + 1, n)."
+    - name: "compC_neg_set"
+      informal: "Odd-k complete negative-set union: let S(m) := (k + 1 <= m <= k + c0 and m - k is odd) or Nstar <= m; for k >= 1, J + 32 <= M, Nstar <= M, strict ratio floor C*q(M) < qWindow M J, bounded log-concavity q(r - 1)*q(r + 1) <= q(r)^2 for 33 <= r < n, majorant 2k(k + 1)D(k, n) <= C*q(n) - Q_1(n) when M <= n, and exact prefix classification (b(k, m) < b(k + 1, m) iff S(m)) for all m < M, we have b(k, n) < b(k + 1, n) iff S(n)."
+    - name: "nonneg_of_bdiff_cert"
+      informal: "Backward-difference nonnegativity induction: for h >= 1, order d >= 0, starting index B with h <= B, nonnegativity on [0, B), intermediate backward-difference nonnegativity on [B - h, B) for 1 <= t < d, and universal d-fold tail nonnegativity for all n >= B, we have f(n) >= 0 for all n >= 0."
+    - name: "pArr_eq"
+      informal: "Lean recurrence correctness (p): for every M >= 0 and s <= M, the Lean transcription pArr M s equals the enumerative partition count pcount s (implemented in C in the external checker)."
+    - name: "altArr_eq"
+      informal: "Lean recurrence correctness (alternating count on the diagonal): for every s >= 0, the Lean transcription altArr s s equals p(s) - 2*(T(s) - 2*F(s)) = sum_{nu |- s} (-1)^{len(nu)}."
+    - name: "oArr_eq"
+      informal: "Lean recurrence correctness (odd-length count): for every s >= 0, the Lean transcription oArr s equals T(s) - 2*F(s), the count of partitions of s with an odd number of parts."
+    - name: "lArr_eq"
+      informal: "Lean recurrence correctness (total parts): for every s >= 0, the Lean transcription lArr s equals the enumerative Tcount s."
+    - name: "cArr_eq"
+      informal: "Lean recurrence correctness (first column): for every c >= 0, the Lean transcription cArr c equals the enumerative Ccount c."
+    - name: "rArr_eq"
+      informal: "Lean recurrence correctness (first row): for every eps <= 1 and c >= 0, the Lean transcription rArr eps c equals the enumerative Rrow eps c."
+    - name: "img01_eq"
+      informal: "Lean recurrence hook-count evaluation: for every c >= 0 and H >= max(c, 1), the Lean recurrence transcription img01 H c equals the enumerative b(H, H + c) (the external checker implements the corresponding recurrence in C)."
+    - name: "endpointCheck_iff"
+      informal: "Lean endpoint test equivalence: for every natural c >= 0, the Boolean Lean recurrence test endpointCheck c = true holds if and only if CompDEndpointAt c holds."
+    - name: "compD_endpoint_le19"
+      informal: "Kernel verification of small complements: for every natural c with 0 <= c <= 19, CompDEndpointAt c holds unconditionally in the Lean kernel (leaving only 20 <= c <= 663 external)."
+    - name: "b_eq_conv_ratio"
+      informal: "Marked-row convolution identity (adapting Craig-Dawsey-Han / Qu-Zang Theorem 3.1): for every H >= 1 and n >= 0, b(H, n) = [q^n] (P * R_H)."
+    - name: "qodd_eq_conv_qBig"
+      informal: "Factorization of odd-part generating function: for every n >= 0, q(n) = [q^n] ((P / T) * T) via qBig and tFive."
+    - name: "conv_qBig_Gmaj"
+      informal: "Majorant convolution identity: for every k >= 1, C, and n >= 0, [q^n] ((P / T) * Gmaj k C) = C * q(n) - Q_1(n) - 2k(k + 1) D(k, n)."
+    - name: "compC_maj_of_Gmaj"
+      informal: "Hook margin from G >= 0: for k >= 1, C, and n >= 0, if Gmaj k C m >= 0 for all m <= n, then 2k(k + 1) D(k, n) <= C * q(n) - Q_1(n)."
+    - name: "beta_sum"
+      informal: "Alternating binomial Beta-integral identity: for all h, d >= 0, sum_{r=0}^{d} (-1)^r binom(h+d, d) binom(d, r) / (h + 1 + r) = 1 / (h + d + 1)."
+    - name: "alt_binom_pow"
+      informal: "Alternating binomial power vanishing: for all j < d, sum_{r=0}^{d} (-1)^r binom(d, r) r^j = 0."
+    - name: "grid_collapse"
+      informal: "Even-grid reference-arm collapse: for every H >= 1, arm a, and n >= 0, replacing the odd grid by the even grid collapses the arm series to Q^{h'}/(1 - Q^{h'})."
+    - name: "laurent_Da"
+      informal: "Leading Laurent residue difference: for every k >= 1, laurentA k - laurentA (k + 1) = (-1)^k / (2k(k + 1)) (matching the residue D_a of R_k - R_{k+1} and Craig-Dawsey-Han / Qu-Zang Eq. (3.8))."
+    - name: "laurent_De"
+      informal: "Algebraic constant-term difference: for every k >= 1, laurentE k - laurentE (k + 1) = 1/2 - D_a/2 (equals the constant Laurent coefficient D_e of R_k - R_{k+1} for H >= 3 by the written expansion; not at H = 1)."
+    - name: "laurent_Df"
+      informal: "Algebraic linear-term difference: for every k >= 1, laurentF k - laurentF (k + 1) = -k/4 - (3 + (-1)^k)/24 - D_a/12 (equals the linear Laurent coefficient D_f of R_k - R_{k+1} for H >= 3 by the written expansion; not at H = 1)."
+    - name: "Fk_quadratic"
+      informal: "Quadratic form of F_k(y) over any ordered field: for k > 0, c, and y != 0, k(k+1)y * F_k(y) = -(k(k+1)y^2 - (k(k+1) - c)y + (k/2 + 1/6))."
+    - name: "Fk_half_pos"
+      informal: "Lower-endpoint positivity over any ordered field: for k >= 3 and 0 <= c <= 1, F_k(1/2) > 0."
+    - name: "Fk_slope"
+      informal: "Uniform negative slope bound over any ordered field: for k >= 4 and 1/2 <= y <= y', F_k(y') - F_k(y) <= -(1/2)(y' - y)."
+    - name: "Fk_y2"
+      informal: "Exact two-term residual polynomial identity over any ordered field: explicit algebraic formula 144 k^3 K y_2 F_k(y_2) = -((36 - 72c)k^2 + (132c - 11)k + (144c^2 - 24c + 1)) at y_2(k, c) = 1 - 1/(2k) + (1/12 - c)/k^2 for k >= 2 and 0 <= c <= 1."
+    - name: "Fk_y2_small"
+      informal: "Uniform residual bound over any ordered field: for k >= 5 and 0 <= c <= 1, |F_k(y_2(k, c))| <= 1/k^3."
+    - name: "root_near_y2"
+      informal: "Root proximity over any ordered field: for k >= 5, 0 <= c <= 1, and y_0 >= 1/2 with F_k(y_0) = 0, |y_0 - y_2(k, c)| <= 2/k^3."
+    - name: "nstar_coeff"
+      informal: "Exact square expansion of y_2(k, c) over any ordered field: for k > 0, expands ((k + 1)/k) * y_2(k, c)^2 through order k^{-5} with k^{-2} coefficient -(7/12 + 2c) (the actual root y_0 agrees through order k^{-2} via root_near_y2, yielding -(7/12 + 6/pi^2)k^{-2} at c = 3/pi^2)."
+    - name: "crossing_main"
+      informal: "Main algebraic crossing identity (sign s = -1) over any ordered field: for k > 0, c, and y != 0, 2(D_a(Ky + 1/2 + c) + D_e + D_f/(Ky)) = F_k(y) + 1/(12 K^2 y) (applied to positive odd integers k)."
+    - name: "Gser_five"
+      informal: "Specialization identity: Gser 5 = Gmaj (identifying the general u-factor majorant series at u = 5 with the step-315 certificate series G = T V_k)."
+    - name: "tail_decomp"
+      informal: "General backward-difference decomposition: for u >= 1, h >= 1 divisible by every odd part 1, 3, ..., 2u - 1, natural k >= 0, C >= 0, and n >= 0, decomposes bdiffIter h (u - 1) (Gser u k C) n as the coefficient [x^n] C * B_{u,h}(x)/(1 - x^h) (which becomes h-periodic past the degree cutoff) plus a finite sum of residual-period components."
+    - name: "tail_residue"
+      informal: "Per-residue periodic-plus-linear representation: for u >= 1, h >= 1 divisible by 1, 3, ..., 2u - 1, natural k >= 0, C >= 0, B >= u*h + tailNumDeg k, and arbitrary natural i, j >= 0, expresses tailScale h k * bdiffIter h (u - 1) (Gser u k C) (B + i + h*j) as a periodic part evaluated at B + i plus j * tailSlope."
+    - name: "htail_of_tail_checks"
+      informal: "Finite residue checks imply universal tail nonnegativity: for u >= 1, h >= 1 divisible by 1, 3, ..., 2u - 1, natural k >= 0, C >= 0, and B >= u*h + tailNumDeg k, if tailSlope = 0 and the periodic minimum sum is >= 0 for every 0 <= i < h, then bdiffIter h (u - 1) (Gser u k C) n >= 0 for every n >= B."
+    - name: "Gser_nonneg_of_tail_checks"
+      informal: "End-to-end G >= 0 from finite certificate checks: under the hypotheses of htail_of_tail_checks (including natural k >= 0), Gser >= 0 on [0, B), and intermediate backward-difference nonnegativity on [B - h, B) for 1 <= t < u - 1, we have Gser u k C n >= 0 for every n >= 0."
+    - name: "compC_maj_of_tail_checks"
+      informal: "End-to-end hook margin from finite certificate checks: for u >= 1, h >= 1 divisible by every positive odd part through 2u - 1, k >= 1, C >= 0, B >= u*h + tailNumDeg k, and n >= 0, the finite residue checks (tailSlope = 0 and tailMin >= 0 for 0 <= i < h), boundary-block backward-difference nonnegativity on [B - h, B) for 1 <= t < u - 1, and prefix nonnegativity on [0, B) imply 2k(k + 1) D(k, n) <= C * q(n) - Q_1(n) (applied at u = 5, h = 315)."
+    - name: "tail_decomp_Gmaj"
+      informal: "Step-315 decomposition for Gmaj: for every natural k >= 0, C >= 0, and n >= 0, decomposes bdiffIter 315 4 (Gmaj k C) n as the coefficient [x^n] C * B_{5,315}(x)/(1 - x^315) (eventually 315-periodic past the degree cutoff) plus a finite sum of residual-period components."
+    - name: "tail_residue_Gmaj"
+      informal: "Step-315 per-residue representation for Gmaj: for natural k >= 0, C >= 0, B >= 5*315 + tailNumDeg k, and arbitrary natural i, j >= 0, expresses tailScale 315 k * bdiffIter 315 4 (Gmaj k C) (B + i + 315*j) as a periodic part evaluated at B + i plus j * tailSlope."

@@ -1,0 +1,17 @@
+{
+  "packet_sha256": "fe3a4988a5d98f9756bdc6cd06d4dc1a57b99b76e42978bd1e9d8e1bd213a45d",
+  "backtranslation_sha256": "b927766b73f0bb747b3821624e7698050d2407c0c53434176225393e88d3999f",
+  "family": "gemini",
+  "model": "gemini-4-neon-xhigh",
+  "effort": "xhigh",
+  "session_id": "1ed20803-05f4-44aa-8009-19a1afddd62c",
+  "started": "2026-11-30T12:45:35-0700",
+  "finished": "2026-11-30T12:49:47-0700",
+  "exit": 0,
+  "blindness_violations": 0,
+  "counts": {
+    "theorems": 77,
+    "definitions": 88
+  },
+  "brief_sha256": "4cbe40ad1e06fd35054488bf98d0b02bab927ee4c3108087ed428e1ad3e0ab44"
+}

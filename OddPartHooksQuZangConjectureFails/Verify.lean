@@ -1,0 +1,86 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+import OddPartHooksQuZangConjectureFails
+
+#print axioms OddPartHooksQuZangConjectureFails.Spec.witness
+#print axioms OddPartHooksQuZangConjectureFails.Spec.line
+#print axioms OddPartHooksQuZangConjectureFails.Spec.fails_at_line
+#print axioms OddPartHooksQuZangConjectureFails.Spec.conjecture17_false
+#print axioms OddPartHooksQuZangConjectureFails.Spec.least_failure
+#print axioms OddPartHooksQuZangConjectureFails.Spec.k_eight
+#print axioms OddPartHooksQuZangConjectureFails.Spec.bands
+#print axioms OddPartHooksQuZangConjectureFails.Spec.outside_corner
+#print axioms OddPartHooksQuZangConjectureFails.Spec.outside_first_row
+#print axioms OddPartHooksQuZangConjectureFails.Spec.outside_first_col
+#print axioms OddPartHooksQuZangConjectureFails.Spec.outside_interior
+#print axioms OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff
+#print axioms OddPartHooksQuZangConjectureFails.Spec.least_failure_unique
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head
+#print axioms OddPartHooksQuZangConjectureFails.Spec.pcount_mono
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau
+#print axioms OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma
+#print axioms OddPartHooksQuZangConjectureFails.Spec.eight_T_le
+#print axioms OddPartHooksQuZangConjectureFails.Spec.five_T_lt
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Plin_even
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Plin_odd
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compB
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compB_sharp
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compB_even_affine
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_odd_step
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_even_step
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints
+#print axioms OddPartHooksQuZangConjectureFails.Spec.qodd_pos
+#print axioms OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compC_neg_set
+#print axioms OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert
+#print axioms OddPartHooksQuZangConjectureFails.Spec.pArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.altArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.oArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.lArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.cArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.rArr_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.img01_eq
+#print axioms OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19
+#print axioms OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio
+#print axioms OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig
+#print axioms OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj
+#print axioms OddPartHooksQuZangConjectureFails.Spec.beta_sum
+#print axioms OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow
+#print axioms OddPartHooksQuZangConjectureFails.Spec.grid_collapse
+#print axioms OddPartHooksQuZangConjectureFails.Spec.laurent_Da
+#print axioms OddPartHooksQuZangConjectureFails.Spec.laurent_De
+#print axioms OddPartHooksQuZangConjectureFails.Spec.laurent_Df
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Fk_slope
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Fk_y2
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small
+#print axioms OddPartHooksQuZangConjectureFails.Spec.root_near_y2
+#print axioms OddPartHooksQuZangConjectureFails.Spec.nstar_coeff
+#print axioms OddPartHooksQuZangConjectureFails.Spec.crossing_main
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Gser_five
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tail_decomp
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tail_residue
+#print axioms OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks
+#print axioms OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj
+#print axioms OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj

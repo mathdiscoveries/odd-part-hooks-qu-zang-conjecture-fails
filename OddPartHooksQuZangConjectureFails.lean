@@ -1,0 +1,22 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import OddPartHooksQuZangConjectureFails.Defs
+public import OddPartHooksQuZangConjectureFails.Basic
+public import OddPartHooksQuZangConjectureFails.CompBDefs
+public import OddPartHooksQuZangConjectureFails.OutsideLemma
+public import OddPartHooksQuZangConjectureFails.CompDArith
+public import OddPartHooksQuZangConjectureFails.CompB
+public import OddPartHooksQuZangConjectureFails.CompDRow
+public import OddPartHooksQuZangConjectureFails.CompD
+public import OddPartHooksQuZangConjectureFails.SpecExport
+public import OddPartHooksQuZangConjectureFails.SpecExportCompC
+public import OddPartHooksQuZangConjectureFails.SpecExportRec
+public import OddPartHooksQuZangConjectureFails.SpecExportConv
+public import OddPartHooksQuZangConjectureFails.SpecExportGrid
+public import OddPartHooksQuZangConjectureFails.SpecExportAsymp
+public import OddPartHooksQuZangConjectureFails.SpecExportTail
