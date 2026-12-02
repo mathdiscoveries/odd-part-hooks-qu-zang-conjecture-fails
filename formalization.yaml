@@ -18,12 +18,12 @@ sources:
   - title: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+    id: "https://doi.org/10.5281/zenodo.24745020"
     type: paper
-    location: "https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+    location: "https://doi.org/10.5281/zenodo.24745020"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper states and proves in writing all main results, companion theorems, and the full ordered-field crossing root approximation lemma (Lemma 16, covering Fk_quadratic, crossing_main, Fk_half_pos, Fk_slope, Fk_y2, Fk_y2_small, root_near_y2, and nstar_coeff at their exact compared domains). Paywalled He-Liu (J. Number Theory 278, 2026, doi:10.1016/j.jnt.2025.04.020) is [to check] full text unread, publisher abstract checked (confirming non-strict b_{2,4}(n) >= b_{2,3}(n) for n >= 82), distinct from the companion strict-inequality and exact negative-set result with external checks. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper states and proves in writing all main results, companion theorems, and the full ordered-field crossing root approximation lemma (Lemma 16, covering Fk_quadratic, crossing_main, Fk_half_pos, Fk_slope, Fk_y2, Fk_y2_small, root_near_y2, and nstar_coeff at their exact compared domains). Paywalled He-Liu (J. Number Theory 278, 2026, doi:10.1016/j.jnt.2025.04.020) is [to check] full text unread, publisher abstract checked (confirming non-strict b_{2,4}(n) >= b_{2,3}(n) for n >= 82), distinct from the companion strict-inequality and exact negative-set result with external checks. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails."
   - title: "Inequalities and asymptotics for hook numbers in restricted partitions"
     authors:
       - "W. Craig"
