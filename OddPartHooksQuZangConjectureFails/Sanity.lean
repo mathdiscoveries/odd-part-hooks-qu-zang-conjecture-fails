@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import OddPartHooksQuZangConjectureFails
+import Mathlib.Tactic.Linarith
 
 /-!
 # Sanity tests for the frozen statements (`Spec.lean`)
@@ -1000,5 +1001,54 @@ theorem compC_maj_of_tail_checks_nonvacuous :
   ⟨1, 1, 1, 6, 4, 0, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel,
     by decide +kernel, by decide +kernel, by decide +kernel, fun t _ h2 => absurd h2 (by omega),
     by decide +kernel, trivial⟩
+
+/-! ## Unconditional `thm:compD` and `thm:compC-asymp`: definition tests and non-vacuity -/
+
+theorem crossingY_pos_def : Spec.crossingY 1 0 = 0 := by
+  unfold Spec.crossingY
+  simp
+
+theorem crossingY_neg_def : Spec.crossingY 1 1 ≠ 0 := by
+  unfold Spec.crossingY
+  apply ne_of_gt
+  have h1 : (0 : ℝ) < ((1 : Nat) : ℝ) := Nat.cast_pos.mpr (by decide)
+  have h12 : (0 : ℝ) < (12 : ℝ) := by linarith
+  have hpi2 : (0 : ℝ) < Real.pi ^ 2 := pow_pos Real.pi_pos 2
+  have hden : (0 : ℝ) < ((1 : Nat) : ℝ) * (((1 : Nat) : ℝ) + 1) :=
+    mul_pos h1 (by linarith)
+  exact div_pos (Real.sqrt_pos.mpr (div_pos (mul_pos h12 h1) hpi2)) hden
+
+theorem FkReal_pos_def : Spec.FkReal 5 1 < 0 := by
+  unfold Spec.FkReal
+  have h5 : (0 : ℝ) < ((5 : Nat) : ℝ) := Nat.cast_pos.mpr (by decide)
+  have hK : (0 : ℝ) < ((5 : Nat) : ℝ) * (((5 : Nat) : ℝ) + 1) :=
+    mul_pos h5 (by linarith)
+  have hnum1 : (0 : ℝ) < ((5 : Nat) : ℝ) / 2 + 1 / 6 := by linarith
+  have h1 : (0 : ℝ) < (((5 : Nat) : ℝ) / 2 + 1 / 6) / (((5 : Nat) : ℝ) * (((5 : Nat) : ℝ) + 1) * 1) :=
+    div_pos hnum1 (by linarith)
+  have h2 : (0 : ℝ) < 3 / (Real.pi ^ 2 * (((5 : Nat) : ℝ) * (((5 : Nat) : ℝ) + 1))) :=
+    div_pos (by linarith) (mul_pos (pow_pos Real.pi_pos 2) hK)
+  linarith
+
+theorem FkReal_neg_def : Spec.FkReal 5 1 ≠ 0 :=
+  ne_of_lt FkReal_pos_def
+
+theorem compD_endpoint_nonvacuous : ∃ (_c : Nat), True := ⟨0, trivial⟩
+
+theorem compD_nonvacuous :
+    ∃ (k : Nat), ∃ (c : Nat), ∃ (_he : k % 2 = 0), ∃ (_hk : 20 ≤ k), ∃ (_hc : 1 ≤ c),
+      ∃ (_hck : c ≤ k), True :=
+  ⟨20, 1, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, trivial⟩
+
+theorem compD_even_nonvacuous :
+    ∃ (k : Nat), ∃ (c : Nat), ∃ (_he : k % 2 = 0), ∃ (_hc : c % 2 = 0), ∃ (_hc2 : 2 ≤ c),
+      ∃ (_hck : c ≤ k), True :=
+  ⟨2, 2, by decide +kernel, by decide +kernel, by decide +kernel, by decide +kernel, trivial⟩
+
+theorem compD_diag_nonvacuous : ∃ (m : Nat), ∃ (_hm : 9 ≤ m), True :=
+  ⟨9, by decide +kernel, trivial⟩
+
+theorem FkReal_unique_root_nonvacuous : ∃ (k : Nat), ∃ (_hk : 5 ≤ k), True :=
+  ⟨5, by decide +kernel, trivial⟩
 
 end OddPartHooksQuZangConjectureFails.Sanity

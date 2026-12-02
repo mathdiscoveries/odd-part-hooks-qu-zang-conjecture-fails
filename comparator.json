@@ -78,7 +78,13 @@
     "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
     "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
     "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
-    "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj"
+    "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
+    "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint",
+    "OddPartHooksQuZangConjectureFails.Spec.compD",
+    "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+    "OddPartHooksQuZangConjectureFails.Spec.compD_diag",
+    "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+    "OddPartHooksQuZangConjectureFails.Spec.compC_asymp"
   ],
   "definition_names": [],
   "permitted_axioms": [

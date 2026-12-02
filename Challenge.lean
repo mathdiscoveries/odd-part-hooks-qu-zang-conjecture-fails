@@ -5,13 +5,17 @@ Authors: Tyler B. Hughes
 -/
 module
 
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+
 /-!
 # Frozen statements: Qu–Zang Conjecture 1.7 fails (note D1, core parts (i)–(iv))
 
 Frozen Spec for pod `odd-part-hooks-qu-zang-conjecture-fails`, from
 `theoretician/note-d1.md` (draft 2, commit 16eefde3), Sections 1–2, parts (i)–(iv) of the
-aligned statement. It imports nothing and is not part of the library; `Basic.lean` carries
-the same definitions, and the library's statements are compared against this file.
+aligned statement, extended through unconditional `thm:compD` and `thm:compC-asymp`.
+It imports only `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` (for `ℝ`, `Real.pi`,
+and `Real.sqrt`) and is not part of the library; `SpecDefs*.lean` carry the exact same
+definitions, and the library's statements are compared against this file.
 
 Source of the conjecture: Qu and Zang, arXiv:2501.13753v1, p. 3, and J. Number Theory 280
 (2026) 455–480, p. 458: "Conjecture 1.7. For even k ≥ 8, b2,k (n) ≥ b2,k+1 (n) for all n ≥ 0 and
@@ -1006,6 +1010,69 @@ theorem compC_maj_of_tail_checks (u h k C B n : Nat) (hu : 1 ≤ u) (hh : 1 ≤ 
     (hpre : ∀ m : Nat, m < B → 0 ≤ Gser u k C m) :
     2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤
       (C : Int) * (qodd n : Int) - (Qsum n : Int) := by
+  sorry
+
+/-! ## Unconditional Near-Band Parity Law (`thm:compD`) -/
+
+/-- Every endpoint sign of Theorem `thm:compD` holds unconditionally in the kernel. -/
+theorem compD_endpoint (c : Nat) : CompDEndpointAt c := by
+  sorry
+
+/-- **Unconditional Near-Band Parity Law (Theorem `thm:compD`).**
+For every even `k ≥ 20` and `1 ≤ c ≤ k`, `b(k, k + c) < b(k + 1, k + c)` if and only if `c` is odd. -/
+theorem compD (k c : Nat) (he : k % 2 = 0) (hk : 20 ≤ k) (hc : 1 ≤ c) (hck : c ≤ k) :
+    b k (k + c) < b (k + 1) (k + c) ↔ c % 2 = 1 := by
+  sorry
+
+/-- **Unconditional Even-Complement Dominance (Theorem `thm:compD`).**
+For every even `k` and even `2 ≤ c ≤ k`, `b(k + 1, k + c) ≤ b(k, k + c)`. -/
+theorem compD_even (k c : Nat) (he : k % 2 = 0) (hc : c % 2 = 0) (hc2 : 2 ≤ c) (hck : c ≤ k) :
+    b (k + 1) (k + c) ≤ b k (k + c) := by
+  sorry
+
+/-- **Unconditional Diagonal Failure (Theorem `thm:compD`).**
+For every `m ≥ 9` (`k = 2m + 2 ≥ 20`), `b(2m + 2, 4m + 3) < b(2m + 3, 4m + 3)`. -/
+theorem compD_diag (m : Nat) (hm : 9 ≤ m) :
+    b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3) := by
+  sorry
+
+/-! ## Unconditional Uniform Odd-`k` Crossing Asymptotic (`thm:compC-asymp`) -/
+
+/-- Normalized crossing coordinate `y_n = √(12 n / π²) / (k(k + 1))`. -/
+noncomputable def crossingY (k n : Nat) : ℝ :=
+  Real.sqrt (12 * (n : ℝ) / Real.pi ^ 2) / ((k : ℝ) * ((k : ℝ) + 1))
+
+/-- Model function `F_k(y) = 1 − y − (k/2 + 1/6)/(k(k+1)y) − 3/(π² k(k+1))` over `ℝ`. -/
+noncomputable def FkReal (k : Nat) (y : ℝ) : ℝ :=
+  1 - y - ((k : ℝ) / 2 + 1 / 6) / ((k : ℝ) * ((k : ℝ) + 1) * y) -
+    3 / (Real.pi ^ 2 * ((k : ℝ) * ((k : ℝ) + 1)))
+
+/-- For every `k ≥ 5`, `FkReal k y = 0` has a unique root `y₀ ∈ [1/2, ∞)`, and `1/2 ≤ y₀ ≤ 1`. -/
+theorem FkReal_unique_root (k : Nat) (hk : 5 ≤ k) :
+    ∃ y0 : ℝ, (1 / 2 : ℝ) ≤ y0 ∧ y0 ≤ 1 ∧ FkReal k y0 = 0 ∧
+      ∀ y : ℝ, (1 / 2 : ℝ) ≤ y → FkReal k y = 0 → y = y0 := by
+  sorry
+
+/-- **Theorem `thm:compC-asymp` (Uniform Odd-`k` Crossing Asymptotic)**: unconditional pure-kernel
+proof via saddle-point analysis of `R_k(q) - R_{k+1}(q)` and the root-localization transfer. -/
+theorem compC_asymp :
+    ∃ (k0 : Nat) (C_W C_N : ℝ), 5 ≤ k0 ∧ 0 < C_W ∧ 0 < C_N ∧
+      ∀ (k : Nat), k % 2 = 1 → k0 ≤ k →
+        ∃ (y0 : ℝ),
+          ((1 / 2 : ℝ) ≤ y0 ∧ y0 ≤ 1 ∧ FkReal k y0 = 0 ∧
+            ∀ y : ℝ, (1 / 2 : ℝ) ≤ y → FkReal k y = 0 → y = y0) ∧
+          (∀ n : Nat, (1 / 2 : ℝ) ≤ crossingY k n →
+            crossingY k n < y0 - C_W / (k : ℝ) ^ 3 → b (k + 1) n < b k n) ∧
+          (∀ n : Nat, y0 + C_W / (k : ℝ) ^ 3 < crossingY k n →
+            b k n < b (k + 1) n) ∧
+          ∃ (Nstar : Nat),
+            1 ≤ Nstar ∧
+            b (k + 1) (Nstar - 1) ≤ b k (Nstar - 1) ∧
+            (∀ n : Nat, Nstar ≤ n → b k n < b (k + 1) n) ∧
+            crossingY k (Nstar - 1) ≤ y0 + C_W / (k : ℝ) ^ 3 ∧
+            y0 - C_W / (k : ℝ) ^ 3 ≤ crossingY k Nstar ∧
+            |(Nstar : ℝ) / ((Real.pi ^ 2 / 12) * (k : ℝ) ^ 3 * ((k : ℝ) + 1)) -
+              (1 - (7 / 12 + 6 / Real.pi ^ 2) / (k : ℝ) ^ 2)| ≤ C_N / (k : ℝ) ^ 3 := by
   sorry
 
 end OddPartHooksQuZangConjectureFails.Spec

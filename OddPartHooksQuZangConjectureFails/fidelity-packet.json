@@ -3,32 +3,32 @@
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
-      "type": "Nat → Nat",
-      "value": "fun (c : Nat) =>\n  (List.map\n      (fun (a : Nat) =>\n        (List.map\n            (fun (u : Nat) =>\n              (List.filter (fun (U : List Nat) => U.all fun (x : Nat) => x % 2 == 1 && decide (a + 1 ≤ x))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts u)).length *\n                (List.filter (fun (V : List Nat) => V.all fun (x : Nat) => x % 2 == 0 && decide (x ≤ a))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts (c - u))).length)\n            (List.range' (a + 1) (c - a))).sum)\n      (List.filter (fun (a : Nat) => a % 2 == 0) (List.range c))).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (c : ℕ) =>\n  (List.map\n      (fun (a : ℕ) =>\n        (List.map\n            (fun (u : ℕ) =>\n              (List.filter (fun (U : List ℕ) => U.all fun (x : ℕ) => x % 2 == 1 && decide (a + 1 ≤ x))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts u)).length *\n                (List.filter (fun (V : List ℕ) => V.all fun (x : ℕ) => x % 2 == 0 && decide (x ≤ a))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts (c - u))).length)\n            (List.range' (a + 1) (c - a))).sum)\n      (List.filter (fun (a : ℕ) => a % 2 == 0) (List.range c))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Ccount",
-      "type": "Nat → Nat",
-      "value": "fun (c : Nat) =>\n  (List.filter OddPartHooksQuZangConjectureFails.Spec.oneOddSize\n      (OddPartHooksQuZangConjectureFails.Spec.allParts c)).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (c : ℕ) =>\n  (List.filter OddPartHooksQuZangConjectureFails.Spec.oneOddSize\n      (OddPartHooksQuZangConjectureFails.Spec.allParts c)).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt",
-      "type": "Nat → Prop",
-      "value": "fun (c : Nat) =>\n  if c ≤ 19 then\n    if c % 2 = 1 then\n      OddPartHooksQuZangConjectureFails.Spec.b 20 (20 + c) < OddPartHooksQuZangConjectureFails.Spec.b 21 (20 + c)\n    else\n      if 2 ≤ c then\n        OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b c (c + c)\n      else True\n  else\n    if c ≤ 663 then\n      if c % 2 = 1 then\n        OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + 1 + c) <\n          OddPartHooksQuZangConjectureFails.Spec.b (c + 2) (c + 1 + c)\n      else OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b c (c + c)\n    else True"
+      "type": "ℕ → Prop",
+      "value": "fun (c : ℕ) =>\n  if c ≤ 19 then\n    if c % 2 = 1 then\n      OddPartHooksQuZangConjectureFails.Spec.b 20 (20 + c) < OddPartHooksQuZangConjectureFails.Spec.b 21 (20 + c)\n    else\n      if 2 ≤ c then\n        OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b c (c + c)\n      else True\n  else\n    if c ≤ 663 then\n      if c % 2 = 1 then\n        OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + 1 + c) <\n          OddPartHooksQuZangConjectureFails.Spec.b (c + 2) (c + 1 + c)\n      else OddPartHooksQuZangConjectureFails.Spec.b (c + 1) (c + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b c (c + c)\n    else True"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
       "type": "Prop",
-      "value": "∀ (k n : Nat),\n  k % 2 = 0 →\n    8 ≤ k →\n      n ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ≤ OddPartHooksQuZangConjectureFails.Spec.b k n"
+      "value": "∀ (k n : ℕ),\n  k % 2 = 0 →\n    8 ≤ k →\n      n ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ≤ OddPartHooksQuZangConjectureFails.Spec.b k n"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Fcount",
-      "type": "Nat → Nat",
-      "value": "fun (s : Nat) => (List.map (fun (ν : List Nat) => ν.length / 2) (OddPartHooksQuZangConjectureFails.Spec.allParts s)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (s : ℕ) => (List.map (fun (ν : List ℕ) => ν.length / 2) (OddPartHooksQuZangConjectureFails.Spec.allParts s)).sum"
     },
     {
       "kind": "def",
@@ -37,60 +37,79 @@
       "value": "fun {α : Type} [Lean.Grind.Field α] (k c y : α) => 1 - y - (k / 2 + 1 / 6) / (k * (k + 1) * y) - c / (k * (k + 1))"
     },
     {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "OddPartHooksQuZangConjectureFails.Spec.FkReal.eq_1",
+          "statement": "∀ (k : ℕ) (y : ℝ), OddPartHooksQuZangConjectureFails.Spec.FkReal k y = 1 - y - ((↑k : ℝ) / 2 + 1 / 6) / ((↑k : ℝ) * ((↑k : ℝ) + 1) * y) - 3 / (Real.pi ^ 2 * ((↑k : ℝ) * ((↑k : ℝ) + 1)))"
+        }
+      ],
+      "kind": "def",
+      "name": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
+      "type": "ℕ → ℝ → ℝ",
+      "value": "fun (k : ℕ) (y : ℝ) => 1 - y - (↑k / 2 + 1 / 6) / (↑k * (↑k + 1) * y) - 3 / (Real.pi ^ 2 * (↑k * (↑k + 1)))",
+      "value_typed": "fun (k : ℕ) (y : ℝ) =>\n  1 - y - ((↑k : ℝ) / 2 + 1 / 6) / ((↑k : ℝ) * ((↑k : ℝ) + 1) * y) - 3 / (Real.pi ^ 2 * ((↑k : ℝ) * ((↑k : ℝ) + 1)))"
+    },
+    {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Gmaj",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (k C n : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.conv OddPartHooksQuZangConjectureFails.Spec.tFive\n    (OddPartHooksQuZangConjectureFails.Spec.Vmaj k C) n"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (k C n : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.conv OddPartHooksQuZangConjectureFails.Spec.tFive\n    (OddPartHooksQuZangConjectureFails.Spec.Vmaj k C) n"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Gser",
-      "type": "Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u k C n : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n    (OddPartHooksQuZangConjectureFails.Spec.Vmaj k C) n"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u k C n : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n    (OddPartHooksQuZangConjectureFails.Spec.Vmaj k C) n"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Plin",
-      "type": "Nat → Nat → Int",
-      "value": "fun (H c : Nat) =>\n  (List.map (fun (ν : List Nat) => (↑H + 1 - ↑ν.length - 2 * ↑(ν.headD 0)) / 2)\n      (OddPartHooksQuZangConjectureFails.Spec.allParts (c / 2))).sum",
-      "value_typed": "fun (H c : Nat) =>\n  (List.map (fun (ν : List Nat) => ((↑H : Int) + 1 - (↑ν.length : Int) - 2 * (↑(ν.headD 0) : Int)) / 2)\n      (OddPartHooksQuZangConjectureFails.Spec.allParts (c / 2))).sum"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (H c : ℕ) =>\n  (List.map (fun (ν : List ℕ) => (↑H + 1 - ↑ν.length - 2 * ↑(ν.headD 0)) / 2)\n      (OddPartHooksQuZangConjectureFails.Spec.allParts (c / 2))).sum",
+      "value_typed": "fun (H c : ℕ) =>\n  (List.map (fun (ν : List ℕ) => ((↑H : ℤ) + 1 - (↑ν.length : ℤ) - 2 * (↑(ν.headD 0) : ℤ)) / 2)\n      (OddPartHooksQuZangConjectureFails.Spec.allParts (c / 2))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Qsum",
-      "type": "Nat → Nat",
-      "value": "fun (n : Nat) => (List.map OddPartHooksQuZangConjectureFails.Spec.qodd (List.range (n + 1))).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => (List.map OddPartHooksQuZangConjectureFails.Spec.qodd (List.range (n + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (ε c : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        (List.map\n            (fun (m : Nat) =>\n              (List.filter (fun (w : List Nat) => w.all fun (x : Nat) => x % 2 == 1 && decide (x < j))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts m)).length *\n                (List.filter\n                    (fun (e : List Nat) =>\n                      (e.all fun (x : Nat) => x % 2 == 0 && decide (j ≤ x + 1)) && (e.length + ε + j) % 2 == 0)\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts (c + 1 - j - m))).length)\n            (List.range (c + 2 - j))).sum)\n      (List.range' 2 c)).sum"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (ε c : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        (List.map\n            (fun (m : ℕ) =>\n              (List.filter (fun (w : List ℕ) => w.all fun (x : ℕ) => x % 2 == 1 && decide (x < j))\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts m)).length *\n                (List.filter\n                    (fun (e : List ℕ) =>\n                      (e.all fun (x : ℕ) => x % 2 == 0 && decide (j ≤ x + 1)) && (e.length + ε + j) % 2 == 0)\n                    (OddPartHooksQuZangConjectureFails.Spec.allParts (c + 1 - j - m))).length)\n            (List.range (c + 2 - j))).sum)\n      (List.range' 2 c)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Tcount",
-      "type": "Nat → Nat",
-      "value": "fun (s : Nat) => (List.map List.length (OddPartHooksQuZangConjectureFails.Spec.allParts s)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (s : ℕ) => (List.map List.length (OddPartHooksQuZangConjectureFails.Spec.allParts s)).sum"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.Vmaj",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (k C n : Nat) =>\n  (if n = 0 then ↑C else 0) - 1 -\n    2 * ↑k * (↑k + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.ratio k n - OddPartHooksQuZangConjectureFails.Spec.ratio (k + 1) n)",
-      "value_typed": "fun (k C n : Nat) =>\n  (if n = 0 then (↑C : Int) else 0) - 1 -\n    2 * (↑k : Int) * ((↑k : Int) + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.ratio k n - OddPartHooksQuZangConjectureFails.Spec.ratio (k + 1) n)"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (k C n : ℕ) =>\n  (if n = 0 then ↑C else 0) - 1 -\n    2 * ↑k * (↑k + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.ratio k n - OddPartHooksQuZangConjectureFails.Spec.ratio (k + 1) n)",
+      "value_typed": "fun (k C n : ℕ) =>\n  (if n = 0 then (↑C : ℤ) else 0) - 1 -\n    2 * (↑k : ℤ) * ((↑k : ℤ) + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.ratio k n - OddPartHooksQuZangConjectureFails.Spec.ratio (k + 1) n)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.allParts",
-      "type": "Nat → List (List Nat)",
-      "value": "fun (s : Nat) => OddPartHooksQuZangConjectureFails.Spec.partsGen s s s"
+      "type": "ℕ → List (List ℕ)",
+      "value": "fun (s : ℕ) => OddPartHooksQuZangConjectureFails.Spec.partsGen s s s"
     },
     {
       "equations": [
@@ -100,157 +119,176 @@
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.altArr.eq_2",
-          "statement": "∀ (m : Nat), OddPartHooksQuZangConjectureFails.Spec.altArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divXNeg (m + 1) (OddPartHooksQuZangConjectureFails.Spec.altArr m)"
+          "statement": "∀ (m : ℕ), OddPartHooksQuZangConjectureFails.Spec.altArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divXNeg (m + 1) (OddPartHooksQuZangConjectureFails.Spec.altArr m)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.altArr",
-      "type": "Nat → Nat → Int",
-      "value": "fun (x : Nat) => Nat.brecOn (motive := fun (x : Nat) => Nat → Int) x OddPartHooksQuZangConjectureFails.Spec.altArr._f"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x OddPartHooksQuZangConjectureFails.Spec.altArr._f"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.b",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (k n : Nat) =>\n  (List.map (fun (l : List Nat) => List.count k (OddPartHooksQuZangConjectureFails.Spec.hooks l))\n      (OddPartHooksQuZangConjectureFails.Spec.oddParts n)).sum"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (k n : ℕ) =>\n  (List.map (fun (l : List ℕ) => List.count k (OddPartHooksQuZangConjectureFails.Spec.hooks l))\n      (OddPartHooksQuZangConjectureFails.Spec.oddParts n)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.bdiff",
-      "type": "Nat → (Nat → Int) → Nat → Int",
-      "value": "fun (h : Nat) (a : Nat → Int) (n : Nat) => if h ≤ n then a n - a (n - h) else a n"
+      "type": "ℕ → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (h : ℕ) (a : ℕ → ℤ) (n : ℕ) => if h ≤ n then a n - a (n - h) else a n"
     },
     {
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.bdiffIter.eq_1",
-          "statement": "∀ (h : Nat) (x : Nat → Int), OddPartHooksQuZangConjectureFails.Spec.bdiffIter h 0 x = x"
+          "statement": "∀ (h : ℕ) (x : ℕ → ℤ), OddPartHooksQuZangConjectureFails.Spec.bdiffIter h 0 x = x"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.bdiffIter.eq_2",
-          "statement": "∀ (h : Nat) (x : Nat → Int) (t : Nat), OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t.succ x = OddPartHooksQuZangConjectureFails.Spec.bdiff h (OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t x)"
+          "statement": "∀ (h : ℕ) (x : ℕ → ℤ) (t : ℕ), OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t.succ x = OddPartHooksQuZangConjectureFails.Spec.bdiff h (OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t x)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.bdiffIter",
-      "type": "Nat → Nat → (Nat → Int) → Nat → Int",
-      "value": "fun (h x : Nat) (x_1 : Nat → Int) =>\n  Nat.brecOn (motive := fun (x : Nat) => (Nat → Int) → Nat → Int) x\n    (OddPartHooksQuZangConjectureFails.Spec.bdiffIter._f h) x_1"
+      "type": "ℕ → ℕ → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (h x : ℕ) (x_1 : ℕ → ℤ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => (ℕ → ℤ) → ℕ → ℤ) x (OddPartHooksQuZangConjectureFails.Spec.bdiffIter._f h) x_1"
     },
     {
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.binom.eq_1",
-          "statement": "∀ (x : Nat), OddPartHooksQuZangConjectureFails.Spec.binom x 0 = 1"
+          "statement": "∀ (x : ℕ), OddPartHooksQuZangConjectureFails.Spec.binom x 0 = 1"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.binom.eq_2",
-          "statement": "∀ (n : Nat), OddPartHooksQuZangConjectureFails.Spec.binom 0 n.succ = 0"
+          "statement": "∀ (n : ℕ), OddPartHooksQuZangConjectureFails.Spec.binom 0 n.succ = 0"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.binom.eq_3",
-          "statement": "∀ (n k : Nat), OddPartHooksQuZangConjectureFails.Spec.binom n.succ k.succ = OddPartHooksQuZangConjectureFails.Spec.binom n k + OddPartHooksQuZangConjectureFails.Spec.binom n (k + 1)"
+          "statement": "∀ (n k : ℕ), OddPartHooksQuZangConjectureFails.Spec.binom n.succ k.succ = OddPartHooksQuZangConjectureFails.Spec.binom n k + OddPartHooksQuZangConjectureFails.Spec.binom n (k + 1)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.binom",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (x x_1 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → Nat) x OddPartHooksQuZangConjectureFails.Spec.binom._f x_1"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (x x_1 : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ) x OddPartHooksQuZangConjectureFails.Spec.binom._f x_1"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.boxCount",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (h d n : Nat) => ↑(OddPartHooksQuZangConjectureFails.Spec.boxGen h d n).length",
-      "value_typed": "fun (h d n : Nat) => (↑(OddPartHooksQuZangConjectureFails.Spec.boxGen h d n).length : Int)"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (h d n : ℕ) => ↑(OddPartHooksQuZangConjectureFails.Spec.boxGen h d n).length",
+      "value_typed": "fun (h d n : ℕ) => (↑(OddPartHooksQuZangConjectureFails.Spec.boxGen h d n).length : ℤ)"
     },
     {
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.boxGen.eq_1",
-          "statement": "∀ (x x_1 : Nat), OddPartHooksQuZangConjectureFails.Spec.boxGen 0 x x_1 = if x_1 = 0 then [[]] else []"
+          "statement": "∀ (x x_1 : ℕ), OddPartHooksQuZangConjectureFails.Spec.boxGen 0 x x_1 = if x_1 = 0 then [[]] else []"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.boxGen.eq_2",
-          "statement": "∀ (x x_1 h : Nat), OddPartHooksQuZangConjectureFails.Spec.boxGen h.succ x x_1 = List.flatMap (fun (a : Nat) => List.map (fun (x : List Nat) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.boxGen h a (x_1 - a))) (List.filter (fun (a : Nat) => decide (a ≤ x_1)) (List.range (x + 1)))"
+          "statement": "∀ (x x_1 h : ℕ), OddPartHooksQuZangConjectureFails.Spec.boxGen h.succ x x_1 = List.flatMap (fun (a : ℕ) => List.map (fun (x : List ℕ) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.boxGen h a (x_1 - a))) (List.filter (fun (a : ℕ) => decide (a ≤ x_1)) (List.range (x + 1)))"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.boxGen",
-      "type": "Nat → Nat → Nat → List (List Nat)",
-      "value": "fun (x x_1 x_2 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → Nat → List (List Nat)) x OddPartHooksQuZangConjectureFails.Spec.boxGen._f\n    x_1 x_2"
+      "type": "ℕ → ℕ → ℕ → List (List ℕ)",
+      "value": "fun (x x_1 x_2 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ → List (List ℕ)) x OddPartHooksQuZangConjectureFails.Spec.boxGen._f x_1 x_2"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.cArr",
-      "type": "Nat → Int",
-      "value": "fun (c : Nat) =>\n  (List.map\n      (fun (s : Nat) =>\n        OddPartHooksQuZangConjectureFails.Spec.pArr s s * ↑(OddPartHooksQuZangConjectureFails.Spec.doddL (c - 2 * s)))\n      (List.range ((c + 1) / 2))).sum",
-      "value_typed": "fun (c : Nat) =>\n  (List.map\n      (fun (s : Nat) =>\n        OddPartHooksQuZangConjectureFails.Spec.pArr s s *\n          (↑(OddPartHooksQuZangConjectureFails.Spec.doddL (c - 2 * s)) : Int))\n      (List.range ((c + 1) / 2))).sum"
+      "type": "ℕ → ℤ",
+      "value": "fun (c : ℕ) =>\n  (List.map\n      (fun (s : ℕ) =>\n        OddPartHooksQuZangConjectureFails.Spec.pArr s s * ↑(OddPartHooksQuZangConjectureFails.Spec.doddL (c - 2 * s)))\n      (List.range ((c + 1) / 2))).sum",
+      "value_typed": "fun (c : ℕ) =>\n  (List.map\n      (fun (s : ℕ) =>\n        OddPartHooksQuZangConjectureFails.Spec.pArr s s *\n          (↑(OddPartHooksQuZangConjectureFails.Spec.doddL (c - 2 * s)) : ℤ))\n      (List.range ((c + 1) / 2))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.cells",
-      "type": "List Nat → List (Nat × Nat)",
-      "value": "fun (l : List Nat) =>\n  List.flatMap (fun (i : Nat) => List.map (fun (j : Nat) => (i, j)) (List.range' 1 (l.getD (i - 1) 0)))\n    (List.range' 1 l.length)"
+      "type": "List ℕ → List (ℕ × ℕ)",
+      "value": "fun (l : List ℕ) =>\n  List.flatMap (fun (i : ℕ) => List.map (fun (j : ℕ) => (i, j)) (List.range' 1 (l.getD (i - 1) 0)))\n    (List.range' 1 l.length)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.cmax",
-      "type": "Nat → Nat",
-      "value": "fun (x : Nat) =>\n  match x with\n  | 8 => 0\n  | 10 => 5\n  | 12 => 7\n  | 14 => 9\n  | 16 => 13\n  | 18 => 15\n  | 20 => 19\n  | 22 => 21\n  | 24 => 25\n  | 26 => 29\n  | 28 => 33\n  | 30 => 39\n  | 32 => 43\n  | 34 => 47\n  | 36 => 53\n  | 38 => 57\n  | 40 => 63\n  | 42 => 69\n  | 44 => 75\n  | 46 => 81\n  | 48 => 87\n  | 50 => 93\n  | 52 => 99\n  | 54 => 107\n  | 56 => 113\n  | 58 => 121\n  | 60 => 129\n  | x => 0"
+      "type": "ℕ → ℕ",
+      "value": "fun (x : ℕ) =>\n  match x with\n  | 8 => 0\n  | 10 => 5\n  | 12 => 7\n  | 14 => 9\n  | 16 => 13\n  | 18 => 15\n  | 20 => 19\n  | 22 => 21\n  | 24 => 25\n  | 26 => 29\n  | 28 => 33\n  | 30 => 39\n  | 32 => 43\n  | 34 => 47\n  | 36 => 53\n  | 38 => 57\n  | 40 => 63\n  | 42 => 69\n  | 44 => 75\n  | 46 => 81\n  | 48 => 87\n  | 50 => 93\n  | 52 => 99\n  | 54 => 107\n  | 56 => 113\n  | 58 => 121\n  | 60 => 129\n  | x => 0"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.colRest",
-      "type": "List Nat → Nat → Nat",
-      "value": "fun (l : List Nat) (i : Nat) => (List.take (i - 1) l).sum + (List.map (fun (a : Nat) => a - 1) (List.drop i l)).sum"
+      "type": "List ℕ → ℕ → ℕ",
+      "value": "fun (l : List ℕ) (i : ℕ) => (List.take (i - 1) l).sum + (List.map (fun (a : ℕ) => a - 1) (List.drop i l)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.conj",
-      "type": "List Nat → Nat → Nat",
-      "value": "fun (l : List Nat) (j : Nat) => (List.filter (fun (a : Nat) => decide (j ≤ a)) l).length"
+      "type": "List ℕ → ℕ → ℕ",
+      "value": "fun (l : List ℕ) (j : ℕ) => (List.filter (fun (a : ℕ) => decide (j ≤ a)) l).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.conv",
-      "type": "(Nat → Int) → (Nat → Int) → Nat → Int",
-      "value": "fun (f g : Nat → Int) (n : Nat) => (List.map (fun (i : Nat) => f i * g (n - i)) (List.range (n + 1))).sum"
+      "type": "(ℕ → ℤ) → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (f g : ℕ → ℤ) (n : ℕ) => (List.map (fun (i : ℕ) => f i * g (n - i)) (List.range (n + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.cornerRest",
-      "type": "List Nat → Nat",
-      "value": "fun (l : List Nat) => (List.map (fun (a : Nat) => a - 1) (List.drop 1 l)).sum"
+      "type": "List ℕ → ℕ",
+      "value": "fun (l : List ℕ) => (List.map (fun (a : ℕ) => a - 1) (List.drop 1 l)).sum"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "OddPartHooksQuZangConjectureFails.Spec.crossingY.eq_1",
+          "statement": "∀ (k n : ℕ), OddPartHooksQuZangConjectureFails.Spec.crossingY k n = √(12 * (↑n : ℝ) / Real.pi ^ 2) / ((↑k : ℝ) * ((↑k : ℝ) + 1))"
+        }
+      ],
+      "kind": "def",
+      "name": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (k n : ℕ) => √(12 * ↑n / Real.pi ^ 2) / (↑k * (↑k + 1))",
+      "value_typed": "fun (k n : ℕ) => √(12 * (↑n : ℝ) / Real.pi ^ 2) / ((↑k : ℝ) * ((↑k : ℝ) + 1))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.divX",
-      "type": "Nat → (Nat → Int) → Nat → Int",
-      "value": "fun (a : Nat) (f : Nat → Int) (n : Nat) => (List.map (fun (j : Nat) => f (n - j * a)) (List.range (n / a + 1))).sum"
+      "type": "ℕ → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (a : ℕ) (f : ℕ → ℤ) (n : ℕ) => (List.map (fun (j : ℕ) => f (n - j * a)) (List.range (n / a + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
-      "type": "Nat → (Nat → Int) → Nat → Int",
-      "value": "fun (a : Nat) (f : Nat → Int) (n : Nat) =>\n  (List.map (fun (j : Nat) => if j % 2 = 0 then f (n - j * a) else -f (n - j * a)) (List.range (n / a + 1))).sum"
+      "type": "ℕ → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (a : ℕ) (f : ℕ → ℤ) (n : ℕ) =>\n  (List.map (fun (j : ℕ) => if j % 2 = 0 then f (n - j * a) else -f (n - j * a)) (List.range (n / a + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.doddL",
-      "type": "Nat → Nat",
-      "value": "fun (N : Nat) => (List.filter (fun (d : Nat) => d % 2 == 1 && N % d == 0) (List.range' 1 N)).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (N : ℕ) => (List.filter (fun (d : ℕ) => d % 2 == 1 && N % d == 0) (List.range' 1 N)).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
-      "type": "Nat → Bool",
-      "value": "fun (c : Nat) =>\n  if c ≤ 19 then\n    if c % 2 = 1 then\n      decide\n        (OddPartHooksQuZangConjectureFails.Spec.img01 20 c < OddPartHooksQuZangConjectureFails.Spec.img01 21 (c - 1))\n    else\n      if 2 ≤ c then\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) (c - 1) ≤\n            OddPartHooksQuZangConjectureFails.Spec.img01 c c)\n      else true\n  else\n    if c ≤ 663 then\n      if c % 2 = 1 then\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) c <\n            OddPartHooksQuZangConjectureFails.Spec.img01 (c + 2) (c - 1))\n      else\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) (c - 1) ≤\n            OddPartHooksQuZangConjectureFails.Spec.img01 c c)\n    else true"
+      "type": "ℕ → Bool",
+      "value": "fun (c : ℕ) =>\n  if c ≤ 19 then\n    if c % 2 = 1 then\n      decide\n        (OddPartHooksQuZangConjectureFails.Spec.img01 20 c < OddPartHooksQuZangConjectureFails.Spec.img01 21 (c - 1))\n    else\n      if 2 ≤ c then\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) (c - 1) ≤\n            OddPartHooksQuZangConjectureFails.Spec.img01 c c)\n      else true\n  else\n    if c ≤ 663 then\n      if c % 2 = 1 then\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) c <\n            OddPartHooksQuZangConjectureFails.Spec.img01 (c + 2) (c - 1))\n      else\n        decide\n          (OddPartHooksQuZangConjectureFails.Spec.img01 (c + 1) (c - 1) ≤\n            OddPartHooksQuZangConjectureFails.Spec.img01 c c)\n    else true"
     },
     {
       "kind": "def",
@@ -274,55 +312,55 @@
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.gen.eq_1",
-          "statement": "∀ (x x_1 : Nat), OddPartHooksQuZangConjectureFails.Spec.gen x 0 x_1 = [[]]"
+          "statement": "∀ (x x_1 : ℕ), OddPartHooksQuZangConjectureFails.Spec.gen x 0 x_1 = [[]]"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.gen.eq_2",
-          "statement": "∀ (x n : Nat), OddPartHooksQuZangConjectureFails.Spec.gen 0 n.succ x = []"
+          "statement": "∀ (x n : ℕ), OddPartHooksQuZangConjectureFails.Spec.gen 0 n.succ x = []"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.gen.eq_3",
-          "statement": "∀ (x f n : Nat), OddPartHooksQuZangConjectureFails.Spec.gen f.succ n.succ x = List.flatMap (fun (a : Nat) => List.map (fun (x : List Nat) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.gen f (n + 1 - a) a)) (List.filter (fun (a : Nat) => a % 2 == 1) (List.range' 1 (min (n + 1) x)))"
+          "statement": "∀ (x f n : ℕ), OddPartHooksQuZangConjectureFails.Spec.gen f.succ n.succ x = List.flatMap (fun (a : ℕ) => List.map (fun (x : List ℕ) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.gen f (n + 1 - a) a)) (List.filter (fun (a : ℕ) => a % 2 == 1) (List.range' 1 (min (n + 1) x)))"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.gen",
-      "type": "Nat → Nat → Nat → List (List Nat)",
-      "value": "fun (x x_1 x_2 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → Nat → List (List Nat)) x OddPartHooksQuZangConjectureFails.Spec.gen._f\n    x_1 x_2"
+      "type": "ℕ → ℕ → ℕ → List (List ℕ)",
+      "value": "fun (x x_1 x_2 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ → List (List ℕ)) x OddPartHooksQuZangConjectureFails.Spec.gen._f x_1 x_2"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.gridArm",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (l d n : Nat) =>\n  (List.map\n      (fun (v : Nat) =>\n        if d + (v + 1) * (l + 1) ≤ n then\n          OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.boxCount l d)\n            (OddPartHooksQuZangConjectureFails.Spec.qpoch (v + 1) d) (n - d - (v + 1) * (l + 1))\n        else 0)\n      (List.range (n + 1))).sum"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (l d n : ℕ) =>\n  (List.map\n      (fun (v : ℕ) =>\n        if d + (v + 1) * (l + 1) ≤ n then\n          OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.boxCount l d)\n            (OddPartHooksQuZangConjectureFails.Spec.qpoch (v + 1) d) (n - d - (v + 1) * (l + 1))\n        else 0)\n      (List.range (n + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.gridRef",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (l d n : Nat) => if 1 ≤ n ∧ n % (l + d + 1) = 0 then 1 else 0"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (l d n : ℕ) => if 1 ≤ n ∧ n % (l + d + 1) = 0 then 1 else 0"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.hook",
-      "type": "List Nat → Nat → Nat → Nat",
-      "value": "fun (l : List Nat) (i j : Nat) => l.getD (i - 1) 0 - j + (OddPartHooksQuZangConjectureFails.Spec.conj l j - i) + 1"
+      "type": "List ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (l : List ℕ) (i j : ℕ) => l.getD (i - 1) 0 - j + (OddPartHooksQuZangConjectureFails.Spec.conj l j - i) + 1"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.hooks",
-      "type": "List Nat → List Nat",
-      "value": "fun (l : List Nat) =>\n  List.map (fun (c : Nat × Nat) => OddPartHooksQuZangConjectureFails.Spec.hook l c.fst c.snd)\n    (OddPartHooksQuZangConjectureFails.Spec.cells l)"
+      "type": "List ℕ → List ℕ",
+      "value": "fun (l : List ℕ) =>\n  List.map (fun (c : ℕ × ℕ) => OddPartHooksQuZangConjectureFails.Spec.hook l c.1 c.2)\n    (OddPartHooksQuZangConjectureFails.Spec.cells l)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.img01",
-      "type": "Nat → Nat → Int",
-      "value": "fun (H c : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.cArr c + OddPartHooksQuZangConjectureFails.Spec.rArr (H % 2) c +\n    if c % 2 = 0 then\n      if H % 2 = 0 then\n        (↑H * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) +\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n      else\n        ((↑H + 1) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) -\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n    else 0",
-      "value_typed": "fun (H c : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.cArr c + OddPartHooksQuZangConjectureFails.Spec.rArr (H % 2) c +\n    if c % 2 = 0 then\n      if H % 2 = 0 then\n        ((↑H : Int) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) +\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n      else\n        (((↑H : Int) + 1) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) -\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n    else 0"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (H c : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.cArr c + OddPartHooksQuZangConjectureFails.Spec.rArr (H % 2) c +\n    if c % 2 = 0 then\n      if H % 2 = 0 then\n        (↑H * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) +\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n      else\n        ((↑H + 1) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) -\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n    else 0",
+      "value_typed": "fun (H c : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.cArr c + OddPartHooksQuZangConjectureFails.Spec.rArr (H % 2) c +\n    if c % 2 = 0 then\n      if H % 2 = 0 then\n        ((↑H : ℤ) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) +\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n      else\n        (((↑H : ℤ) + 1) * OddPartHooksQuZangConjectureFails.Spec.pArr (c / 2) (c / 2) -\n              3 * OddPartHooksQuZangConjectureFails.Spec.lArr (c / 2) -\n            OddPartHooksQuZangConjectureFails.Spec.oArr (c / 2)) /\n          2\n    else 0"
     },
     {
       "equations": [
@@ -332,83 +370,83 @@
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.invArr.eq_2",
-          "statement": "∀ (m : Nat), OddPartHooksQuZangConjectureFails.Spec.invArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (2 * (m + 1)) (OddPartHooksQuZangConjectureFails.Spec.invArr m)"
+          "statement": "∀ (m : ℕ), OddPartHooksQuZangConjectureFails.Spec.invArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (2 * (m + 1)) (OddPartHooksQuZangConjectureFails.Spec.invArr m)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.invArr",
-      "type": "Nat → Nat → Int",
-      "value": "fun (x : Nat) => Nat.brecOn (motive := fun (x : Nat) => Nat → Int) x OddPartHooksQuZangConjectureFails.Spec.invArr._f"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x OddPartHooksQuZangConjectureFails.Spec.invArr._f"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.lArr",
-      "type": "Nat → Int",
-      "value": "fun (s : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        ↑(OddPartHooksQuZangConjectureFails.Spec.tauL j) * OddPartHooksQuZangConjectureFails.Spec.pArr s (s - j))\n      (List.range' 1 s)).sum",
-      "value_typed": "fun (s : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tauL j) : Int) *\n          OddPartHooksQuZangConjectureFails.Spec.pArr s (s - j))\n      (List.range' 1 s)).sum"
+      "type": "ℕ → ℤ",
+      "value": "fun (s : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        ↑(OddPartHooksQuZangConjectureFails.Spec.tauL j) * OddPartHooksQuZangConjectureFails.Spec.pArr s (s - j))\n      (List.range' 1 s)).sum",
+      "value_typed": "fun (s : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tauL j) : ℤ) * OddPartHooksQuZangConjectureFails.Spec.pArr s (s - j))\n      (List.range' 1 s)).sum"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
-      "type": "Nat → Rat",
-      "value": "fun (H : Nat) => (List.map (fun (A : Nat) => 1 / (2 * ↑(H - (A + 1) / 2))) (List.range H)).sum",
-      "value_typed": "fun (H : Nat) => (List.map (fun (A : Nat) => 1 / (2 * (↑(H - (A + 1) / 2) : Rat))) (List.range H)).sum"
+      "type": "ℕ → ℚ",
+      "value": "fun (H : ℕ) => (List.map (fun (A : ℕ) => 1 / (2 * ↑(H - (A + 1) / 2))) (List.range H)).sum",
+      "value_typed": "fun (H : ℕ) => (List.map (fun (A : ℕ) => 1 / (2 * (↑(H - (A + 1) / 2) : ℚ))) (List.range H)).sum"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurentE",
-      "type": "Nat → Rat",
-      "value": "fun (H : Nat) => -(↑H + OddPartHooksQuZangConjectureFails.Spec.laurentA H) / 2",
-      "value_typed": "fun (H : Nat) => -((↑H : Rat) + OddPartHooksQuZangConjectureFails.Spec.laurentA H) / 2"
+      "type": "ℕ → ℚ",
+      "value": "fun (H : ℕ) => -(↑H + OddPartHooksQuZangConjectureFails.Spec.laurentA H) / 2",
+      "value_typed": "fun (H : ℕ) => -((↑H : ℚ) + OddPartHooksQuZangConjectureFails.Spec.laurentA H) / 2"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
-      "type": "Nat → Rat",
-      "value": "fun (H : Nat) => 1 + ↑(H * H - H * H / 4) / 6 - OddPartHooksQuZangConjectureFails.Spec.laurentA H / 12",
-      "value_typed": "fun (H : Nat) => 1 + (↑(H * H - H * H / 4) : Rat) / 6 - OddPartHooksQuZangConjectureFails.Spec.laurentA H / 12"
+      "type": "ℕ → ℚ",
+      "value": "fun (H : ℕ) => 1 + ↑(H * H - H * H / 4) / 6 - OddPartHooksQuZangConjectureFails.Spec.laurentA H / 12",
+      "value_typed": "fun (H : ℕ) => 1 + (↑(H * H - H * H / 4) : ℚ) / 6 - OddPartHooksQuZangConjectureFails.Spec.laurentA H / 12"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.minUpTo",
-      "type": "(Nat → Int) → Nat → Int",
-      "value": "fun (f : Nat → Int) (p : Nat) => List.foldl min (f 0) (List.map f (List.range p))"
+      "type": "(ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (f : ℕ → ℤ) (p : ℕ) => List.foldl min (f 0) (List.map f (List.range p))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.mulOneMinus",
-      "type": "Nat → (Nat → Int) → Nat → Int",
-      "value": "fun (a : Nat) (f : Nat → Int) (n : Nat) => f n - if a ≤ n then f (n - a) else 0"
+      "type": "ℕ → (ℕ → ℤ) → ℕ → ℤ",
+      "value": "fun (a : ℕ) (f : ℕ → ℤ) (n : ℕ) => f n - if a ≤ n then f (n - a) else 0"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.oArr",
-      "type": "Nat → Int",
-      "value": "fun (s : Nat) =>\n  (OddPartHooksQuZangConjectureFails.Spec.pArr s s - OddPartHooksQuZangConjectureFails.Spec.altArr s s) / 2"
+      "type": "ℕ → ℤ",
+      "value": "fun (s : ℕ) => (OddPartHooksQuZangConjectureFails.Spec.pArr s s - OddPartHooksQuZangConjectureFails.Spec.altArr s s) / 2"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.oddParts",
-      "type": "Nat → List (List Nat)",
-      "value": "fun (n : Nat) => OddPartHooksQuZangConjectureFails.Spec.gen n n n"
+      "type": "ℕ → List (List ℕ)",
+      "value": "fun (n : ℕ) => OddPartHooksQuZangConjectureFails.Spec.gen n n n"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.oneOddSize",
-      "type": "List Nat → Bool",
-      "value": "fun (ν : List Nat) =>\n  match List.filter (fun (a : Nat) => a % 2 == 1) ν with\n  | [] => false\n  | a :: t => t.all fun (x : Nat) => x == a"
+      "type": "List ℕ → Bool",
+      "value": "fun (ν : List ℕ) =>\n  match List.filter (fun (a : ℕ) => a % 2 == 1) ν with\n  | [] => false\n  | a :: t => t.all fun (x : ℕ) => x == a"
     },
     {
       "equations": [
@@ -418,257 +456,257 @@
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.pArr.eq_2",
-          "statement": "∀ (m : Nat), OddPartHooksQuZangConjectureFails.Spec.pArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (m + 1) (OddPartHooksQuZangConjectureFails.Spec.pArr m)"
+          "statement": "∀ (m : ℕ), OddPartHooksQuZangConjectureFails.Spec.pArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (m + 1) (OddPartHooksQuZangConjectureFails.Spec.pArr m)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.pArr",
-      "type": "Nat → Nat → Int",
-      "value": "fun (x : Nat) => Nat.brecOn (motive := fun (x : Nat) => Nat → Int) x OddPartHooksQuZangConjectureFails.Spec.pArr._f"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x OddPartHooksQuZangConjectureFails.Spec.pArr._f"
     },
     {
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen.eq_1",
-          "statement": "∀ (x x_1 : Nat), OddPartHooksQuZangConjectureFails.Spec.partsGen x 0 x_1 = [[]]"
+          "statement": "∀ (x x_1 : ℕ), OddPartHooksQuZangConjectureFails.Spec.partsGen x 0 x_1 = [[]]"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen.eq_2",
-          "statement": "∀ (x n : Nat), OddPartHooksQuZangConjectureFails.Spec.partsGen 0 n.succ x = []"
+          "statement": "∀ (x n : ℕ), OddPartHooksQuZangConjectureFails.Spec.partsGen 0 n.succ x = []"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen.eq_3",
-          "statement": "∀ (x f n : Nat), OddPartHooksQuZangConjectureFails.Spec.partsGen f.succ n.succ x = List.flatMap (fun (a : Nat) => List.map (fun (x : List Nat) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.partsGen f (n + 1 - a) a)) (List.range' 1 (min (n + 1) x))"
+          "statement": "∀ (x f n : ℕ), OddPartHooksQuZangConjectureFails.Spec.partsGen f.succ n.succ x = List.flatMap (fun (a : ℕ) => List.map (fun (x : List ℕ) => a :: x) (OddPartHooksQuZangConjectureFails.Spec.partsGen f (n + 1 - a) a)) (List.range' 1 (min (n + 1) x))"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen",
-      "type": "Nat → Nat → Nat → List (List Nat)",
-      "value": "fun (x x_1 x_2 : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → Nat → List (List Nat)) x\n    OddPartHooksQuZangConjectureFails.Spec.partsGen._f x_1 x_2"
+      "type": "ℕ → ℕ → ℕ → List (List ℕ)",
+      "value": "fun (x x_1 x_2 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ → List (List ℕ)) x OddPartHooksQuZangConjectureFails.Spec.partsGen._f x_1\n    x_2"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.pcount",
-      "type": "Nat → Nat",
-      "value": "fun (s : Nat) => (OddPartHooksQuZangConjectureFails.Spec.allParts s).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (s : ℕ) => (OddPartHooksQuZangConjectureFails.Spec.allParts s).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.qBig",
-      "type": "Nat → Nat",
-      "value": "fun (n : Nat) =>\n  (List.filter (fun (l : List Nat) => l.all fun (x : Nat) => x % 2 == 1 && decide (11 ≤ x))\n      (OddPartHooksQuZangConjectureFails.Spec.allParts n)).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) =>\n  (List.filter (fun (l : List ℕ) => l.all fun (x : ℕ) => x % 2 == 1 && decide (11 ≤ x))\n      (OddPartHooksQuZangConjectureFails.Spec.allParts n)).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.qWindow",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (M J : Nat) =>\n  (List.map (fun (j : Nat) => OddPartHooksQuZangConjectureFails.Spec.qodd (M - j)) (List.range (J + 1))).sum"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (M J : ℕ) =>\n  (List.map (fun (j : ℕ) => OddPartHooksQuZangConjectureFails.Spec.qodd (M - j)) (List.range (J + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.qodd",
-      "type": "Nat → Nat",
-      "value": "fun (n : Nat) => (OddPartHooksQuZangConjectureFails.Spec.oddParts n).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (n : ℕ) => (OddPartHooksQuZangConjectureFails.Spec.oddParts n).length"
     },
     {
       "equations": [
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.qpoch.eq_1",
-          "statement": "∀ (a : Nat), OddPartHooksQuZangConjectureFails.Spec.qpoch a 0 = OddPartHooksQuZangConjectureFails.Spec.unitSer"
+          "statement": "∀ (a : ℕ), OddPartHooksQuZangConjectureFails.Spec.qpoch a 0 = OddPartHooksQuZangConjectureFails.Spec.unitSer"
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.qpoch.eq_2",
-          "statement": "∀ (a m : Nat), OddPartHooksQuZangConjectureFails.Spec.qpoch a m.succ = OddPartHooksQuZangConjectureFails.Spec.mulOneMinus (a + m) (OddPartHooksQuZangConjectureFails.Spec.qpoch a m)"
+          "statement": "∀ (a m : ℕ), OddPartHooksQuZangConjectureFails.Spec.qpoch a m.succ = OddPartHooksQuZangConjectureFails.Spec.mulOneMinus (a + m) (OddPartHooksQuZangConjectureFails.Spec.qpoch a m)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.qpoch",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (a x : Nat) =>\n  Nat.brecOn (motive := fun (x : Nat) => Nat → Int) x (OddPartHooksQuZangConjectureFails.Spec.qpoch._f a)"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (a x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x (OddPartHooksQuZangConjectureFails.Spec.qpoch._f a)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.rArr",
-      "type": "Nat → Nat → Int",
-      "value": "fun (ε c : Nat) =>\n  (List.map\n      (fun (u : Nat) =>\n        (if 2 * u - 1 ≤ c then\n            OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n              (OddPartHooksQuZangConjectureFails.Spec.sArr u ε) (c - (2 * u - 1))\n          else 0) +\n          if 2 * u ≤ c then\n            OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n              (OddPartHooksQuZangConjectureFails.Spec.sArr u (1 - ε)) (c - 2 * u)\n          else 0)\n      (List.range' 1 c)).sum"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (ε c : ℕ) =>\n  (List.map\n      (fun (u : ℕ) =>\n        (if 2 * u - 1 ≤ c then\n            OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n              (OddPartHooksQuZangConjectureFails.Spec.sArr u ε) (c - (2 * u - 1))\n          else 0) +\n          if 2 * u ≤ c then\n            OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.wArr u)\n              (OddPartHooksQuZangConjectureFails.Spec.sArr u (1 - ε)) (c - 2 * u)\n          else 0)\n      (List.range' 1 c)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.ratio",
-      "type": "Nat → Nat → Int",
-      "value": "fun (H n : Nat) =>\n  (List.map\n      (fun (A : Nat) =>\n        (List.map\n            (fun (r : Nat) =>\n              OddPartHooksQuZangConjectureFails.Spec.divX (2 * (H - 1 - A + 1 + r))\n                (OddPartHooksQuZangConjectureFails.Spec.ratioNum H A r) n)\n            (List.range (A / 2 + 1))).sum)\n      (List.range H)).sum"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (H n : ℕ) =>\n  (List.map\n      (fun (A : ℕ) =>\n        (List.map\n            (fun (r : ℕ) =>\n              OddPartHooksQuZangConjectureFails.Spec.divX (2 * (H - 1 - A + 1 + r))\n                (OddPartHooksQuZangConjectureFails.Spec.ratioNum H A r) n)\n            (List.range (A / 2 + 1))).sum)\n      (List.range H)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
-      "type": "Nat → Nat → Nat → Nat → Int",
-      "value": "fun (H A r n : Nat) =>\n  if\n      2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) ≤ n ∧\n        (n - (2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r))) % 2 = 0 then\n    (if r % 2 = 0 then 1 else -1) *\n      OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.boxCount (H - 1 - A) (A / 2))\n        (OddPartHooksQuZangConjectureFails.Spec.boxCount r (A / 2 - r))\n        ((n - (2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r))) / 2)\n  else 0"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (H A r n : ℕ) =>\n  if\n      2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) ≤ n ∧\n        (n - (2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r))) % 2 = 0 then\n    (if r % 2 = 0 then 1 else -1) *\n      OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.boxCount (H - 1 - A) (A / 2))\n        (OddPartHooksQuZangConjectureFails.Spec.boxCount r (A / 2 - r))\n        ((n - (2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r))) / 2)\n  else 0"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.rowRest",
-      "type": "List Nat → Nat → Nat",
-      "value": "fun (l : List Nat) (j : Nat) => j - 1 + (List.map (fun (a : Nat) => a - if j ≤ a then 1 else 0) (List.drop 1 l)).sum"
+      "type": "List ℕ → ℕ → ℕ",
+      "value": "fun (l : List ℕ) (j : ℕ) => j - 1 + (List.map (fun (a : ℕ) => a - if j ≤ a then 1 else 0) (List.drop 1 l)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.sArr",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (u e n : Nat) =>\n  (List.map\n      (fun (l : Nat) =>\n        if l % 2 = e ∧ 2 * u * l ≤ n then OddPartHooksQuZangConjectureFails.Spec.invArr l (n - 2 * u * l) else 0)\n      (List.range (n + 1))).sum"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u e n : ℕ) =>\n  (List.map\n      (fun (l : ℕ) =>\n        if l % 2 = e ∧ 2 * u * l ≤ n then OddPartHooksQuZangConjectureFails.Spec.invArr l (n - 2 * u * l) else 0)\n      (List.range (n + 1))).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaConv",
-      "type": "Nat → Nat",
-      "value": "fun (s : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        OddPartHooksQuZangConjectureFails.Spec.sigmaL j * OddPartHooksQuZangConjectureFails.Spec.pcount (s - j))\n      (List.range' 1 s)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (s : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        OddPartHooksQuZangConjectureFails.Spec.sigmaL j * OddPartHooksQuZangConjectureFails.Spec.pcount (s - j))\n      (List.range' 1 s)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaL",
-      "type": "Nat → Nat",
-      "value": "fun (j : Nat) => (List.filter (fun (d : Nat) => j % d == 0) (List.range' 1 j)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (j : ℕ) => (List.filter (fun (d : ℕ) => j % d == 0) (List.range' 1 j)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tFive",
-      "type": "Nat → Int",
+      "type": "ℕ → ℤ",
       "value": "OddPartHooksQuZangConjectureFails.Spec.wArr 5"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailComp",
-      "type": "Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k s : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.divX h\n    (OddPartHooksQuZangConjectureFails.Spec.divX s\n      (OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h)\n        (OddPartHooksQuZangConjectureFails.Spec.tailNum k s)))"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k s : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.divX h\n    (OddPartHooksQuZangConjectureFails.Spec.divX s\n      (OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h)\n        (OddPartHooksQuZangConjectureFails.Spec.tailNum k s)))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailCompSum",
-      "type": "Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k n : Nat) =>\n  (List.map (fun (s : Nat) => OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s n)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k n : ℕ) =>\n  (List.map (fun (s : ℕ) => OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s n)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailDelta",
-      "type": "Nat → Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k B s i : Nat) =>\n  OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s\n      (B + i + h * OddPartHooksQuZangConjectureFails.Spec.tailPer h s) -\n    OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i)"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k B s i : ℕ) =>\n  OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s\n      (B + i + h * OddPartHooksQuZangConjectureFails.Spec.tailPer h s) -\n    OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailDenoms",
-      "type": "Nat → List Nat",
-      "value": "fun (k : Nat) => 1 :: List.map (fun (t : Nat) => 2 * (t + 1)) (List.range (k + 1))"
+      "type": "ℕ → List ℕ",
+      "value": "fun (k : ℕ) => 1 :: List.map (fun (t : ℕ) => 2 * (t + 1)) (List.range (k + 1))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailGeo",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (s h n : Nat) => if n < h ∧ n % s = 0 then 1 else 0"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (s h n : ℕ) => if n < h ∧ n % s = 0 then 1 else 0"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailMin",
-      "type": "Nat → Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k C B i : Nat) =>\n  ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * ↑C *\n      OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) +\n    (List.map\n        (fun (s : Nat) =>\n          OddPartHooksQuZangConjectureFails.Spec.minUpTo (OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i)\n            (OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n        (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum",
-      "value_typed": "fun (u h k C B i : Nat) =>\n  (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : Int) * (↑C : Int) *\n      OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) +\n    (List.map\n        (fun (s : Nat) =>\n          OddPartHooksQuZangConjectureFails.Spec.minUpTo (OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i)\n            (OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n        (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k C B i : ℕ) =>\n  ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * ↑C *\n      OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) +\n    (List.map\n        (fun (s : ℕ) =>\n          OddPartHooksQuZangConjectureFails.Spec.minUpTo (OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i)\n            (OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n        (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum",
+      "value_typed": "fun (u h k C B i : ℕ) =>\n  (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : ℤ) * (↑C : ℤ) *\n      OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) +\n    (List.map\n        (fun (s : ℕ) =>\n          OddPartHooksQuZangConjectureFails.Spec.minUpTo (OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i)\n            (OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n        (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailNum",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (k s n : Nat) =>\n  (if s = 1 then -OddPartHooksQuZangConjectureFails.Spec.unitSer n else 0) -\n    2 * ↑k * (↑k + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.tailNumAt k s n -\n        OddPartHooksQuZangConjectureFails.Spec.tailNumAt (k + 1) s n)",
-      "value_typed": "fun (k s n : Nat) =>\n  (if s = 1 then -OddPartHooksQuZangConjectureFails.Spec.unitSer n else 0) -\n    2 * (↑k : Int) * ((↑k : Int) + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.tailNumAt k s n -\n        OddPartHooksQuZangConjectureFails.Spec.tailNumAt (k + 1) s n)"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (k s n : ℕ) =>\n  (if s = 1 then -OddPartHooksQuZangConjectureFails.Spec.unitSer n else 0) -\n    2 * ↑k * (↑k + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.tailNumAt k s n -\n        OddPartHooksQuZangConjectureFails.Spec.tailNumAt (k + 1) s n)",
+      "value_typed": "fun (k s n : ℕ) =>\n  (if s = 1 then -OddPartHooksQuZangConjectureFails.Spec.unitSer n else 0) -\n    2 * (↑k : ℤ) * ((↑k : ℤ) + 1) *\n      (OddPartHooksQuZangConjectureFails.Spec.tailNumAt k s n -\n        OddPartHooksQuZangConjectureFails.Spec.tailNumAt (k + 1) s n)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (H s n : Nat) =>\n  (List.map\n      (fun (A : Nat) =>\n        (List.map\n            (fun (r : Nat) =>\n              if 2 * (H - 1 - A + 1 + r) = s then OddPartHooksQuZangConjectureFails.Spec.ratioNum H A r n else 0)\n            (List.range (A / 2 + 1))).sum)\n      (List.range H)).sum"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (H s n : ℕ) =>\n  (List.map\n      (fun (A : ℕ) =>\n        (List.map\n            (fun (r : ℕ) =>\n              if 2 * (H - 1 - A + 1 + r) = s then OddPartHooksQuZangConjectureFails.Spec.ratioNum H A r n else 0)\n            (List.range (A / 2 + 1))).sum)\n      (List.range H)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumDeg",
-      "type": "Nat → Nat",
-      "value": "fun (k : Nat) =>\n  List.foldr max 0\n    (List.map\n      (fun (e : Nat) =>\n        List.foldr max 0\n          (List.map\n            (fun (A : Nat) =>\n              List.foldr max 0\n                (List.map (fun (r : Nat) => OddPartHooksQuZangConjectureFails.Spec.tailTermDeg (k + e) A r)\n                  (List.range (A / 2 + 1))))\n            (List.range (k + e))))\n      (List.range 2))"
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) =>\n  List.foldr max 0\n    (List.map\n      (fun (e : ℕ) =>\n        List.foldr max 0\n          (List.map\n            (fun (A : ℕ) =>\n              List.foldr max 0\n                (List.map (fun (r : ℕ) => OddPartHooksQuZangConjectureFails.Spec.tailTermDeg (k + e) A r)\n                  (List.range (A / 2 + 1))))\n            (List.range (k + e))))\n      (List.range 2))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailPer",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (h s : Nat) => s / s.gcd h"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (h s : ℕ) => s / s.gcd h"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
-      "type": "Nat → Nat → Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k B s i j : Nat) =>\n  ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) *\n      OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i + h * j) -\n    ↑j * ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) *\n      OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i",
-      "value_typed": "fun (u h k B s i j : Nat) =>\n  (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : Int) *\n      OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i + h * j) -\n    (↑j : Int) *\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) :\n          Int) *\n      OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k B s i j : ℕ) =>\n  ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) *\n      OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i + h * j) -\n    ↑j * ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) *\n      OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i",
+      "value_typed": "fun (u h k B s i j : ℕ) =>\n  (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : ℤ) *\n      OddPartHooksQuZangConjectureFails.Spec.tailComp u h k s (B + i + h * j) -\n    (↑j : ℤ) *\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) :\n          ℤ) *\n      OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhiSum",
-      "type": "Nat → Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k B i j : Nat) =>\n  (List.map\n      (fun (s : Nat) =>\n        OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i\n          (j % OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k B i j : ℕ) =>\n  (List.map\n      (fun (s : ℕ) =>\n        OddPartHooksQuZangConjectureFails.Spec.tailPhi u h k B s i\n          (j % OddPartHooksQuZangConjectureFails.Spec.tailPer h s))\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailPoly",
-      "type": "Nat → Nat → Nat → Int",
-      "value": "fun (u h : Nat) =>\n  List.foldl\n    (fun (acc : Nat → Int) (t : Nat) =>\n      OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.tailGeo (2 * t + 1) h) acc)\n    OddPartHooksQuZangConjectureFails.Spec.unitSer (List.range u)"
+      "type": "ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h : ℕ) =>\n  List.foldl\n    (fun (acc : ℕ → ℤ) (t : ℕ) =>\n      OddPartHooksQuZangConjectureFails.Spec.conv (OddPartHooksQuZangConjectureFails.Spec.tailGeo (2 * t + 1) h) acc)\n    OddPartHooksQuZangConjectureFails.Spec.unitSer (List.range u)"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailScale",
-      "type": "Nat → Nat → Nat",
-      "value": "fun (h k : Nat) =>\n  List.foldr (fun (s acc : Nat) => (OddPartHooksQuZangConjectureFails.Spec.tailPer h s).lcm acc) 1\n    (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)"
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (h k : ℕ) =>\n  List.foldr (fun (s acc : ℕ) => (OddPartHooksQuZangConjectureFails.Spec.tailPer h s).lcm acc) 1\n    (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailSlope",
-      "type": "Nat → Nat → Nat → Nat → Nat → Int",
-      "value": "fun (u h k B i : Nat) =>\n  (List.map\n      (fun (s : Nat) =>\n        ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) *\n          OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum",
-      "value_typed": "fun (u h k B i : Nat) =>\n  (List.map\n      (fun (s : Nat) =>\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) :\n            Int) *\n          OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℤ",
+      "value": "fun (u h k B i : ℕ) =>\n  (List.map\n      (fun (s : ℕ) =>\n        ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) *\n          OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum",
+      "value_typed": "fun (u h k B i : ℕ) =>\n  (List.map\n      (fun (s : ℕ) =>\n        (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k / OddPartHooksQuZangConjectureFails.Spec.tailPer h s) :\n            ℤ) *\n          OddPartHooksQuZangConjectureFails.Spec.tailDelta u h k B s i)\n      (OddPartHooksQuZangConjectureFails.Spec.tailDenoms k)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
-      "type": "Nat → Nat → Nat → Nat",
-      "value": "fun (H A r : Nat) =>\n  2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) +\n    2 * ((H - 1 - A) * (A / 2) + r * (A / 2 - r))"
+      "type": "ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (H A r : ℕ) =>\n  2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) +\n    2 * ((H - 1 - A) * (A / 2) + r * (A / 2 - r))"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tauConv",
-      "type": "Nat → Nat",
-      "value": "fun (s : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        OddPartHooksQuZangConjectureFails.Spec.tauL j * OddPartHooksQuZangConjectureFails.Spec.pcount (s - j))\n      (List.range' 1 s)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (s : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        OddPartHooksQuZangConjectureFails.Spec.tauL j * OddPartHooksQuZangConjectureFails.Spec.pcount (s - j))\n      (List.range' 1 s)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tauL",
-      "type": "Nat → Nat",
-      "value": "fun (j : Nat) => (List.filter (fun (d : Nat) => j % d == 0) (List.range' 1 j)).length"
+      "type": "ℕ → ℕ",
+      "value": "fun (j : ℕ) => (List.filter (fun (d : ℕ) => j % d == 0) (List.range' 1 j)).length"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.tauSigmaExcess",
-      "type": "Nat → Nat",
-      "value": "fun (J : Nat) =>\n  (List.map\n      (fun (j : Nat) =>\n        8 * OddPartHooksQuZangConjectureFails.Spec.tauL j - OddPartHooksQuZangConjectureFails.Spec.sigmaL j)\n      (List.range' 1 J)).sum"
+      "type": "ℕ → ℕ",
+      "value": "fun (J : ℕ) =>\n  (List.map\n      (fun (j : ℕ) =>\n        8 * OddPartHooksQuZangConjectureFails.Spec.tauL j - OddPartHooksQuZangConjectureFails.Spec.sigmaL j)\n      (List.range' 1 J)).sum"
     },
     {
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.unitSer",
-      "type": "Nat → Int",
-      "value": "fun (n : Nat) => if n = 0 then 1 else 0"
+      "type": "ℕ → ℤ",
+      "value": "fun (n : ℕ) => if n = 0 then 1 else 0"
     },
     {
       "equations": [
@@ -678,13 +716,13 @@
         },
         {
           "name": "OddPartHooksQuZangConjectureFails.Spec.wArr.eq_2",
-          "statement": "∀ (m : Nat), OddPartHooksQuZangConjectureFails.Spec.wArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (2 * m + 1) (OddPartHooksQuZangConjectureFails.Spec.wArr m)"
+          "statement": "∀ (m : ℕ), OddPartHooksQuZangConjectureFails.Spec.wArr m.succ = OddPartHooksQuZangConjectureFails.Spec.divX (2 * m + 1) (OddPartHooksQuZangConjectureFails.Spec.wArr m)"
         }
       ],
       "kind": "def",
       "name": "OddPartHooksQuZangConjectureFails.Spec.wArr",
-      "type": "Nat → Nat → Int",
-      "value": "fun (x : Nat) => Nat.brecOn (motive := fun (x : Nat) => Nat → Int) x OddPartHooksQuZangConjectureFails.Spec.wArr._f"
+      "type": "ℕ → ℕ → ℤ",
+      "value": "fun (x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℤ) x OddPartHooksQuZangConjectureFails.Spec.wArr._f"
     },
     {
       "kind": "def",
@@ -737,6 +775,22 @@
       "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk",
       "details": [
         "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
       ],
       "kind": "division_operator"
     },
@@ -962,6 +1016,29 @@
       "kind": "nat_truncating_sub"
     },
     {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
       "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
       "details": [
         "HMod.hMod",
@@ -997,6 +1074,22 @@
         "HSub.hSub at Nat"
       ],
       "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
     },
     {
       "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
@@ -1059,6 +1152,21 @@
         "HSub.hSub at Nat"
       ],
       "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
     },
     {
       "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
@@ -1642,13 +1750,18 @@
   "theorems": [
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount",
-      "statement": "∀ (c : Nat), OddPartHooksQuZangConjectureFails.Spec.Ccol c = OddPartHooksQuZangConjectureFails.Spec.Ccount c",
-      "statement_sha256": "3af07162768a2f42ac14f5559ace9caa59edd581a260ed427aed803f9b1e089c"
+      "statement": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.Ccol c = OddPartHooksQuZangConjectureFails.Spec.Ccount c",
+      "statement_sha256": "74ab553b12757e4ec9f4558d5ee3167dc827058b46448d10a61959bb44962b08"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.Ccount (2 * s + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.pcount s + 2 * OddPartHooksQuZangConjectureFails.Spec.Tcount s",
-      "statement_sha256": "5ed735f5516a87dbb4b4fb7c7c0d479b918d05e957b58f4bdd5d6234b347945d"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.Ccount (2 * s + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.pcount s + 2 * OddPartHooksQuZangConjectureFails.Spec.Tcount s",
+      "statement_sha256": "902511e8eef7dc2c1d9691dcd35c030ac3ab64f6b37f7006d8acdee5ff515d6b"
+    },
+    {
+      "name": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+      "statement": "∀ (k : ℕ), 5 ≤ k → ∃ (y0 : ℝ), 1 / 2 ≤ y0 ∧ y0 ≤ 1 ∧ OddPartHooksQuZangConjectureFails.Spec.FkReal k y0 = 0 ∧ ∀ (y : ℝ), 1 / 2 ≤ y → OddPartHooksQuZangConjectureFails.Spec.FkReal k y = 0 → y = y0",
+      "statement_sha256": "4196a541ebf3b48df04e6cffcd426d5aa9cf5ed3d9da63e997962b96c4c4cd10"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
@@ -1682,207 +1795,236 @@
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
-      "statement": "∀ (u h k C B : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ (i : Nat), i < h → OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ (i : Nat), i < h → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : Nat), 1 ≤ t → t < u - 1 → ∀ (m : Nat), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ (m : Nat), m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → ∀ (n : Nat), 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C n",
-      "statement_sha256": "12ee4f6a44ff9cf3cd699236a540bac806131362b16f6e1eb1cf07f37dba08f6"
+      "statement": "∀ (u h k C B : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ i < h, OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ i < h, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : ℕ), 1 ≤ t → t < u - 1 → ∀ (m : ℕ), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ m < B, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → ∀ (n : ℕ), 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C n",
+      "statement_sha256": "0d00013c3d3fbaa77469a852e7c7734f103d99ebb89f1f8fa29a79bee1d24834"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-      "statement": "∀ (H c : Nat), H % 2 = 0 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) * ↑(H / 2) - ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) - ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2))",
-      "statement_sha256": "09c654494ac9310c9cdf1c7c59ef9c2dc90585c37553b83461c0ea3ca3aac663",
-      "statement_typed": "∀ (H c : Nat), H % 2 = 0 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : Int) * (↑(H / 2) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2)) : Int)"
+      "statement": "∀ (H c : ℕ), H % 2 = 0 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) * ↑(H / 2) - ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) - ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2))",
+      "statement_sha256": "0e9f7b03d4c957241fa5baaada5d2aabcafa82bedcd9af6f3ffc7cce526207ad",
+      "statement_typed": "∀ (H c : ℕ), H % 2 = 0 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : ℤ) * (↑(H / 2) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2)) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-      "statement": "∀ (H c : Nat), H % 2 = 1 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) * ↑((H + 1) / 2) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) + ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2))",
-      "statement_sha256": "bf575beee7acd6ba39bef9743ad0dec40cf65eab24a089928aab10f101351f22",
-      "statement_typed": "∀ (H c : Nat), H % 2 = 1 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : Int) * (↑((H + 1) / 2) : Int) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) : Int) + (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2)) : Int)"
+      "statement": "∀ (H c : ℕ), H % 2 = 1 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) * ↑((H + 1) / 2) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) + ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2))",
+      "statement_sha256": "417335c7a1557568bb3942a579416c03715c32aaf126dc08aea4798b4302c79d",
+      "statement_typed": "∀ (H c : ℕ), H % 2 = 1 → OddPartHooksQuZangConjectureFails.Spec.Plin H c = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : ℤ) * (↑((H + 1) / 2) : ℤ) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount (c / 2)) : ℤ) + (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount (c / 2)) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.Rrow 0 (2 * s + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.Rrow 1 (2 * s) + OddPartHooksQuZangConjectureFails.Spec.pcount s + OddPartHooksQuZangConjectureFails.Spec.Tcount s",
-      "statement_sha256": "1c657f57c8abeee2b04d04e5bccf019421d96ead7598637435a9f63a0183bde7"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.Rrow 0 (2 * s + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.Rrow 1 (2 * s) + OddPartHooksQuZangConjectureFails.Spec.pcount s + OddPartHooksQuZangConjectureFails.Spec.Tcount s",
+      "statement_sha256": "77ff35b1f7b3804c37350e780028dfe0f59ea7e7f2663fa508610251a382d53e"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero",
-      "statement": "∀ (c : Nat), OddPartHooksQuZangConjectureFails.Spec.Rrow 1 c ≤ OddPartHooksQuZangConjectureFails.Spec.Rrow 0 (c + 1)",
-      "statement_sha256": "ea77999be5090d62e2c77b4846d74f889ce7ff1392cc6b12906b8e0a6cd5acad"
+      "statement": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.Rrow 1 c ≤ OddPartHooksQuZangConjectureFails.Spec.Rrow 0 (c + 1)",
+      "statement_sha256": "5323052d80218ae20de8aec73f8ea70be0cf659a3a4fba01d29861565c523668"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.Tcount s = OddPartHooksQuZangConjectureFails.Spec.tauConv s",
-      "statement_sha256": "19b096d3dc896faf92fc58608a53b2de838eae2ee5fe8dd48aa0d0c664e1a46f"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.Tcount s = OddPartHooksQuZangConjectureFails.Spec.tauConv s",
+      "statement_sha256": "d4a6b25c2ef9dc60dfafeede2497fd14d8271b4903394e4709043a58bcbb3f0b"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.altArr s s = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s))",
-      "statement_sha256": "ee209d535117674f969af51c37e528be47a3873e527a0ae37992139b002128ab",
-      "statement_typed": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.altArr s s = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) : Int) - 2 * ((↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : Int) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s) : Int))"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.altArr s s = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s))",
+      "statement_sha256": "9b53be3db427ea1264569b5918e3f3e1daafef3267776e6cae1866e46ecf5ae7",
+      "statement_typed": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.altArr s s = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) : ℤ) - 2 * ((↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : ℤ) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s) : ℤ))"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
-      "statement": "∀ (d j : Nat), j < d → (List.map (fun (r : Nat) => (if r % 2 = 0 then 1 else -1) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) * ↑r ^ j) (List.range (d + 1))).sum = 0",
-      "statement_sha256": "eb0c8f023b2649a603770e0240312fe42a7231e6d09064643a360414493b744a",
-      "statement_typed": "∀ (d j : Nat), j < d → (List.map (fun (r : Nat) => (if r % 2 = 0 then 1 else -1) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) : Int) * (↑r : Int) ^ j) (List.range (d + 1))).sum = 0"
+      "statement": "∀ (d j : ℕ), j < d → (List.map (fun (r : ℕ) => (if r % 2 = 0 then 1 else -1) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) * ↑r ^ j) (List.range (d + 1))).sum = 0",
+      "statement_sha256": "0f1b3d5be8eeb886b5dc21162e39ec5d0466dd93adc6d4a5ba239e5386b25b69",
+      "statement_typed": "∀ (d j : ℕ), j < d → (List.map (fun (r : ℕ) => (if r % 2 = 0 then 1 else -1) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) : ℤ) * (↑r : ℤ) ^ j) (List.range (d + 1))).sum = 0"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio",
-      "statement": "∀ (H n : Nat), 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b H n) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => ↑(OddPartHooksQuZangConjectureFails.Spec.qodd m)) (OddPartHooksQuZangConjectureFails.Spec.ratio H) n",
-      "statement_sha256": "076d0195062025b363b7ec2bd13370d814983a54cec2511151447cfbbb555b3a",
-      "statement_typed": "∀ (H n : Nat), 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b H n) : Int) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => (↑(OddPartHooksQuZangConjectureFails.Spec.qodd m) : Int)) (OddPartHooksQuZangConjectureFails.Spec.ratio H) n"
+      "statement": "∀ (H n : ℕ), 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b H n) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => ↑(OddPartHooksQuZangConjectureFails.Spec.qodd m)) (OddPartHooksQuZangConjectureFails.Spec.ratio H) n",
+      "statement_sha256": "90c3f9e3f68295eb86f89cc94dbc67086cfb2a19736e242c1e7f5e41b23e7bc4",
+      "statement_typed": "∀ (H n : ℕ), 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b H n) : ℤ) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => (↑(OddPartHooksQuZangConjectureFails.Spec.qodd m) : ℤ)) (OddPartHooksQuZangConjectureFails.Spec.ratio H) n"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.bands",
-      "statement": "∀ (k n : Nat), k % 2 = 0 → 8 ≤ k → k ≤ 60 → n ≠ k + 1 → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 3 ≤ n ∧ (n - k) % 2 = 1 ∧ n - k ≤ OddPartHooksQuZangConjectureFails.Spec.cmax k)",
-      "statement_sha256": "ffef79a7a4f2464cded03fd54b10b0fb4e08f00826b612c5ff7cb79803e25df1"
+      "statement": "∀ (k n : ℕ), k % 2 = 0 → 8 ≤ k → k ≤ 60 → n ≠ k + 1 → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 3 ≤ n ∧ (n - k) % 2 = 1 ∧ n - k ≤ OddPartHooksQuZangConjectureFails.Spec.cmax k)",
+      "statement_sha256": "b3c9a12115cbcdb3b608893525146f7cc55f87ff8150cf3169afe7bea53ba13e"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-      "statement": "∀ (h d : Nat), (List.map (fun (r : Nat) => (if r % 2 = 0 then 1 else -1) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom (h + d) d) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) / ↑(h + 1 + r)) (List.range (d + 1))).sum = 1 / ↑(h + d + 1)",
-      "statement_sha256": "2a9965eb069263c1c50a6d061062375b8eb9ff47557694d353ae3c22fffb7305",
-      "statement_typed": "∀ (h d : Nat), (List.map (fun (r : Nat) => (if r % 2 = 0 then 1 else -1) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom (h + d) d) : Rat) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) : Rat) / (↑(h + 1 + r) : Rat)) (List.range (d + 1))).sum = 1 / (↑(h + d + 1) : Rat)"
+      "statement": "∀ (h d : ℕ), (List.map (fun (r : ℕ) => (if r % 2 = 0 then 1 else -1) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom (h + d) d) * ↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) / ↑(h + 1 + r)) (List.range (d + 1))).sum = 1 / ↑(h + d + 1)",
+      "statement_sha256": "25cf7ce39da0c1ff33f392d2578141f452be02b9db020a1c6cfa73b0490be0bd",
+      "statement_typed": "∀ (h d : ℕ), (List.map (fun (r : ℕ) => (if r % 2 = 0 then 1 else -1) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom (h + d) d) : ℚ) * (↑(OddPartHooksQuZangConjectureFails.Spec.binom d r) : ℚ) / (↑(h + 1 + r) : ℚ)) (List.range (d + 1))).sum = 1 / (↑(h + d + 1) : ℚ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.cArr_eq",
-      "statement": "∀ (c : Nat), OddPartHooksQuZangConjectureFails.Spec.cArr c = ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c)",
-      "statement_sha256": "e7de7e62970750fc924e6760e30e8faa8821bbc7409d2cc376b7d05907bb8ae1",
-      "statement_typed": "∀ (c : Nat), OddPartHooksQuZangConjectureFails.Spec.cArr c = (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : Int)"
+      "statement": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.cArr c = ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c)",
+      "statement_sha256": "922b92bf64ecab6b1f9924881005c4b65c18eb14e31f030a68ce3dc2867b0243",
+      "statement_typed": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.cArr c = (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compB",
-      "statement": "∀ (c H : Nat), c ≤ H → 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin H c else 0) + ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow (H % 2) c) + ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c)",
-      "statement_sha256": "1eaf4da34fa1648d45c219e7cc73ed28a5447c2f464cf1848eadaa47db12d4f4",
-      "statement_typed": "∀ (c H : Nat), c ≤ H → 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : Int) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin H c else 0) + (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow (H % 2) c) : Int) + (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : Int)"
+      "statement": "∀ (c H : ℕ), c ≤ H → 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin H c else 0) + ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow (H % 2) c) + ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c)",
+      "statement_sha256": "21a3feea2301708be91b1d71b758963b5da34a64129ce258e1cc8bd41203a210",
+      "statement_typed": "∀ (c H : ℕ), c ≤ H → 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : ℤ) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin H c else 0) + (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow (H % 2) c) : ℤ) + (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
-      "statement": "∀ (c H : Nat), c % 2 = 0 → c ≤ H → 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) + ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
-      "statement_sha256": "b1930bff9f05285302a90802432a35db1abcce958826dbefe6a49b1fcc312efe",
-      "statement_typed": "∀ (c H : Nat), c % 2 = 0 → c ≤ H → 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c)) : Int) = (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : Int) + (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : Int)"
+      "statement": "∀ (c H : ℕ), c % 2 = 0 → c ≤ H → 1 ≤ H → ↑(OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) + ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
+      "statement_sha256": "0fd02b43eecd9985a1dd0d459e955e34b525a9d7ea04a78033d2a61f0268396d",
+      "statement_typed": "∀ (c H : ℕ), c % 2 = 0 → c ≤ H → 1 ≤ H → (↑(OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c)) : ℤ) = (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : ℤ) + (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
-      "statement": "∀ (c H : Nat), c % 2 = 1 → c ≤ H → OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c) = OddPartHooksQuZangConjectureFails.Spec.b H (H + c)",
-      "statement_sha256": "b915733276d02dbf4b2b48c5185ed96828618b0b037f14674d1849e905e9d0c9"
+      "statement": "∀ (c H : ℕ), c % 2 = 1 → c ≤ H → OddPartHooksQuZangConjectureFails.Spec.b (H + 2) (H + 2 + c) = OddPartHooksQuZangConjectureFails.Spec.b H (H + c)",
+      "statement_sha256": "93efe9464a632adfc11aeb63eb24388e384f6983b6b721efd5ce24b4cef54874"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
-      "statement": "∀ (c : Nat), 2 ≤ c → ↑(OddPartHooksQuZangConjectureFails.Spec.b (c - 1) (2 * c - 1)) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin (c - 1) c else 0) + ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ((c - 1) % 2) c) + ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) + if c % 2 = 0 then 1 else -1",
-      "statement_sha256": "e0d85fe72e13a82239026e74c0fce7e2c6daa6ffc8f3476793c53cf70833d535",
-      "statement_typed": "∀ (c : Nat), 2 ≤ c → (↑(OddPartHooksQuZangConjectureFails.Spec.b (c - 1) (2 * c - 1)) : Int) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin (c - 1) c else 0) + (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ((c - 1) % 2) c) : Int) + (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : Int) + if c % 2 = 0 then 1 else -1"
+      "statement": "∀ (c : ℕ), 2 ≤ c → ↑(OddPartHooksQuZangConjectureFails.Spec.b (c - 1) (2 * c - 1)) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin (c - 1) c else 0) + ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ((c - 1) % 2) c) + ↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) + if c % 2 = 0 then 1 else -1",
+      "statement_sha256": "292abc11c7040b301ff41acb1457b9cff22e92d90fb80e68890e7d146a415883",
+      "statement_typed": "∀ (c : ℕ), 2 ≤ c → (↑(OddPartHooksQuZangConjectureFails.Spec.b (c - 1) (2 * c - 1)) : ℤ) = (if c % 2 = 0 then OddPartHooksQuZangConjectureFails.Spec.Plin (c - 1) c else 0) + (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ((c - 1) % 2) c) : ℤ) + (↑(OddPartHooksQuZangConjectureFails.Spec.Ccount c) : ℤ) + if c % 2 = 0 then 1 else -1"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "statement": "∃ (k0 : ℕ) (C_W : ℝ) (C_N : ℝ), 5 ≤ k0 ∧ 0 < C_W ∧ 0 < C_N ∧ ∀ (k : ℕ), k % 2 = 1 → k0 ≤ k → ∃ (y0 : ℝ), (1 / 2 ≤ y0 ∧ y0 ≤ 1 ∧ OddPartHooksQuZangConjectureFails.Spec.FkReal k y0 = 0 ∧ ∀ (y : ℝ), 1 / 2 ≤ y → OddPartHooksQuZangConjectureFails.Spec.FkReal k y = 0 → y = y0) ∧ (∀ (n : ℕ), 1 / 2 ≤ OddPartHooksQuZangConjectureFails.Spec.crossingY k n → OddPartHooksQuZangConjectureFails.Spec.crossingY k n < y0 - C_W / ↑k ^ 3 → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n < OddPartHooksQuZangConjectureFails.Spec.b k n) ∧ (∀ (n : ℕ), y0 + C_W / ↑k ^ 3 < OddPartHooksQuZangConjectureFails.Spec.crossingY k n → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) ∧ ∃ (Nstar : ℕ), 1 ≤ Nstar ∧ OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (Nstar - 1) ≤ OddPartHooksQuZangConjectureFails.Spec.b k (Nstar - 1) ∧ (∀ (n : ℕ), Nstar ≤ n → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) ∧ OddPartHooksQuZangConjectureFails.Spec.crossingY k (Nstar - 1) ≤ y0 + C_W / ↑k ^ 3 ∧ y0 - C_W / ↑k ^ 3 ≤ OddPartHooksQuZangConjectureFails.Spec.crossingY k Nstar ∧ |↑Nstar / (Real.pi ^ 2 / 12 * ↑k ^ 3 * (↑k + 1)) - (1 - (7 / 12 + 6 / Real.pi ^ 2) / ↑k ^ 2)| ≤ C_N / ↑k ^ 3",
+      "statement_sha256": "42e0ec16de884d674c6f7b30692e929c39d2dbd96824180b826309c332314686",
+      "statement_typed": "∃ (k0 : ℕ) (C_W : ℝ) (C_N : ℝ), 5 ≤ k0 ∧ 0 < C_W ∧ 0 < C_N ∧ ∀ (k : ℕ), k % 2 = 1 → k0 ≤ k → ∃ (y0 : ℝ), (1 / 2 ≤ y0 ∧ y0 ≤ 1 ∧ OddPartHooksQuZangConjectureFails.Spec.FkReal k y0 = 0 ∧ ∀ (y : ℝ), 1 / 2 ≤ y → OddPartHooksQuZangConjectureFails.Spec.FkReal k y = 0 → y = y0) ∧ (∀ (n : ℕ), 1 / 2 ≤ OddPartHooksQuZangConjectureFails.Spec.crossingY k n → OddPartHooksQuZangConjectureFails.Spec.crossingY k n < y0 - C_W / (↑k : ℝ) ^ 3 → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n < OddPartHooksQuZangConjectureFails.Spec.b k n) ∧ (∀ (n : ℕ), y0 + C_W / (↑k : ℝ) ^ 3 < OddPartHooksQuZangConjectureFails.Spec.crossingY k n → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) ∧ ∃ (Nstar : ℕ), 1 ≤ Nstar ∧ OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (Nstar - 1) ≤ OddPartHooksQuZangConjectureFails.Spec.b k (Nstar - 1) ∧ (∀ (n : ℕ), Nstar ≤ n → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) ∧ OddPartHooksQuZangConjectureFails.Spec.crossingY k (Nstar - 1) ≤ y0 + C_W / (↑k : ℝ) ^ 3 ∧ y0 - C_W / (↑k : ℝ) ^ 3 ≤ OddPartHooksQuZangConjectureFails.Spec.crossingY k Nstar ∧ |(↑Nstar : ℝ) / (Real.pi ^ 2 / 12 * (↑k : ℝ) ^ 3 * ((↑k : ℝ) + 1)) - (1 - (7 / 12 + 6 / Real.pi ^ 2) / (↑k : ℝ) ^ 2)| ≤ C_N / (↑k : ℝ) ^ 3"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
-      "statement": "∀ (k C n : Nat), 1 ≤ k → (∀ (m : Nat), m ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gmaj k C m) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)",
-      "statement_sha256": "3faf44ccbabf6dfdd6599e3fcf43e904f8cabc006b37515e9a23b07cd200d4e8",
-      "statement_typed": "∀ (k C n : Nat), 1 ≤ k → (∀ (m : Nat), m ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gmaj k C m) → 2 * (↑k : Int) * ((↑k : Int) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : Int)) ≤ (↑C : Int) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : Int)"
+      "statement": "∀ (k C n : ℕ), 1 ≤ k → (∀ m ≤ n, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gmaj k C m) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)",
+      "statement_sha256": "4e4482a782a22721c7e48bdee7f177bb37c95976245a68fd6d0226b224f71f77",
+      "statement_typed": "∀ (k C n : ℕ), 1 ≤ k → (∀ m ≤ n, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gmaj k C m) → 2 * (↑k : ℤ) * ((↑k : ℤ) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : ℤ)) ≤ (↑C : ℤ) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
-      "statement": "∀ (u h k C B n : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → 1 ≤ k → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ (i : Nat), i < h → OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ (i : Nat), i < h → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : Nat), 1 ≤ t → t < u - 1 → ∀ (m : Nat), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ (m : Nat), m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)",
-      "statement_sha256": "89794c37861a39fd4832cf1c0ed0be45a67beaba9f8bd6fb2e2a35ff65719809",
-      "statement_typed": "∀ (u h k C B n : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → 1 ≤ k → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ (i : Nat), i < h → OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ (i : Nat), i < h → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : Nat), 1 ≤ t → t < u - 1 → ∀ (m : Nat), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ (m : Nat), m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → 2 * (↑k : Int) * ((↑k : Int) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : Int)) ≤ (↑C : Int) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : Int)"
+      "statement": "∀ (u h k C B n : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → 1 ≤ k → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ i < h, OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ i < h, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : ℕ), 1 ≤ t → t < u - 1 → ∀ (m : ℕ), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ m < B, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)",
+      "statement_sha256": "7759ad7e85a49fe35ddbca2e88d6bee86724b9cdb61aad126d512597eaa65ba3",
+      "statement_typed": "∀ (u h k C B n : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → 1 ≤ k → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ i < h, OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ i < h, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → (∀ (t : ℕ), 1 ≤ t → t < u - 1 → ∀ (m : ℕ), B - h ≤ m → m < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) m) → (∀ m < B, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.Gser u k C m) → 2 * (↑k : ℤ) * ((↑k : ℤ) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : ℤ)) ≤ (↑C : ℤ) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
-      "statement": "∀ (k C M J c0 Nstar n : Nat), 1 ≤ k → J + 32 ≤ M → Nstar ≤ M → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : Nat), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → (M ≤ n → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)) → (∀ (m : Nat), m < M → (OddPartHooksQuZangConjectureFails.Spec.b k m < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) m ↔ k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1 ∨ Nstar ≤ m)) → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1 ∨ Nstar ≤ n)",
-      "statement_sha256": "832ca2717f9da2d29a544cfa9507673c4b22c5f2320fa684d79eb340bbac64da",
-      "statement_typed": "∀ (k C M J c0 Nstar n : Nat), 1 ≤ k → J + 32 ≤ M → Nstar ≤ M → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : Nat), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → (M ≤ n → 2 * (↑k : Int) * ((↑k : Int) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : Int)) ≤ (↑C : Int) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : Int)) → (∀ (m : Nat), m < M → (OddPartHooksQuZangConjectureFails.Spec.b k m < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) m ↔ k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1 ∨ Nstar ≤ m)) → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1 ∨ Nstar ≤ n)"
+      "statement": "∀ (k C M J c0 Nstar n : ℕ), 1 ≤ k → J + 32 ≤ M → Nstar ≤ M → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : ℕ), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → (M ≤ n → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n)) → (∀ m < M, OddPartHooksQuZangConjectureFails.Spec.b k m < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) m ↔ k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1 ∨ Nstar ≤ m) → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1 ∨ Nstar ≤ n)",
+      "statement_sha256": "a443f90f77a9ef35265bc1f34c76983d1ee5b12f4036ccaa8ade8d63c264acac",
+      "statement_typed": "∀ (k C M J c0 Nstar n : ℕ), 1 ≤ k → J + 32 ≤ M → Nstar ≤ M → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : ℕ), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → (M ≤ n → 2 * (↑k : ℤ) * ((↑k : ℤ) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : ℤ)) ≤ (↑C : ℤ) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : ℤ)) → (∀ m < M, OddPartHooksQuZangConjectureFails.Spec.b k m < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) m ↔ k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1 ∨ Nstar ≤ m) → (OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n ↔ k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1 ∨ Nstar ≤ n)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
-      "statement": "∀ (k C M J n : Nat), 1 ≤ k → J + 32 ≤ M → M ≤ n → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : Nat), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n",
-      "statement_sha256": "523070517953ce075b6c0eee269fa9027d6c4e304b82ce4d68b11f6ee9d49c8b",
-      "statement_typed": "∀ (k C M J n : Nat), 1 ≤ k → J + 32 ≤ M → M ≤ n → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : Nat), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → 2 * (↑k : Int) * ((↑k : Int) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : Int)) ≤ (↑C : Int) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : Int) → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n"
+      "statement": "∀ (k C M J n : ℕ), 1 ≤ k → J + 32 ≤ M → M ≤ n → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : ℕ), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n)) ≤ ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n",
+      "statement_sha256": "d1c9673153ad1b27b8a9f6c30b182e2e04e3371de44a90165f747edff82a8906",
+      "statement_typed": "∀ (k C M J n : ℕ), 1 ≤ k → J + 32 ≤ M → M ≤ n → C * OddPartHooksQuZangConjectureFails.Spec.qodd M < OddPartHooksQuZangConjectureFails.Spec.qWindow M J → (∀ (r : ℕ), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → 2 * (↑k : ℤ) * ((↑k : ℤ) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : ℤ)) ≤ (↑C : ℤ) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : ℤ) → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n"
+    },
+    {
+      "name": "OddPartHooksQuZangConjectureFails.Spec.compD",
+      "statement": "∀ (k c : ℕ), k % 2 = 0 → 20 ≤ k → 1 ≤ c → c ≤ k → (OddPartHooksQuZangConjectureFails.Spec.b k (k + c) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ↔ c % 2 = 1)",
+      "statement_sha256": "9239e9cf1490634a2869fe14b005363899eea82bd0201d1982e87fc3029aa908"
+    },
+    {
+      "name": "OddPartHooksQuZangConjectureFails.Spec.compD_diag",
+      "statement": "∀ (m : ℕ), 9 ≤ m → OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 2) (4 * m + 3) < OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 3) (4 * m + 3)",
+      "statement_sha256": "554cd1a048f4e2bc4049a939946a3de0ec8eded74b8028764410f2425bca0dd1"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints",
-      "statement": "∀ (m : Nat), 9 ≤ m → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt (2 * m + 1) → OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 2) (4 * m + 3) < OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 3) (4 * m + 3)",
-      "statement_sha256": "f6c8ba78298a96b5393004cf6ca4d73d01cfe8cd64103be937cdcd6e9c04db3c"
+      "statement": "∀ (m : ℕ), 9 ≤ m → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt (2 * m + 1) → OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 2) (4 * m + 3) < OddPartHooksQuZangConjectureFails.Spec.b (2 * m + 3) (4 * m + 3)",
+      "statement_sha256": "773b99fed6f78003797edeaf17616a1b55e21129924a8dfbd28ddf34a89eb893"
+    },
+    {
+      "name": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint",
+      "statement": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c",
+      "statement_sha256": "8b795d201aca8a6cf954174e0257b51e2f50bce86e6941157cddb148c40899e9"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19",
-      "statement": "∀ (c : Nat), c ≤ 19 → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c",
-      "statement_sha256": "1e9605e3205b576ce4c4596343029f8854482dc60b401b406586e01fef07a2c2"
+      "statement": "∀ c ≤ 19, OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c",
+      "statement_sha256": "a999f59781f80ff09ad6dea8a77b01424129e527aa04416a74501a0c6891060d"
+    },
+    {
+      "name": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+      "statement": "∀ (k c : ℕ), k % 2 = 0 → c % 2 = 0 → 2 ≤ c → c ≤ k → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b k (k + c)",
+      "statement_sha256": "6128ceb921e3bf373d963243a87e532425bb92e8ae508e4e978bd75ee2f7b631"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint",
-      "statement": "∀ (s : Nat), 332 ≤ s → OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 1) (4 * s) ≤ OddPartHooksQuZangConjectureFails.Spec.b (2 * s) (4 * s)",
-      "statement_sha256": "3d1c5714506d39c146011eda7f7934c96f15908d1d78814950bd3ad61f91c3b3"
+      "statement": "∀ (s : ℕ), 332 ≤ s → OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 1) (4 * s) ≤ OddPartHooksQuZangConjectureFails.Spec.b (2 * s) (4 * s)",
+      "statement_sha256": "fbf4951c543bd690742cbdaaebbddbc673c2be93f2237bf4241056800b0a56fb"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
-      "statement": "∀ (k c : Nat), k % 2 = 0 → c % 2 = 0 → 2 ≤ c → c ≤ k → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b k (k + c)",
-      "statement_sha256": "b8d70edff974de4f48c4b62ffb426d857dcaa530d24f22bea8aa8ee3da550a63"
+      "statement": "∀ (k c : ℕ), k % 2 = 0 → c % 2 = 0 → 2 ≤ c → c ≤ k → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c → OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ≤ OddPartHooksQuZangConjectureFails.Spec.b k (k + c)",
+      "statement_sha256": "0a027b6440e4e1d26c224a49334181205369061f7b25aa52d9a7992826be486b"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-      "statement": "∀ (c k : Nat), c % 2 = 0 → 2 ≤ c → c ≤ k → ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) + ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
-      "statement_sha256": "f07faab985da7646950c3dbe01fd9d960c078b7bc7fd032292aa6e3010876403",
-      "statement_typed": "∀ (c k : Nat), c % 2 = 0 → 2 ≤ c → c ≤ k → (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) : Int) = (↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) : Int) + (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : Int)"
+      "statement": "∀ (c k : ℕ), c % 2 = 0 → 2 ≤ c → c ≤ k → ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) + ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
+      "statement_sha256": "38153f34b1cefa5ced7b1fa1e02576e9fcf2a83f3f5e9efb9be0801d3cd49e66",
+      "statement_typed": "∀ (c k : ℕ), c % 2 = 0 → 2 ≤ c → c ≤ k → (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) : ℤ) = (↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) : ℤ) + (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint",
-      "statement": "∀ (s : Nat), 332 ≤ s → OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 2) (4 * s + 3) < OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 3) (4 * s + 3)",
-      "statement_sha256": "a5f32c913aedc235bda76800b7a7e3334a45242b380cd2c5bde765d43254131b"
+      "statement": "∀ (s : ℕ), 332 ≤ s → OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 2) (4 * s + 3) < OddPartHooksQuZangConjectureFails.Spec.b (2 * s + 3) (4 * s + 3)",
+      "statement_sha256": "604748aabc2575c59b528033c70184db4772470f886a2f0ebcacc7c7566dcc4a"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-      "statement": "∀ (c k : Nat), c % 2 = 1 → c ≤ k → ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
-      "statement_sha256": "e72272a4f9b70e412c1367f5ef7387edfe59dbc65b4e7b54f55dcc538dc26af7",
-      "statement_typed": "∀ (c k : Nat), c % 2 = 1 → c ≤ k → (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) : Int) = (↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : Int)"
+      "statement": "∀ (c k : ℕ), c % 2 = 1 → c ≤ k → ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) = ↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) - ↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2))",
+      "statement_sha256": "2bb079f8898e77b973837165788a15fd70368dc78a64815cc2c669032a0dbc5b",
+      "statement_typed": "∀ (c k : ℕ), c % 2 = 1 → c ≤ k → (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 2) (k + 2 + c)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 3) (k + 2 + c)) : ℤ) = (↑(OddPartHooksQuZangConjectureFails.Spec.b k (k + c)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c)) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.pcount (c / 2)) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
-      "statement": "∀ (k c : Nat), k % 2 = 0 → 20 ≤ k → 1 ≤ c → c ≤ k → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c → (OddPartHooksQuZangConjectureFails.Spec.b k (k + c) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ↔ c % 2 = 1)",
-      "statement_sha256": "3054e81046a16d8096588446c55c5a59b67698f7bed390ee5a75287c6b55d678"
+      "statement": "∀ (k c : ℕ), k % 2 = 0 → 20 ≤ k → 1 ≤ c → c ≤ k → OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c → (OddPartHooksQuZangConjectureFails.Spec.b k (k + c) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + c) ↔ c % 2 = 1)",
+      "statement_sha256": "cfdec891b4ba724e3da81662e112c046e248286ef1481a9063b6d85f7917a414"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false",
@@ -1891,12 +2033,12 @@
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
-      "statement": "∀ (k C n : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => ↑(OddPartHooksQuZangConjectureFails.Spec.qBig m)) (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) - 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n))",
-      "statement_sha256": "d33ade29c78d0fb912e399cbaf18928b0ba746903d026edbcc0951dc39545d3a",
-      "statement_typed": "∀ (k C n : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => (↑(OddPartHooksQuZangConjectureFails.Spec.qBig m) : Int)) (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = (↑C : Int) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : Int) - 2 * (↑k : Int) * ((↑k : Int) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : Int) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : Int))"
+      "statement": "∀ (k C n : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => ↑(OddPartHooksQuZangConjectureFails.Spec.qBig m)) (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = ↑C * ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) - ↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) - 2 * ↑k * (↑k + 1) * (↑(OddPartHooksQuZangConjectureFails.Spec.b k n) - ↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n))",
+      "statement_sha256": "03a47b4fe39c48e2f6466147477abd519fa376100b86a928b4c98e144fcceed1",
+      "statement_typed": "∀ (k C n : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => (↑(OddPartHooksQuZangConjectureFails.Spec.qBig m) : ℤ)) (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = (↑C : ℤ) * (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.Qsum n) : ℤ) - 2 * (↑k : ℤ) * ((↑k : ℤ) + 1) * ((↑(OddPartHooksQuZangConjectureFails.Spec.b k n) : ℤ) - (↑(OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n) : ℤ))"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
@@ -1905,113 +2047,113 @@
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.eight_T_le",
-      "statement": "∀ (s : Nat), 8 * OddPartHooksQuZangConjectureFails.Spec.Tcount s ≤ (s + 199) * OddPartHooksQuZangConjectureFails.Spec.pcount s",
-      "statement_sha256": "c685fcb8f5b6097d5d4ae3615dd2d6c1d41e5f5bc5ec4ceed4b81d41a6dcb167"
+      "statement": "∀ (s : ℕ), 8 * OddPartHooksQuZangConjectureFails.Spec.Tcount s ≤ (s + 199) * OddPartHooksQuZangConjectureFails.Spec.pcount s",
+      "statement_sha256": "c9aa49f716a906bcaeaa7367da9763d38e3ada7400ec4eef837e7e784c0be314"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff",
-      "statement": "∀ (c : Nat), OddPartHooksQuZangConjectureFails.Spec.endpointCheck c = true ↔ OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c",
-      "statement_sha256": "334a62b26a851a813dee34610041709ea4cfa0aa6a096e3af51f0125fe71688c"
+      "statement": "∀ (c : ℕ), OddPartHooksQuZangConjectureFails.Spec.endpointCheck c = true ↔ OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt c",
+      "statement_sha256": "f9de4795aa839c4bcba7090769c2b6a6c58181bec45b5c9c8a365d8c11442092"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
-      "statement": "∀ (k : Nat), k % 2 = 0 → 10 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3)",
-      "statement_sha256": "f01b0b62712ac3a293efc46d79888163cb38ab234b162b947b80c58edbf1c521"
+      "statement": "∀ (k : ℕ), k % 2 = 0 → 10 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3)",
+      "statement_sha256": "0196bb53cfe0b1dae7d238001c1fc76192b1929dd48966840517c89c98866c20"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff",
-      "statement": "∀ (k : Nat), 3 ≤ k → (OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) ↔ 9 ≤ k)",
-      "statement_sha256": "388e8544590b018bb18753db2f45701aebd5878d8465210d78da441e4ab7a9e6"
+      "statement": "∀ (k : ℕ), 3 ≤ k → (OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) ↔ 9 ≤ k)",
+      "statement_sha256": "f3e84720bdd809bd20c886d4bdac4eac25008a6ccfaf99ad0bb806c31aef39aa"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.five_T_lt",
-      "statement": "∀ (s : Nat), 332 ≤ s → 5 * OddPartHooksQuZangConjectureFails.Spec.Tcount s < s * OddPartHooksQuZangConjectureFails.Spec.pcount s",
-      "statement_sha256": "5d3d26fd7e206f3c086550cb16d5cc48160ea6dcc4d114d47d71d35bf01b6fd9"
+      "statement": "∀ (s : ℕ), 332 ≤ s → 5 * OddPartHooksQuZangConjectureFails.Spec.Tcount s < s * OddPartHooksQuZangConjectureFails.Spec.pcount s",
+      "statement_sha256": "c847f772bfea15912b00b81d0f94e0786196478fbe4cd3aaf07877d2f4dd0000"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.grid_collapse",
-      "statement": "∀ (l d n : Nat), OddPartHooksQuZangConjectureFails.Spec.gridArm l d n = OddPartHooksQuZangConjectureFails.Spec.gridRef l d n",
-      "statement_sha256": "82f2326f4b5c22aa9a5477bd702836fc31ea7757ea8801d9cc05754802d562c7"
+      "statement": "∀ (l d n : ℕ), OddPartHooksQuZangConjectureFails.Spec.gridArm l d n = OddPartHooksQuZangConjectureFails.Spec.gridRef l d n",
+      "statement_sha256": "2686533376b158b4b60fc82245da1c725128d3beec37ce831b46b10187993498"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
-      "statement": "∀ (u h k C B : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ (i : Nat), i < h → OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ (i : Nat), i < h → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → ∀ (n : Nat), B ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n",
-      "statement_sha256": "77c6157f66601b9c829aa8382e9b2ee49649ed3a378de0c53f886eebc64c4f31"
+      "statement": "∀ (u h k C B : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (∀ i < h, OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i = 0) → (∀ i < h, 0 ≤ OddPartHooksQuZangConjectureFails.Spec.tailMin u h k C B i) → ∀ (n : ℕ), B ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n",
+      "statement_sha256": "7aba72ecc9a87186a05412bf8b56d75caab62e7299aa5def36c8885bd67c860c"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.img01_eq",
-      "statement": "∀ (H c : Nat), max c 1 ≤ H → OddPartHooksQuZangConjectureFails.Spec.img01 H c = ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c))",
-      "statement_sha256": "7378cb310c919dd8c484ac64d12da5bfc0848c341308b2766153206522ab8935",
-      "statement_typed": "∀ (H c : Nat), max c 1 ≤ H → OddPartHooksQuZangConjectureFails.Spec.img01 H c = (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : Int)"
+      "statement": "∀ (H c : ℕ), max c 1 ≤ H → OddPartHooksQuZangConjectureFails.Spec.img01 H c = ↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c))",
+      "statement_sha256": "e4a18737d132915fcc18114798babb4cf5b68484f4e7e7c9a36b3a9147f9bbb8",
+      "statement_typed": "∀ (H c : ℕ), max c 1 ≤ H → OddPartHooksQuZangConjectureFails.Spec.img01 H c = (↑(OddPartHooksQuZangConjectureFails.Spec.b H (H + c)) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.k_eight",
-      "statement": "∀ (n : Nat), n ≠ 9 → OddPartHooksQuZangConjectureFails.Spec.b 9 n ≤ OddPartHooksQuZangConjectureFails.Spec.b 8 n",
-      "statement_sha256": "8aaa1ea4bd83bcd0121cf6002f4265d9982cd4097b0194feb090173080e0483b"
+      "statement": "∀ (n : ℕ), n ≠ 9 → OddPartHooksQuZangConjectureFails.Spec.b 9 n ≤ OddPartHooksQuZangConjectureFails.Spec.b 8 n",
+      "statement_sha256": "4b5295bebc56ba7a62a92dd8e11dbffe6f7f970a0e9b4c72715d884e0a772bba"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.lArr_eq",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.lArr s = ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s)",
-      "statement_sha256": "bd15a333e374d522af71914fe1653e7f05e0a87e6d439b69c37c18a11e566076",
-      "statement_typed": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.lArr s = (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : Int)"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.lArr s = ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s)",
+      "statement_sha256": "04417798d501aec7a277e6a4d0e663cf9367551817b2ea5ec4b3cf1acc614587",
+      "statement_typed": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.lArr s = (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : ℤ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
-      "statement": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentA k - OddPartHooksQuZangConjectureFails.Spec.laurentA (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDa (if k % 2 = 0 then 1 else -1) ↑k",
-      "statement_sha256": "ce47dc200bbc5629c34446bf34df1ea2d4706c087130e54171038d4519ff82c9",
-      "statement_typed": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentA k - OddPartHooksQuZangConjectureFails.Spec.laurentA (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDa (if k % 2 = 0 then 1 else -1) (↑k : Rat)"
+      "statement": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentA k - OddPartHooksQuZangConjectureFails.Spec.laurentA (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDa (if k % 2 = 0 then 1 else -1) ↑k",
+      "statement_sha256": "39a7df5f30f9d1203e8ec273bd6f0d9ee06a625f49a6ce113e9d9b425762f98c",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentA k - OddPartHooksQuZangConjectureFails.Spec.laurentA (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDa (if k % 2 = 0 then 1 else -1) (↑k : ℚ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
-      "statement": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentE k - OddPartHooksQuZangConjectureFails.Spec.laurentE (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDe (if k % 2 = 0 then 1 else -1) ↑k",
-      "statement_sha256": "47dea639244e10f8290286f46a7cd8fa90a9d20a3210e9be72f45c2972132188",
-      "statement_typed": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentE k - OddPartHooksQuZangConjectureFails.Spec.laurentE (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDe (if k % 2 = 0 then 1 else -1) (↑k : Rat)"
+      "statement": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentE k - OddPartHooksQuZangConjectureFails.Spec.laurentE (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDe (if k % 2 = 0 then 1 else -1) ↑k",
+      "statement_sha256": "cb436ef8dbdad1bad09cc59a2d21ca9149fc286840088990403a1a8e13df528f",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentE k - OddPartHooksQuZangConjectureFails.Spec.laurentE (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDe (if k % 2 = 0 then 1 else -1) (↑k : ℚ)"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Rat"
+        "Nat.cast : ℕ → ℚ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
-      "statement": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentF k - OddPartHooksQuZangConjectureFails.Spec.laurentF (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDf (if k % 2 = 0 then 1 else -1) ↑k",
-      "statement_sha256": "34baf792af7c312e006536e75768acae563a3727c93c3c962ade2782feb74616",
-      "statement_typed": "∀ (k : Nat), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentF k - OddPartHooksQuZangConjectureFails.Spec.laurentF (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDf (if k % 2 = 0 then 1 else -1) (↑k : Rat)"
+      "statement": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentF k - OddPartHooksQuZangConjectureFails.Spec.laurentF (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDf (if k % 2 = 0 then 1 else -1) ↑k",
+      "statement_sha256": "a558acb6e7e05ae4b8162a04545537be19f34f7f185cfb3373fc53c7d36058a9",
+      "statement_typed": "∀ (k : ℕ), 1 ≤ k → OddPartHooksQuZangConjectureFails.Spec.laurentF k - OddPartHooksQuZangConjectureFails.Spec.laurentF (k + 1) = OddPartHooksQuZangConjectureFails.Spec.eqDf (if k % 2 = 0 then 1 else -1) (↑k : ℚ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
-      "statement": "∀ (k n : Nat), k % 2 = 0 → 8 ≤ k → n ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n → 13 ≤ n",
-      "statement_sha256": "378b377caeeb34c6f352d00faaadd54cf672ee2e2c74c0ed87f5347e9b52ca8f"
+      "statement": "∀ (k n : ℕ), k % 2 = 0 → 8 ≤ k → n ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b k n < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) n → 13 ≤ n",
+      "statement_sha256": "0f8a088c12e856e9613a6c5c1d4d7e27c5facfc9697a0d185fff78569b299b72"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
-      "statement": "∀ (k : Nat), k % 2 = 0 → 8 ≤ k → 13 ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b k 13 < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) 13 → k = 10",
-      "statement_sha256": "8f161ee20daf4a923304178be44f142f56b6a6f0c3cf87d81b6139316a6aad07"
+      "statement": "∀ (k : ℕ), k % 2 = 0 → 8 ≤ k → 13 ≠ k + 1 → OddPartHooksQuZangConjectureFails.Spec.b k 13 < OddPartHooksQuZangConjectureFails.Spec.b (k + 1) 13 → k = 10",
+      "statement_sha256": "abe4cca2c9fb24f8bbb231e1d6f27d4a57aa355198fa3b92e23e7f11c68f5339"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.line",
-      "statement": "∀ (k : Nat), 3 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) = (k + 3) / 2",
-      "statement_sha256": "370b98a6040c9bb7438f463436d67119c653da16f959f1c4e7e7016ed041fdaf"
+      "statement": "∀ (k : ℕ), 3 ≤ k → OddPartHooksQuZangConjectureFails.Spec.b k (k + 3) = 5 ∧ OddPartHooksQuZangConjectureFails.Spec.b (k + 1) (k + 3) = (k + 3) / 2",
+      "statement_sha256": "4655da8c0a2457ec34b414fa6a00ce20a11b47bc8b3286c509e9cf53de768df3"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma",
-      "statement": "∀ (s : Nat), s * OddPartHooksQuZangConjectureFails.Spec.pcount s = OddPartHooksQuZangConjectureFails.Spec.sigmaConv s",
-      "statement_sha256": "42fac0376da206f70fbe77d17be55dc57e79cd6f231361bdeb92c6be7726afec"
+      "statement": "∀ (s : ℕ), s * OddPartHooksQuZangConjectureFails.Spec.pcount s = OddPartHooksQuZangConjectureFails.Spec.sigmaConv s",
+      "statement_sha256": "b67991835eadf7186a83710403e067954c4c82330900282677eab1b28c44f1a0"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
-      "statement": "∀ (a : Nat → Int) (h r B : Nat), 1 ≤ h → h ≤ B → (∀ (n : Nat), B ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h r a n) → (∀ (t : Nat), 1 ≤ t → t < r → ∀ (n : Nat), B - h ≤ n → n < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t a n) → (∀ (n : Nat), n < B → 0 ≤ a n) → ∀ (n : Nat), 0 ≤ a n",
-      "statement_sha256": "77026de87522edecd56ac1736b74fe64fb29d2e66feef802326923a82521966f"
+      "statement": "∀ (a : ℕ → ℤ) (h r B : ℕ), 1 ≤ h → h ≤ B → (∀ (n : ℕ), B ≤ n → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h r a n) → (∀ (t : ℕ), 1 ≤ t → t < r → ∀ (n : ℕ), B - h ≤ n → n < B → 0 ≤ OddPartHooksQuZangConjectureFails.Spec.bdiffIter h t a n) → (∀ n < B, 0 ≤ a n) → ∀ (n : ℕ), 0 ≤ a n",
+      "statement_sha256": "3a67c8665622c2af2b68665278f9041f5335adc3a35d5d4b87e5828960eeeb4f"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
@@ -2020,74 +2162,74 @@
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
-      "statement": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.oArr s = ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s)",
-      "statement_sha256": "f5ec9a1510a0d23cdbadfedec43e1979670c46d5749af5bde3e950bd09b52404",
-      "statement_typed": "∀ (s : Nat), OddPartHooksQuZangConjectureFails.Spec.oArr s = (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : Int) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s) : Int)"
+      "statement": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.oArr s = ↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) - 2 * ↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s)",
+      "statement_sha256": "b0deaa40d87a09b414f9bb726688bd7ef3198c152ff8adc137dad82bef4744ad",
+      "statement_typed": "∀ (s : ℕ), OddPartHooksQuZangConjectureFails.Spec.oArr s = (↑(OddPartHooksQuZangConjectureFails.Spec.Tcount s) : ℤ) - 2 * (↑(OddPartHooksQuZangConjectureFails.Spec.Fcount s) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
-      "statement": "∀ {n : Nat} {l : List Nat}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (1, 1) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 1 = OddPartHooksQuZangConjectureFails.Spec.cornerRest l ∧ (n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 1) % 2 = 0",
-      "statement_sha256": "5708e4a9e05731819f4670cdbbf95cce27559a216916f302fe7482cc7ffba1cc"
+      "statement": "∀ {n : ℕ} {l : List ℕ}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (1, 1) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 1 = OddPartHooksQuZangConjectureFails.Spec.cornerRest l ∧ (n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 1) % 2 = 0",
+      "statement_sha256": "d6bbdd917b3520c1b733f4300a3d4a98fe06f59e551a814edf7668690c614b0e"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
-      "statement": "∀ {n : Nat} {l : List Nat} {i : Nat}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (i, 1) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ i → n - OddPartHooksQuZangConjectureFails.Spec.hook l i 1 = OddPartHooksQuZangConjectureFails.Spec.colRest l i",
-      "statement_sha256": "4211a75b720fd015587187bf226bc48e58a3203e1abd24f3d5356f727484bf8b"
+      "statement": "∀ {n : ℕ} {l : List ℕ} {i : ℕ}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (i, 1) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ i → n - OddPartHooksQuZangConjectureFails.Spec.hook l i 1 = OddPartHooksQuZangConjectureFails.Spec.colRest l i",
+      "statement_sha256": "bc018c87875aaedb70d7f0c94bd3b6c1050c6e5c095be2e2c604ef44f30f1fab"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
-      "statement": "∀ {n : Nat} {l : List Nat} {j : Nat}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (1, j) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ j → n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 j = OddPartHooksQuZangConjectureFails.Spec.rowRest l j ∧ ∀ (a : Nat), a ∈ List.drop 1 l → 1 ≤ a - if j ≤ a then 1 else 0",
-      "statement_sha256": "40c3b1cfcaf33061f9749f0176834bb09bdbd331f2f023723b8fc15c122e3126"
+      "statement": "∀ {n : ℕ} {l : List ℕ} {j : ℕ}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (1, j) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ j → n - OddPartHooksQuZangConjectureFails.Spec.hook l 1 j = OddPartHooksQuZangConjectureFails.Spec.rowRest l j ∧ ∀ a ∈ List.drop 1 l, 1 ≤ a - if j ≤ a then 1 else 0",
+      "statement_sha256": "9c81e4b28dd1f865fb77aff9e0cf10623d695e8d28411d14ac24f890f644f705"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
-      "statement": "∀ {n : Nat} {l : List Nat} {i j : Nat}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (i, j) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ i → 2 ≤ j → l.getD (i - 1) 0 + (OddPartHooksQuZangConjectureFails.Spec.conj l j - i + 1) * (j - 1) ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j ∧ OddPartHooksQuZangConjectureFails.Spec.hook l i j + 2 ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j ∧ 4 ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j",
-      "statement_sha256": "c215e46299ca82536179b91b1e2c24f489c0742e6b530c589a6dfded46e19fac"
+      "statement": "∀ {n : ℕ} {l : List ℕ} {i j : ℕ}, l ∈ OddPartHooksQuZangConjectureFails.Spec.oddParts n → (i, j) ∈ OddPartHooksQuZangConjectureFails.Spec.cells l → 2 ≤ i → 2 ≤ j → l.getD (i - 1) 0 + (OddPartHooksQuZangConjectureFails.Spec.conj l j - i + 1) * (j - 1) ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j ∧ OddPartHooksQuZangConjectureFails.Spec.hook l i j + 2 ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j ∧ 4 ≤ n - OddPartHooksQuZangConjectureFails.Spec.hook l i j",
+      "statement_sha256": "839f2b13f41e6871e2925327a654ccf6094e2170167e3266c5998849dc257b54"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.pArr_eq",
-      "statement": "∀ (m s : Nat), s ≤ m → OddPartHooksQuZangConjectureFails.Spec.pArr m s = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount s)",
-      "statement_sha256": "174ad7480e96ff4f7cb0d570767217998cfac49f4b77c87856a5eb0725661fd7",
-      "statement_typed": "∀ (m s : Nat), s ≤ m → OddPartHooksQuZangConjectureFails.Spec.pArr m s = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) : Int)"
+      "statement": "∀ (m s : ℕ), s ≤ m → OddPartHooksQuZangConjectureFails.Spec.pArr m s = ↑(OddPartHooksQuZangConjectureFails.Spec.pcount s)",
+      "statement_sha256": "93c561b4c2fe54c8f6bc3c2dd66ec76c16d04054de18d989eb1346ad476239f4",
+      "statement_typed": "∀ (m s : ℕ), s ≤ m → OddPartHooksQuZangConjectureFails.Spec.pArr m s = (↑(OddPartHooksQuZangConjectureFails.Spec.pcount s) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.pcount_mono",
-      "statement": "∀ {s t : Nat}, s ≤ t → OddPartHooksQuZangConjectureFails.Spec.pcount s ≤ OddPartHooksQuZangConjectureFails.Spec.pcount t",
-      "statement_sha256": "ba0aff24a25414d9060fdc86cddaca51c3bb96e7ce03a0eac08b283000c039a3"
+      "statement": "∀ {s t : ℕ}, s ≤ t → OddPartHooksQuZangConjectureFails.Spec.pcount s ≤ OddPartHooksQuZangConjectureFails.Spec.pcount t",
+      "statement_sha256": "81af345dce359c1e897a5f48e09519e682dea335ac4b51ff1d7f9e357302e039"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig",
-      "statement": "∀ (n : Nat), ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => ↑(OddPartHooksQuZangConjectureFails.Spec.qBig m)) OddPartHooksQuZangConjectureFails.Spec.tFive n",
-      "statement_sha256": "f1f285f19009f6ccd820cc0c13389a4378a7998e09e4cadcde1211c82b659f4f",
-      "statement_typed": "∀ (n : Nat), (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : Int) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : Nat) => (↑(OddPartHooksQuZangConjectureFails.Spec.qBig m) : Int)) OddPartHooksQuZangConjectureFails.Spec.tFive n"
+      "statement": "∀ (n : ℕ), ↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => ↑(OddPartHooksQuZangConjectureFails.Spec.qBig m)) OddPartHooksQuZangConjectureFails.Spec.tFive n",
+      "statement_sha256": "3f8b21db1beb33c3115e4d413f6b4bba4787c2e09bb2cb0235ef08e20a54b160",
+      "statement_typed": "∀ (n : ℕ), (↑(OddPartHooksQuZangConjectureFails.Spec.qodd n) : ℤ) = OddPartHooksQuZangConjectureFails.Spec.conv (fun (m : ℕ) => (↑(OddPartHooksQuZangConjectureFails.Spec.qBig m) : ℤ)) OddPartHooksQuZangConjectureFails.Spec.tFive n"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.qodd_pos",
-      "statement": "∀ (n : Nat), 0 < OddPartHooksQuZangConjectureFails.Spec.qodd n",
-      "statement_sha256": "a62d480b95388db36b7e8a2696d998f379915b4e6f3c61dec5e5ea8562bfed6f"
+      "statement": "∀ (n : ℕ), 0 < OddPartHooksQuZangConjectureFails.Spec.qodd n",
+      "statement_sha256": "14505d745dba86c50a953e0630ffab1a2edc0d4ac3046af77d8e45dc1fc47e26"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
-      "statement": "∀ (j m n : Nat), j + 32 ≤ m → m ≤ n → (∀ (r : Nat), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → OddPartHooksQuZangConjectureFails.Spec.qodd (m - j) * OddPartHooksQuZangConjectureFails.Spec.qodd n ≤ OddPartHooksQuZangConjectureFails.Spec.qodd (n - j) * OddPartHooksQuZangConjectureFails.Spec.qodd m",
-      "statement_sha256": "ce72b291a0f0958b93cf848b61bac8751ea8d30d7730e7ed3941128466105a07"
+      "statement": "∀ (j m n : ℕ), j + 32 ≤ m → m ≤ n → (∀ (r : ℕ), 33 ≤ r → r < n → OddPartHooksQuZangConjectureFails.Spec.qodd (r - 1) * OddPartHooksQuZangConjectureFails.Spec.qodd (r + 1) ≤ OddPartHooksQuZangConjectureFails.Spec.qodd r * OddPartHooksQuZangConjectureFails.Spec.qodd r) → OddPartHooksQuZangConjectureFails.Spec.qodd (m - j) * OddPartHooksQuZangConjectureFails.Spec.qodd n ≤ OddPartHooksQuZangConjectureFails.Spec.qodd (n - j) * OddPartHooksQuZangConjectureFails.Spec.qodd m",
+      "statement_sha256": "a7276c89a59a4670d404d273be52186df2e460ce70f056bee848b68f66150bca"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.rArr_eq",
-      "statement": "∀ (ε c : Nat), ε ≤ 1 → OddPartHooksQuZangConjectureFails.Spec.rArr ε c = ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ε c)",
-      "statement_sha256": "2993c979730ada771b74cc16a233c2f13ace15df8a0ab30e56b7dc8c66c39118",
-      "statement_typed": "∀ (ε c : Nat), ε ≤ 1 → OddPartHooksQuZangConjectureFails.Spec.rArr ε c = (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ε c) : Int)"
+      "statement": "∀ (ε c : ℕ), ε ≤ 1 → OddPartHooksQuZangConjectureFails.Spec.rArr ε c = ↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ε c)",
+      "statement_sha256": "d3c8584f96de171d4168ecdc788931a358aacb4c1eac53789457c5ff15ae9508",
+      "statement_typed": "∀ (ε c : ℕ), ε ≤ 1 → OddPartHooksQuZangConjectureFails.Spec.rArr ε c = (↑(OddPartHooksQuZangConjectureFails.Spec.Rrow ε c) : ℤ)"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
@@ -2096,39 +2238,39 @@
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
-      "statement": "∀ (u h k C n : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n = ↑C * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum u h k n",
-      "statement_sha256": "1b6c4664b565bbe719ac88b018cede6037507b41a1c3497ff6dc3c9ea7d75d34",
-      "statement_typed": "∀ (u h k C n : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n = (↑C : Int) * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum u h k n"
+      "statement": "∀ (u h k C n : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n = ↑C * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum u h k n",
+      "statement_sha256": "3c7031097a4081b816c99f52c56c2f231ca18f78b0e456d8d8cf4dfcf53a1a7f",
+      "statement_typed": "∀ (u h k C n : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) n = (↑C : ℤ) * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum u h k n"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
-      "statement": "∀ (k C n : Nat), OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = ↑C * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum 5 315 k n",
-      "statement_sha256": "9851a644bbd56e31202bf40806c7ccef068aedfcbc40d678217b0b26b51f57e5",
-      "statement_typed": "∀ (k C n : Nat), OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = (↑C : Int) * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum 5 315 k n"
+      "statement": "∀ (k C n : ℕ), OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = ↑C * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum 5 315 k n",
+      "statement_sha256": "65ef695e81818affdd37a206a72b2333aaa970c643e18f9383c0d40bbcddc3c9",
+      "statement_typed": "∀ (k C n : ℕ), OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) n = (↑C : ℤ) * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) n + OddPartHooksQuZangConjectureFails.Spec.tailCompSum 5 315 k n"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
-      "statement": "∀ (u h k C B i j : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) (B + i + h * j) = ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * ↑C * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum u h k B i j + ↑j * OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i",
-      "statement_sha256": "a87a912e5e6ff7fe2adb2e2fb3399a0c029906e677bb84129e983486eb889acd",
-      "statement_typed": "∀ (u h k C B i j : Nat), 1 ≤ u → 1 ≤ h → (∀ (t : Nat), t < u → h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : Int) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) (B + i + h * j) = (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : Int) * (↑C : Int) * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum u h k B i j + (↑j : Int) * OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i"
+      "statement": "∀ (u h k C B i j : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) (B + i + h * j) = ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) * ↑C * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum u h k B i j + ↑j * OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i",
+      "statement_sha256": "c116e0e452a6e7409f8d303928caf328714af599f83c3f0ce0e66453434559d9",
+      "statement_typed": "∀ (u h k C B i j : ℕ), 1 ≤ u → 1 ≤ h → (∀ t < u, h % (2 * t + 1) = 0) → u * h + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : ℤ) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter h (u - 1) (OddPartHooksQuZangConjectureFails.Spec.Gser u k C) (B + i + h * j) = (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale h k) : ℤ) * (↑C : ℤ) * OddPartHooksQuZangConjectureFails.Spec.divX h (OddPartHooksQuZangConjectureFails.Spec.tailPoly u h) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum u h k B i j + (↑j : ℤ) * OddPartHooksQuZangConjectureFails.Spec.tailSlope u h k B i"
     },
     {
       "cast_targets": [
-        "Nat.cast : Nat → Int"
+        "Nat.cast : ℕ → ℤ"
       ],
       "name": "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
-      "statement": "∀ (k C B i j : Nat), 5 * 315 + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) (B + i + 315 * j) = ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) * ↑C * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum 5 315 k B i j + ↑j * OddPartHooksQuZangConjectureFails.Spec.tailSlope 5 315 k B i",
-      "statement_sha256": "fa3d4d7757e513684e0748d5f5b1ad2212ac411d385df66c87d4f836b9d8825b",
-      "statement_typed": "∀ (k C B i j : Nat), 5 * 315 + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) : Int) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) (B + i + 315 * j) = (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) : Int) * (↑C : Int) * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum 5 315 k B i j + (↑j : Int) * OddPartHooksQuZangConjectureFails.Spec.tailSlope 5 315 k B i"
+      "statement": "∀ (k C B i j : ℕ), 5 * 315 + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) (B + i + 315 * j) = ↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) * ↑C * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum 5 315 k B i j + ↑j * OddPartHooksQuZangConjectureFails.Spec.tailSlope 5 315 k B i",
+      "statement_sha256": "62eb6a522fe266110d73a89389af5d7b0e0e2f5165202c63a71373b10a7c4ef9",
+      "statement_typed": "∀ (k C B i j : ℕ), 5 * 315 + OddPartHooksQuZangConjectureFails.Spec.tailNumDeg k ≤ B → (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) : ℤ) * OddPartHooksQuZangConjectureFails.Spec.bdiffIter 315 4 (OddPartHooksQuZangConjectureFails.Spec.Gmaj k C) (B + i + 315 * j) = (↑(OddPartHooksQuZangConjectureFails.Spec.tailScale 315 k) : ℤ) * (↑C : ℤ) * OddPartHooksQuZangConjectureFails.Spec.divX 315 (OddPartHooksQuZangConjectureFails.Spec.tailPoly 5 315) (B + i) + OddPartHooksQuZangConjectureFails.Spec.tailPhiSum 5 315 k B i j + (↑j : ℤ) * OddPartHooksQuZangConjectureFails.Spec.tailSlope 5 315 k B i"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head",
@@ -2137,8 +2279,8 @@
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail",
-      "statement": "∀ (j : Nat), 64 ≤ j → 8 * OddPartHooksQuZangConjectureFails.Spec.tauL j ≤ OddPartHooksQuZangConjectureFails.Spec.sigmaL j",
-      "statement_sha256": "722f5a5ed041bb9e0ac3bd5b47176bc997714f91dc0e876853d6b3c0a7dde68d"
+      "statement": "∀ (j : ℕ), 64 ≤ j → 8 * OddPartHooksQuZangConjectureFails.Spec.tauL j ≤ OddPartHooksQuZangConjectureFails.Spec.sigmaL j",
+      "statement_sha256": "e2805c7d1cbf3a241a6291771fd94e15afc864a8fc77d381274c69736d139e6a"
     },
     {
       "name": "OddPartHooksQuZangConjectureFails.Spec.witness",

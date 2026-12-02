@@ -5,12 +5,15 @@ Authors: Tyler B. Hughes
 -/
 module
 
-/-!
-# Zero-import frozen `Spec` definitions (`OddPartHooksQuZangConjectureFails.SpecDefs`)
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
-Exact pure-`Init` (zero Mathlib imports) mirror of the definitions in `Challenge.lean`,
-ensuring `List.sum` and all typeclass instances elaborate bit-for-bit identically
-to `Spec.lean` for the kernel Spec comparator.
+/-!
+# Frozen `Spec` definitions (`OddPartHooksQuZangConjectureFails.SpecDefs`)
+
+Exact mirror of the definitions in `Challenge.lean` with identical import closure
+(`Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic`), ensuring `List.sum` and all
+typeclass instances elaborate bit-for-bit identically to `Challenge.lean` for the kernel
+Spec comparator.
 
 Generated and checked by AI systems.
 -/

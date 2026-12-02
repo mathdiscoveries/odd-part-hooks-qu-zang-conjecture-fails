@@ -84,3 +84,9 @@ import OddPartHooksQuZangConjectureFails
 #print axioms OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks
 #print axioms OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj
 #print axioms OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_endpoint
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_even
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compD_diag
+#print axioms OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root
+#print axioms OddPartHooksQuZangConjectureFails.Spec.compC_asymp

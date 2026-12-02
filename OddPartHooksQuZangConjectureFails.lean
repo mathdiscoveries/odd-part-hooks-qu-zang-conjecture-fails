@@ -20,3 +20,5 @@ public import OddPartHooksQuZangConjectureFails.SpecExportConv
 public import OddPartHooksQuZangConjectureFails.SpecExportGrid
 public import OddPartHooksQuZangConjectureFails.SpecExportAsymp
 public import OddPartHooksQuZangConjectureFails.SpecExportTail
+public import OddPartHooksQuZangConjectureFails.SpecExportCompD
+public import OddPartHooksQuZangConjectureFails.SpecExportAsympReal

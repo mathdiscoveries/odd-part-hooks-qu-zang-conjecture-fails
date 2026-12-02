@@ -73,7 +73,7 @@
 'OddPartHooksQuZangConjectureFails.Spec.root_near_y2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.nstar_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.crossing_main' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OddPartHooksQuZangConjectureFails.Spec.Gser_five' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.Spec.Gser_five' depends on axioms: [propext]
 'OddPartHooksQuZangConjectureFails.Spec.tail_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.tail_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -85,3 +85,9 @@
  Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.compD_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.compD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.compD_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.compD_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Spec.compC_asymp' depends on axioms: [propext, Classical.choice, Quot.sound]

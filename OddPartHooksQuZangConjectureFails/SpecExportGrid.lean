@@ -26,13 +26,6 @@ public section
 
 namespace OddPartHooksQuZangConjectureFails.Spec
 
-/- With Mathlib in scope, `List.sum` would pick the `Zero` instance through
-`MulZeroClass.toZero` and `r ^ j` on `Int` the `Monoid.toNPow` power, so the elaborated
-statements would differ from the zero-import `Challenge.lean` ones. Locally preferring the
-core instances `Zero.ofOfNat0` and `instPowNat` reproduces the `Challenge.lean` terms exactly
-(checked with `pp.all` against a Mathlib-free elaboration). -/
-attribute [local instance 2000] Zero.ofOfNat0 instPowNat
-
 /-- Beta-type cancellation behind the Laurent coefficients:
 `Σ_{r ≤ d} (−1)^r C(h + d, d) C(d, r)/(h + 1 + r) = 1/(h + d + 1)`. -/
 theorem beta_sum (h d : Nat) :

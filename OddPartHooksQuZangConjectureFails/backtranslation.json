@@ -1,670 +1,703 @@
 {
-  "schema_version": 1,
-  "packet_sha256": "fe3a4988a5d98f9756bdc6cd06d4dc1a57b99b76e42978bd1e9d8e1bd213a45d",
-  "model": "gemini-4-neon-xhigh",
-  "family": "google",
-  "renderings": [
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount",
-      "english": "For every natural number c : Nat (including c = 0), Ccol c = Ccount c (equality in Nat). Unfolded: the double sum over even natural numbers a with 0 <= a < c and integers u with a + 1 <= u <= c of (# of lists in allParts u whose entries are all odd and >= a + 1) * (# of lists in allParts (c - u) whose entries are all even and <= a) equals the number of lists in allParts c satisfying oneOddSize (having at least one odd entry, with all odd entries equal). At c = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le",
-      "english": "For every natural number s : Nat (including s = 0), Ccount (2 * s + 1) <= pcount s + 2 * Tcount s (inequality in Nat). Unfolded: the number of partitions in allParts (2 * s + 1) that have at least one odd part and all odd parts equal is at most the number of partitions of s plus twice the sum of lengths of all partitions in allParts s. At s = 0, this reads Ccount 1 <= pcount 0 + 2 * Tcount 0 (1 <= 1 + 0)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c : alpha, assuming 3 <= k, 0 <= c, and c <= 1, the strict inequality 0 < Fk k c (1 / 2) holds in alpha. Unfolded: 0 < 1 - (1 / 2) - (k / 2 + 1 / 6) / (k * (k + 1) * (1 / 2)) - c / (k * (k + 1)). Under 3 <= k, k, k + 1, 1 / 2, 2, and 6 are all strictly positive, so no division by zero occurs."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c, y : alpha (c is unconstrained and y may be negative), assuming 0 < k (so k and k + 1 are positive) and y != 0 (so every denominator in Fk k c y is nonzero), the equality k * (k + 1) * y * Fk k c y = -(k * (k + 1) * y * y - (k * (k + 1) - c) * y + (k / 2 + 1 / 6)) holds in alpha."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c, y, y' : alpha (c is completely unconstrained, as the c / (k * (k + 1)) terms cancel), assuming 4 <= k, 1 / 2 <= y, and y <= y' (so k, k + 1, y, and y' are all strictly positive, avoiding division by zero), the inequality (y' - y) / 2 <= Fk k c y - Fk k c y' holds in alpha."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c : alpha, assuming 2 <= k, 0 <= c, and c <= 1 (which ensures k > 0, k + 1 > 0, and y2 k c = 1 - 1 / (2 * k) + (1 / 12 - c) / (k * k) >= 25 / 48 > 0, so no division by zero occurs inside y2 k c or Fk k c (y2 k c)), the equality 144 * (k * k * k) * (k * (k + 1)) * y2 k c * Fk k c (y2 k c) = -((36 - 72 * c) * (k * k) + (132 * c - 11) * k + (144 * c * c - 24 * c + 1)) holds in alpha."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c : alpha, assuming 5 <= k, 0 <= c, and c <= 1 (which ensures k > 0, k * k * k > 0, and y2 k c > 0, avoiding division by zero), the conjunction -1 / (k * k * k) <= Fk k c (y2 k c) and Fk k c (y2 k c) <= 1 / (k * k * k) holds in alpha."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_five",
-      "english": "The function equality Gser 5 = Gmaj holds at type Nat -> Nat -> Nat -> Int. Equivalently, for all natural numbers k, C, n : Nat (unconstrained, including 0), Gser 5 k C n = Gmaj k C n in Int (since Gser 5 convolves wArr 5 with Vmaj k C and tFive is defined as wArr 5)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
-      "english": "For all five natural numbers u, h, k, C, B : Nat (no positivity or parity restriction on k, and C = 0 is allowed), assuming all eight hypotheses: (1) 1 <= u (so Nat truncating subtraction u - 1 in hypothesis 7 is exact); (2) 1 <= h; (3) for every t : Nat with t < u, h % (2 * t + 1) = 0 (Nat modulo; divisor 2 * t + 1 >= 1, so h is a common multiple of 1, 3, ..., 2 * u - 1); (4) u * h + tailNumDeg k <= B (which forces h <= u * h <= B, so Nat truncating subtraction B - h in hypothesis 7 never truncates); (5) for every i : Nat with i < h, tailSlope u h k B i = 0 in Int; (6) for every i : Nat with i < h, 0 <= tailMin u h k C B i in Int; (7) for every t : Nat with 1 <= t and t < u - 1 (vacuous when u in {1, 2}) and every m : Nat with B - h <= m and m < B, 0 <= bdiffIter h t (Gser u k C) m in Int; and (8) for every m : Nat with m < B, 0 <= Gser u k C m in Int — then for every natural number n : Nat (including n = 0), 0 <= Gser u k C n holds in Int."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-      "english": "For all natural numbers H, c : Nat (including H = 0, c = 0, and odd values of c — c is not assumed even), if H % 2 = 0 (Nat modulo 2, so H is even), then the following equality holds in Int: Plin H c = (pcount (c / 2) : Int) * (H / 2 : Int) - (Tcount (c / 2) : Int) - (Fcount (c / 2) : Int). Here c / 2 and H / 2 are Nat floor divisions (floor(c/2) and exact H/2), each Nat value on the right is embedded into Int via Nat.cast before multiplication and exact signed Int subtraction (so the common value may be negative when H is small relative to c), and inside Plin H c the division by 2 is Int Euclidean division (Int.ediv, i.e., floor division rounding toward -infinity). For c in {0, 1}, c / 2 = 0 and both sides equal (H / 2 : Int)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-      "english": "For all natural numbers H, c : Nat (including c = 0 and odd values of c — c is not assumed even), if H % 2 = 1 (Nat modulo 2, so H is odd and H >= 1), then the following equality holds in Int: Plin H c = (pcount (c / 2) : Int) * ((H + 1) / 2 : Int) - 2 * (Tcount (c / 2) : Int) + (Fcount (c / 2) : Int). Here c / 2 and (H + 1) / 2 are Nat floor divisions (floor(c/2) and exact (H + 1)/2), each Nat value on the right is cast to Int via Nat.cast before exact signed Int arithmetic (so the common value may be negative), and inside Plin H c the division by 2 is Int Euclidean division (Int.ediv, floor division rounding toward -infinity). For c in {0, 1}, c / 2 = 0 and both sides equal ((H + 1) / 2 : Int)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le",
-      "english": "For every natural number s : Nat (including s = 0), Rrow 0 (2 * s + 1) <= Rrow 1 (2 * s) + pcount s + Tcount s (inequality in Nat). At s = 0, this asserts Rrow 0 1 <= Rrow 1 0 + pcount 0 + Tcount 0 (i.e., Rrow 0 1 <= 0 + 1 + 0)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero",
-      "english": "For every natural number c : Nat (including c = 0), Rrow 1 c <= Rrow 0 (c + 1) (inequality in Nat). At c = 0, this asserts 0 = Rrow 1 0 <= Rrow 0 1."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau",
-      "english": "For every natural number s : Nat (including s = 0), Tcount s = tauConv s (equality in Nat). Unfolded: the sum of list lengths over all partitions in allParts s equals the sum over j in {1, ..., s} of tauL j * pcount (s - j). At s = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
-      "english": "For every natural number s : Nat (including s = 0), the equality holds in Int: altArr s s = (pcount s : Int) - 2 * ((Tcount s : Int) - 2 * (Fcount s : Int)). Here pcount s, Tcount s, and Fcount s are embedded from Nat to Int via Nat.cast before exact signed Int arithmetic. At s = 0, both sides equal 1."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
-      "english": "For all natural numbers d, j : Nat, if j < d (forcing d >= 1; j = 0 is included), then the following sum in Int equals 0: sum over r in List.range (d + 1) = [0, 1, ..., d] of (if r % 2 = 0 then 1 else -1) * (binom d r : Int) * (r : Int) ^ j. Here r % 2 is Nat modulo 2, binom d r and r are cast from Nat to Int via Nat.cast, and in Lean (0 : Int) ^ 0 = 1 (so at j = 0 the r = 0 summand is 1)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio",
-      "english": "For all natural numbers H, n : Nat (including n = 0; H = 0 is excluded), if 1 <= H, then the following equality holds in Int: (b H n : Int) = conv (fun m => (qodd m : Int)) (ratio H) n. Here b H n and qodd m are cast from Nat to Int via Nat.cast; unfolded, (b H n : Int) = sum_{i = 0}^{n} (qodd i : Int) * ratio H (n - i). At n = 0 (with 1 <= H), both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.bands",
-      "english": "For all natural numbers k, n : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), 8 <= k, k <= 60, and n != k + 1 (n is otherwise any Nat, including n <= k and n = k + 2), then the strict Nat inequality b k n < b (k + 1) n holds if and only if all three conditions hold: (1) k + 3 <= n, (2) (n - k) % 2 = 1 (using Nat truncating subtraction n - k and Nat modulo 2; under k + 3 <= n the subtraction is exact, while if n <= k it truncates to 0 so (n - k) % 2 = 0), and (3) n - k <= cmax k (where cmax is the hardcoded lookup table on even integers 8, 10, ..., 60). In particular, at k = 8 where cmax 8 = 0, the right-hand side is false for every n : Nat (since k + 3 <= n implies n - k >= 3 > 0), asserting b 9 n <= b 8 n for all n != 9."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-      "english": "For all natural numbers h, d : Nat (including h = 0 and d = 0), the following equality holds in Rat: the sum over r in List.range (d + 1) = [0, 1, ..., d] of (if r % 2 = 0 then 1 else -1) * (binom (h + d) d : Rat) * (binom d r : Rat) / ((h + 1 + r) : Rat) equals 1 / ((h + d + 1) : Rat). Here r % 2 is Nat modulo 2, all Nat quantities are embedded into Rat via Nat.cast, and division is exact rational field division (HDiv.hDiv at Rat); every denominator h + 1 + r and h + d + 1 is at least 1, so division by zero never occurs. At d = 0, both sides equal 1 / ((h + 1) : Rat)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.cArr_eq",
-      "english": "For every natural number c : Nat (including c = 0), cArr c = (Ccount c : Int) (equality in Int, with Ccount c : Nat embedded into Int via Nat.cast). At c = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB",
-      "english": "For all natural numbers c, H : Nat, if c <= H and 1 <= H (so c = 0 is allowed, while H = 0 is excluded), then the following equality holds in Int: (b H (H + c) : Int) = (if c % 2 = 0 then Plin H c else (0 : Int)) + (Rrow (H % 2) c : Int) + (Ccount c : Int). Here b H (H + c), Rrow (H % 2) c, and Ccount c are cast from Nat to Int via Nat.cast; c % 2 and H % 2 are Nat modulo 2; when c is odd, the first summand is 0 rather than Plin H c; and when c = 0 (with H >= 1), Rrow (H % 2) 0 = 0, Ccount 0 = 0, and Plin H 0 = floor((H + 1) / 2)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
-      "english": "For all natural numbers c, H : Nat, if c % 2 = 0 (Nat modulo 2, so c is even, including c = 0), c <= H, and 1 <= H, then the following equality holds in Int: (b (H + 2) (H + 2 + c) : Int) = (b H (H + c) : Int) + (pcount (c / 2) : Int). All three Nat quantities are cast to Int via Nat.cast, and c / 2 is Nat floor division (exact because c % 2 = 0)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
-      "english": "For all natural numbers c, H : Nat, if c % 2 = 1 (Nat modulo 2, so c is odd and hence c >= 1) and c <= H (which implies H >= 1), then b (H + 2) (H + 2 + c) = b H (H + c) (equality directly in Nat)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
-      "english": "For every natural number c : Nat, if 2 <= c (excluding c = 0 and c = 1), then the following equality holds in Int: (b (c - 1) (2 * c - 1) : Int) = (if c % 2 = 0 then Plin (c - 1) c else (0 : Int)) + (Rrow ((c - 1) % 2) c : Int) + (Ccount c : Int) + (if c % 2 = 0 then (1 : Int) else (-1 : Int)). Because 2 <= c, the Nat truncating subtractions c - 1 (>= 1) and 2 * c - 1 (>= 3) do not truncate; c % 2 and (c - 1) % 2 are Nat modulo 2; b (c - 1) (2 * c - 1), Rrow ((c - 1) % 2) c, and Ccount c are cast to Int via Nat.cast; and the final correction term is +1 when c is even and -1 when c is odd (with the Plin term present only when c is even)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
-      "english": "For all natural numbers k, C, n : Nat (no parity restriction on k; C = 0 and n = 0 are allowed), assuming (1) 1 <= k and (2) for every m : Nat with m <= n, 0 <= Gmaj k C m in Int, then the following inequality holds in Int: 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int). Every Nat quantity is cast to Int via Nat.cast before exact signed Int arithmetic."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
-      "english": "For all six natural numbers u, h, k, C, B, n : Nat (no parity restriction on k; u is any natural number >= 1, not restricted to 5; C = 0 and n = 0 are allowed), assuming all nine hypotheses: (1) 1 <= u (so Nat truncating subtraction u - 1 in hypothesis 8 is exact); (2) 1 <= h; (3) for every t : Nat with t < u, h % (2 * t + 1) = 0 (Nat modulo; divisor 2 * t + 1 >= 1); (4) 1 <= k (excluding k = 0); (5) u * h + tailNumDeg k <= B (forcing h <= u * h <= B, so Nat truncating subtraction B - h in hypothesis 8 never truncates); (6) for every i : Nat with i < h, tailSlope u h k B i = 0 in Int; (7) for every i : Nat with i < h, 0 <= tailMin u h k C B i in Int; (8) for every t : Nat with 1 <= t and t < u - 1 (vacuous when u in {1, 2}) and every m : Nat with B - h <= m and m < B, 0 <= bdiffIter h t (Gser u k C) m in Int; and (9) for every m : Nat with m < B, 0 <= Gser u k C m in Int — then the following inequality holds in Int: 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int). Every Nat quantity (k, b k n, b (k + 1) n, C, qodd n, Qsum n) is embedded into Int via Nat.cast before exact signed Int arithmetic."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
-      "english": "For all seven natural numbers k, C, M, J, c0, Nstar, n : Nat (no parity restriction on k), assuming all seven hypotheses: (1) 1 <= k; (2) J + 32 <= M (which forces J <= M and 32 <= M, so qWindow M J has no Nat subtraction truncation); (3) Nstar <= M; (4) C * qodd M < qWindow M J (strict Nat inequality); (5) bounded log-concavity of qodd strictly below n: for every r : Nat with 33 <= r and r < n (vacuous if n <= 33; r - 1 is Nat truncating subtraction, exact since 33 <= r), qodd (r - 1) * qodd (r + 1) <= qodd r * qodd r in Nat; (6) conditional tail bound at the single target n: if M <= n, then 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int) in Int (all Nat terms cast via Nat.cast, with exact signed Int subtraction); and (7) prefix classification below M: for every m : Nat with m < M, b k m < b (k + 1) m iff ((k + 1 <= m and m <= k + c0 and (m - k) % 2 = 1) or Nstar <= m) (conjunction binds tighter than disjunction; m - k is Nat truncating subtraction, exact under k + 1 <= m and truncating to 0 if m <= k; % 2 is Nat modulo 2) — then the same biconditional holds at n: b k n < b (k + 1) n iff ((k + 1 <= n and n <= k + c0 and (n - k) % 2 = 1) or Nstar <= n) (with the same conjunction-over-disjunction precedence, Nat truncating subtraction n - k, and Nat modulo 2; note n = k + 1 is not excluded)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
-      "english": "For all five natural numbers k, C, M, J, n : Nat (no parity restriction on k), assuming: (1) 1 <= k; (2) J + 32 <= M (forcing J <= M and 32 <= M, so qWindow M J never truncates); (3) M <= n (so 32 <= n); (4) C * qodd M < qWindow M J (strict Nat inequality); (5) bounded log-concavity of qodd strictly below n: for every r : Nat with 33 <= r and r < n (vacuous when n in {32, 33}; r - 1 is Nat truncating subtraction, exact since 33 <= r), qodd (r - 1) * qodd (r + 1) <= qodd r * qodd r in Nat; and (6) the Int inequality 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int) (all Nat quantities cast via Nat.cast, with exact signed Int subtraction) — then b k n < b (k + 1) n (strict Nat inequality)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints",
-      "english": "For every natural number m : Nat, if 9 <= m and the pointwise predicate CompDEndpointAt (2 * m + 1) holds, then b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3) (strict Nat inequality). Unfolding CompDEndpointAt (2 * m + 1) for m >= 9: at m = 9 (c = 19 <= 19, odd) it requires b 20 39 < b 21 39; for 10 <= m <= 331 (21 <= c = 2 * m + 1 <= 663, odd) it requires b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3); and for m >= 332 (c = 2 * m + 1 >= 665 > 663) CompDEndpointAt (2 * m + 1) reduces to True (no endpoint hypothesis needed)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19",
-      "english": "For every natural number c : Nat, if c <= 19 (i.e., c in {0, 1, ..., 19}), then the predicate CompDEndpointAt c holds. Unfolded: at c = 0 it is True; for odd c in {1, 3, ..., 19} it asserts b 20 (20 + c) < b 21 (20 + c) in Nat; for even c in {2, 4, ..., 18} it asserts b (c + 1) (c + c) <= b c (c + c) in Nat."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint",
-      "english": "For every natural number s : Nat, if 332 <= s (values s < 332 are unconstrained), then b (2 * s + 1) (4 * s) <= b (2 * s) (4 * s) (non-strict Nat inequality)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
-      "english": "For all natural numbers k, c : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), c % 2 = 0 (Nat modulo 2, so c is even), 2 <= c (excluding c = 0 and forcing 2 <= k), c <= k, and the pointwise predicate CompDEndpointAt c holds (which for even 2 <= c <= 662 states b (c + 1) (c + c) <= b c (c + c), and for even c >= 664 reduces to True), then b (k + 1) (k + c) <= b k (k + c) (non-strict Nat inequality)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-      "english": "For all natural numbers c, k : Nat (no parity restriction on k), if c % 2 = 0 (Nat modulo 2, so c is even), 2 <= c (excluding c = 0), and c <= k (forcing 2 <= k), then the following equality holds in Int: (b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) + (pcount (c / 2) : Int). All five Nat quantities are cast to Int via Nat.cast before exact signed Int arithmetic, and c / 2 is Nat floor division (exact since c % 2 = 0)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint",
-      "english": "For every natural number s : Nat, if 332 <= s (values s < 332 are unconstrained), then b (2 * s + 2) (4 * s + 3) < b (2 * s + 3) (4 * s + 3) (strict Nat inequality)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-      "english": "For all natural numbers c, k : Nat (no parity restriction on k), if c % 2 = 1 (Nat modulo 2, so c is odd and 1 <= c, including c = 1) and c <= k (forcing 1 <= k), then the following equality holds in Int: (b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) - (pcount (c / 2) : Int). All five Nat quantities are cast to Int via Nat.cast before exact signed Int subtraction, and c / 2 is Nat floor division floor(c / 2) = (c - 1) / 2 (in particular, at c = 1, c / 2 = 0 and pcount 0 = 1)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
-      "english": "For all natural numbers k, c : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), 20 <= k, 1 <= c (c = 0 is excluded, while c = 1 is included), c <= k, and the pointwise predicate CompDEndpointAt c holds (for odd 1 <= c <= 19: b 20 (20 + c) < b 21 (20 + c); for odd 21 <= c <= 663: b (c + 1) (c + 1 + c) < b (c + 2) (c + 1 + c); for even 2 <= c <= 662: b (c + 1) (c + c) <= b c (c + c); for c >= 664: True), then b k (k + c) < b (k + 1) (k + c) holds in Nat if and only if c % 2 = 1 (Nat modulo 2)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false",
-      "english": "The proposition Conjecture17 is false (not Conjecture17). Unfolded: it is not the case that for all natural numbers k, n : Nat with k % 2 = 0, 8 <= k, and n != k + 1, the Nat inequality b (k + 1) n <= b k n holds."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
-      "english": "For all natural numbers k, C, n : Nat (no parity restriction on k; C = 0 and n = 0 are allowed), if 1 <= k, then the following equality holds in Int: conv (fun m => (qBig m : Int)) (Gmaj k C) n = (C : Int) * (qodd n : Int) - (Qsum n : Int) - 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)). Every Nat quantity (qBig m, C, qodd n, Qsum n, k, b k n, b (k + 1) n) is embedded into Int via Nat.cast before exact signed Int arithmetic. At n = 0 (with 1 <= k), both sides equal (C : Int) - 1."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c, y : alpha (c is unconstrained and y may be negative), assuming 0 < k (so k and k + 1 are positive) and y != 0 (so every denominator in eqDa, eqDe, eqDf, Fk, and the identity is nonzero), the equality 2 * (eqDa (-1) k * (k * (k + 1) * y + 1 / 2 + c) + eqDe (-1) k + eqDf (-1) k / (k * (k + 1) * y)) = Fk k c y + 1 / (12 * (k * (k + 1)) * (k * (k + 1)) * y) holds in alpha. Note that s = -1 is substituted into eqDa, eqDe, and eqDf."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.eight_T_le",
-      "english": "For every natural number s : Nat (including s = 0), 8 * Tcount s <= (s + 199) * pcount s (inequality in Nat). At s = 0, this is 0 <= 199 * 1."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff",
-      "english": "For every natural number c : Nat (including c = 0 and c >= 664), endpointCheck c = true holds if and only if CompDEndpointAt c holds (certifying equivalence between the computable Bool checker based on img01 and the Prop endpoint predicate based on b across all c : Nat)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
-      "english": "For every natural number k : Nat, if k % 2 = 0 (Nat modulo 2, so k is even) and 10 <= k, then b k (k + 3) < b (k + 1) (k + 3) (strict inequality in Nat)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff",
-      "english": "For every natural number k : Nat (both even and odd; no parity restriction), if 3 <= k (excluding k in {0, 1, 2}), then the strict Nat inequality b k (k + 3) < b (k + 1) (k + 3) holds if and only if 9 <= k. Thus for k in {3, 4, 5, 6, 7, 8}, b (k + 1) (k + 3) <= b k (k + 3), whereas for every integer k >= 9 (including odd k = 9), b k (k + 3) < b (k + 1) (k + 3)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.five_T_lt",
-      "english": "For every natural number s : Nat, if 332 <= s, then 5 * Tcount s < s * pcount s (strict inequality in Nat). Values s < 332 are unconstrained."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.grid_collapse",
-      "english": "For all natural numbers l, d, n : Nat (including 0 for any argument), gridArm l d n = gridRef l d n (equality in Int). Unfolded: the Int sum over v in {0, ..., n} with d + (v + 1) * (l + 1) <= n of conv (boxCount l d) (qpoch (v + 1) d) (n - d - (v + 1) * (l + 1)) equals 1 if 1 <= n and n % (l + d + 1) = 0, and equals 0 otherwise (in particular, 0 at n = 0)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
-      "english": "For all five natural numbers u, h, k, C, B : Nat (no positivity or parity restriction on k, and C = 0 is allowed), assuming all six hypotheses: (1) 1 <= u (so Nat truncating subtraction u - 1 in the conclusion is exact; at u = 1, u - 1 = 0 and bdiffIter h 0 is the identity); (2) 1 <= h; (3) for every t : Nat with t < u, h % (2 * t + 1) = 0 (Nat modulo; divisor 2 * t + 1 >= 1); (4) u * h + tailNumDeg k <= B; (5) for every i : Nat with i < h, tailSlope u h k B i = 0 in Int; and (6) for every i : Nat with i < h, 0 <= tailMin u h k C B i in Int — then for every natural number n : Nat with B <= n, 0 <= bdiffIter h (u - 1) (Gser u k C) n holds in Int."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.img01_eq",
-      "english": "For all natural numbers H, c : Nat, if max c 1 <= H (equivalently c <= H and 1 <= H; c = 0 is included while H = 0 is excluded), then img01 H c = (b H (H + c) : Int) (equality in Int, with b H (H + c) : Nat cast to Int via Nat.cast)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.k_eight",
-      "english": "For every natural number n : Nat (including n = 0 through 8 and all n >= 10), if n != 9, then b 9 n <= b 8 n (inequality in Nat). The case n = 9 is excluded."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.lArr_eq",
-      "english": "For every natural number s : Nat (including s = 0), lArr s = (Tcount s : Int) (equality in Int, with Tcount s : Nat cast to Int via Nat.cast). At s = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
-      "english": "For every natural number k : Nat, if 1 <= k (k = 0 is excluded), then the following equality holds in Rat: laurentA k - laurentA (k + 1) = eqDa (if k % 2 = 0 then 1 else -1) (k : Rat). Here k % 2 is Nat modulo 2, k is embedded into Rat via Nat.cast, and eqDa is instantiated at alpha = Rat with exact rational division (denominator 2 * k * (k + 1) >= 4 since 1 <= k)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
-      "english": "For every natural number k : Nat, if 1 <= k (k = 0 is excluded), then the following equality holds in Rat: laurentE k - laurentE (k + 1) = eqDe (if k % 2 = 0 then 1 else -1) (k : Rat). Here k % 2 is Nat modulo 2, k is embedded into Rat via Nat.cast, and eqDe is instantiated at alpha = Rat with exact rational division (no division by zero since 1 <= k)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
-      "english": "For every natural number k : Nat, if 1 <= k (k = 0 is excluded), then the following equality holds in Rat: laurentF k - laurentF (k + 1) = eqDf (if k % 2 = 0 then 1 else -1) (k : Rat). Here k % 2 is Nat modulo 2, k is embedded into Rat via Nat.cast, and eqDf is instantiated at alpha = Rat with exact rational division (no division by zero since 1 <= k)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
-      "english": "For all natural numbers k, n : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), 8 <= k, n != k + 1, and b k n < b (k + 1) n (strict Nat inequality), then 13 <= n."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
-      "english": "For every natural number k : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), 8 <= k, 13 != k + 1 (equivalently k != 12), and b k 13 < b (k + 1) 13 (strict Nat inequality), then k = 10."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.line",
-      "english": "For every natural number k : Nat (both even and odd; no parity restriction), if 3 <= k (excluding k in {0, 1, 2}), then both b k (k + 3) = 5 and b (k + 1) (k + 3) = (k + 3) / 2 hold in Nat, where (k + 3) / 2 is Nat floor division floor((k + 3) / 2) (hence (k + 2) / 2 for even k and (k + 3) / 2 for odd k)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma",
-      "english": "For every natural number s : Nat (including s = 0), s * pcount s = sigmaConv s (equality in Nat). Unfolded: s times the number of partitions in allParts s equals the sum over j in {1, ..., s} of sigmaL j * pcount (s - j). At s = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
-      "english": "For every sequence a : Nat -> Int and all natural numbers h, r, B : Nat, assuming: (1) 1 <= h; (2) h <= B (so B >= 1 and the Nat truncating subtraction B - h in hypothesis 4 is exact); (3) for every n : Nat with B <= n, 0 <= bdiffIter h r a n in Int; (4) for every t : Nat with 1 <= t and t < r (vacuous when r in {0, 1}), and every n : Nat with B - h <= n and n < B, 0 <= bdiffIter h t a n in Int; and (5) for every n : Nat with n < B, 0 <= a n in Int — then for every n : Nat, 0 <= a n in Int."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c : alpha (c is unconstrained), assuming 0 < k (so k and all powers k^2, ..., k^5 are strictly positive, preventing division by zero), the equality (k + 1) / k * (y2 k c * y2 k c) = 1 - (7 / 12 + 2 * c) / (k * k) + (1 / 3 - c) / (k * k * k) + (c * c + 5 * c / 6 - 11 / 144) / (k * k * k * k) + (c * c - c / 6 + 1 / 144) / (k * k * k * k * k) holds in alpha."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
-      "english": "For every natural number s : Nat (including s = 0), oArr s = (Tcount s : Int) - 2 * (Fcount s : Int) (equality in Int, with Tcount s and Fcount s cast from Nat to Int via Nat.cast before exact signed Int subtraction). At s = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
-      "english": "For all implicit {n : Nat} and {l : List Nat}, if l is a member of oddParts n and (1, 1) is a member of cells l (which forces l to be non-empty with first entry >= 1, hence n >= 1), then both (1) n - hook l 1 1 = cornerRest l (equality in Nat with Nat truncating subtraction n - hook l 1 1, which does not truncate because hook l 1 1 <= n for l in oddParts n) and (2) (n - hook l 1 1) % 2 = 0 (Nat modulo 2, so n - hook l 1 1 is even)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
-      "english": "For all implicit {n : Nat}, {l : List Nat}, and {i : Nat}, if l is a member of oddParts n, (i, 1) is a member of cells l (so 1 <= i <= l.length and the (i - 1)-th entry of l is >= 1), and 2 <= i (excluding row 1), then n - hook l i 1 = colRest l i (equality in Nat, using Nat truncating subtraction n - hook l i 1, which does not truncate here since hook l i 1 <= n)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
-      "english": "For all implicit {n : Nat}, {l : List Nat}, and {j : Nat}, if l is a member of oddParts n, (1, j) is a member of cells l (so l is non-empty and 1 <= j <= l[0]), and 2 <= j (excluding column 1), then both (1) n - hook l 1 j = rowRest l j (equality in Nat, with Nat truncating subtraction n - hook l 1 j, which does not truncate here since hook l 1 j <= n) and (2) for every a : Nat in List.drop 1 l, 1 <= a - (if j <= a then 1 else 0) (using Nat truncating subtraction)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
-      "english": "For all implicit {n : Nat}, {l : List Nat}, and {i, j : Nat}, if l is a member of oddParts n, (i, j) is a member of cells l (so 1 <= i <= l.length and 1 <= j <= l[i - 1]), 2 <= i, and 2 <= j (interior cell outside the first row and first column), then all three Nat inequalities hold (with every '-' being Nat truncating subtraction): (1) l.getD (i - 1) 0 + ((conj l j - i) + 1) * (j - 1) <= n - hook l i j (since l is a weakly decreasing partition in oddParts n and (i, j) is in cells l with i, j >= 2, i - 1 is in bounds so getD's fallback 0 is unused, conj l j >= i, j - 1 >= 1, and hook l i j <= n, so none of these subtractions truncate), (2) hook l i j + 2 <= n - hook l i j, and (3) 4 <= n - hook l i j."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pArr_eq",
-      "english": "For all natural numbers m, s : Nat (including s = 0 and m = 0), if s <= m, then pArr m s = (pcount s : Int) (equality in Int, with pcount s : Nat cast to Int via Nat.cast). Cases with m < s are unconstrained."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pcount_mono",
-      "english": "For all implicit {s, t : Nat}, if s <= t, then pcount s <= pcount t (monotonicity of pcount in Nat, including s = 0 where pcount 0 = 1)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig",
-      "english": "For every natural number n : Nat (including n = 0), (qodd n : Int) = conv (fun m => (qBig m : Int)) tFive n (equality in Int, with qodd n and qBig m cast from Nat to Int via Nat.cast). Unfolded: (qodd n : Int) equals the sum over i in {0, ..., n} of (qBig i : Int) * tFive (n - i). At n = 0, both sides equal 1."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_pos",
-      "english": "For every natural number n : Nat (including n = 0), 0 < qodd n (strict Nat inequality, i.e., qodd n >= 1; at n = 0, qodd 0 = 1)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
-      "english": "For all natural numbers j, m, n : Nat (including j = 0), assuming: (1) j + 32 <= m (forcing 32 <= m and j <= m); (2) m <= n (forcing j + 32 <= n); and (3) bounded log-concavity of qodd strictly below n: for every r : Nat with 33 <= r and r < n (vacuous if n <= 33; r - 1 is Nat truncating subtraction, exact since 33 <= r), qodd (r - 1) * qodd (r + 1) <= qodd r * qodd r in Nat — then qodd (m - j) * qodd n <= qodd (n - j) * qodd m in Nat (where m - j and n - j are Nat truncating subtractions, both exact and >= 32 because j + 32 <= m <= n)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.rArr_eq",
-      "english": "For all natural numbers epsilon, c : Nat (including c = 0), if epsilon <= 1 (i.e., epsilon in {0, 1}; values epsilon >= 2 are excluded because rArr uses exact equality l % 2 = epsilon and Nat truncating subtraction 1 - epsilon, unlike Rrow which depends only on epsilon % 2), then rArr epsilon c = (Rrow epsilon c : Int) (equality in Int, with Rrow epsilon c : Nat cast to Int via Nat.cast). At c = 0, both sides equal 0."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
-      "english": "For any type {alpha : Type} equipped with [Lean.Grind.Field alpha], [LE alpha], [LT alpha], [Std.IsLinearOrder alpha], [Std.LawfulOrderLT alpha], and [Lean.Grind.OrderedRing alpha] (a linearly ordered field, hence characteristic 0, with exact field division HDiv.hDiv), and all k, c, y : alpha, assuming all five hypotheses: (1) 5 <= k, (2) 0 <= c, (3) c <= 1, (4) 1 / 2 <= y (so k, k + 1, k^3, and y are all strictly positive, avoiding division by zero), and (5) Fk k c y = 0 — then the conjunction y2 k c - 2 / (k * k * k) <= y and y <= y2 k c + 2 / (k * k * k) holds in alpha. Note that this bounds any root y >= 1 / 2 of Fk k c y = 0 without asserting that such a root exists in alpha (e.g., over Rat it may be vacuous)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
-      "english": "For all five natural numbers u, h, k, C, n : Nat (no positivity or parity restriction on k; C = 0 and n = 0 are allowed), assuming: (1) 1 <= u (so Nat truncating subtraction u - 1 is exact; at u = 1, u - 1 = 0 and bdiffIter h 0 is the identity); (2) 1 <= h; and (3) for every t : Nat with t < u, h % (2 * t + 1) = 0 (Nat modulo; divisor 2 * t + 1 >= 1) — then the following equality holds in Int: bdiffIter h (u - 1) (Gser u k C) n = (C : Int) * divX h (tailPoly u h) n + tailCompSum u h k n, where C : Nat is embedded into Int via Nat.cast."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
-      "english": "For all natural numbers k, C, n : Nat (unconditional; k = 0, C = 0, and n = 0 are all included, with no parity restriction on k), the following equality holds in Int: bdiffIter 315 4 (Gmaj k C) n = (C : Int) * divX 315 (tailPoly 5 315) n + tailCompSum 5 315 k n, where C : Nat is embedded into Int via Nat.cast (the specialization of tail_decomp to u = 5 and h = 315 = lcm(1, 3, 5, 7, 9) using Gser 5 = Gmaj)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
-      "english": "For all seven natural numbers u, h, k, C, B, i, j : Nat (no positivity or parity restriction on k; C = 0, i = 0, j = 0, and i >= h are all allowed — i is not required to satisfy i < h), assuming: (1) 1 <= u (so Nat truncating subtraction u - 1 is exact; at u = 1, u - 1 = 0 and bdiffIter h 0 is the identity); (2) 1 <= h; (3) for every t : Nat with t < u, h % (2 * t + 1) = 0 (Nat modulo; divisor 2 * t + 1 >= 1); and (4) u * h + tailNumDeg k <= B — then the following equality holds in Int: (tailScale h k : Int) * bdiffIter h (u - 1) (Gser u k C) (B + i + h * j) = (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + tailPhiSum u h k B i j + (j : Int) * tailSlope u h k B i. Here tailScale h k, C, and j are embedded from Nat to Int via Nat.cast; on the right-hand side divX h (tailPoly u h) is evaluated at B + i (independent of j), tailPhiSum is periodic in j, and the linear term in j has coefficient tailSlope u h k B i."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
-      "english": "For all five natural numbers k, C, B, i, j : Nat (no positivity or parity restriction on k; C = 0, i = 0, j = 0, and i >= 315 are all allowed), assuming 5 * 315 + tailNumDeg k <= B (i.e., 1575 + tailNumDeg k <= B), the following equality holds in Int: (tailScale 315 k : Int) * bdiffIter 315 4 (Gmaj k C) (B + i + 315 * j) = (tailScale 315 k : Int) * (C : Int) * divX 315 (tailPoly 5 315) (B + i) + tailPhiSum 5 315 k B i j + (j : Int) * tailSlope 5 315 k B i, where tailScale 315 k, C, and j are embedded from Nat to Int via Nat.cast (the specialization of tail_residue to u = 5 and h = 315 using Gser 5 = Gmaj)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head",
-      "english": "The Nat equality tauSigmaExcess 63 = 199 holds. Unfolded: the sum over j in {1, ..., 63} of max(8 * tauL j - sigmaL j, 0) (using Nat truncating subtraction 8 * tauL j - sigmaL j, which clamps negative differences to 0) equals 199."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail",
-      "english": "For every natural number j : Nat, if 64 <= j, then 8 * tauL j <= sigmaL j (inequality in Nat). Unfolded: for every integer j >= 64, eight times the number of positive divisors of j in {1, ..., j} is at most the sum of those divisors (so the Nat-truncated difference 8 * tauL j - sigmaL j is 0 for all j >= 64)."
-    },
-    {
-      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.witness",
-      "english": "The conjunction of two Nat equalities holds: b 10 13 = 5 and b 11 13 = 6. Unfolded: summed over all odd-part partitions in oddParts 13, the total count of hook length 10 is 5 and the total count of hook length 11 is 6."
-    }
-  ],
-  "definitions": [
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
-      "english": "Function Nat -> Nat. Given c : Nat, sums over all even a in List.range c (i.e., even integers a with 0 <= a < c; empty when c = 0, so Ccol 0 = 0), and for each such a sums over all u in List.range' (a + 1) (c - a) (since a < c, Nat truncating subtraction c - a is exact and >= 1, enumerating u = a + 1, a + 2, ..., c), of the product of: (1) the number of lists U in allParts u whose entries x all satisfy x % 2 = 1 and a + 1 <= x (Nat modulo 2; since u >= 1, U is non-empty), and (2) the number of lists V in allParts (c - u) (Nat truncating subtraction c - u, exact since u <= c) whose entries x all satisfy x % 2 = 0 and x <= a. Boundary case: when u = c, c - u = 0 and allParts 0 = [[]], whose unique empty list [] vacuously satisfies V.all (even and <= a), yielding factor 1 even when a = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Ccount",
-      "english": "Function Nat -> Nat. Given c : Nat, returns the length of List.filter oneOddSize (allParts c), i.e., the number of partitions in allParts c that contain at least one odd part and have all their odd parts equal (even parts unrestricted). Boundary case: at c = 0, allParts 0 = [[]] and oneOddSize [] = false, so Ccount 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt",
-      "english": "Predicate Nat -> Prop, pointwise on a single c : Nat (using Nat modulo 2 for c % 2 = 1). Case split: (1) if c = 0 (c <= 19, even, not 2 <= c): True; (2) if c <= 19 and c % 2 = 1 (c in {1, 3, 5, ..., 19}, including c = 1): b 20 (20 + c) < b 21 (20 + c) (strict Nat inequality at fixed base 20); (3) if 2 <= c <= 19 and c % 2 = 0 (c in {2, 4, ..., 18}): b (c + 1) (c + c) <= b c (c + c) (non-strict Nat inequality); (4) if 20 <= c <= 663 and c % 2 = 1 (odd c in {21, 23, ..., 663}): b (c + 1) (c + 1 + c) < b (c + 2) (c + 1 + c) (strict Nat inequality); (5) if 20 <= c <= 663 and c % 2 = 0 (even c in {20, 22, ..., 662}): b (c + 1) (c + c) <= b c (c + c) (same non-strict Nat inequality as in case 3); (6) if c >= 664: True (vacuously holds for all c >= 664)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
-      "english": "Proposition (Prop): for all natural numbers k, n : Nat, if k % 2 = 0 (Nat modulo 2, so k is even), 8 <= k, and n != k + 1, then b (k + 1) n <= b k n (inequality in Nat). Quantifies over all n : Nat except k + 1 (including n = 0 and n <= k) and all even k >= 8."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Fcount",
-      "english": "Function Nat -> Nat. Given s : Nat, sums nu.length / 2 (Nat floor division floor(nu.length / 2)) over all lists nu in allParts s. Boundary cases: Fcount 0 = 0 (since allParts 0 = [[]] and 0 / 2 = 0) and Fcount 1 = 0 (since allParts 1 = [[1]] and 1 / 2 = 0)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Fk",
-      "english": "Polymorphic function {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha -> alpha. Given k, c, y : alpha in an arbitrary Lean.Grind.Field (no ordering or characteristic assumption in the definition itself), returns 1 - y - (k / 2 + 1 / 6) / (k * (k + 1) * y) - c / (k * (k + 1)) using field subtraction, multiplication, and division (HDiv.hDiv). Boundary/junk cases: no nonzero guards on k, k + 1, y, 2, or 6; if any denominator vanishes (e.g., k = 0, k = -1, y = 0, or char alpha in {2, 3}), totalized field division evaluates x / 0 to 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Gmaj",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given k, C, n : Nat (no positivity guard on k), defined as conv tFive (Vmaj k C) n = sum_{i = 0}^{n} tFive i * Vmaj k C (n - i) in Int (Nat subtraction n - i is exact on 0 <= i <= n). Boundary/junk cases: at k = 0, Vmaj 0 C m = (if m = 0 then (C : Int) else 0) - 1; at n = 0, Gmaj k C 0 = Vmaj k C 0 (since tFive 0 = 1)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Gser",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Int. Given u, k, C, n : Nat (no positivity or parity guards on u, k, or C), defined as conv (wArr u) (Vmaj k C) n = sum_{i = 0}^{n} wArr u i * Vmaj k C (n - i) in Int (Nat truncating subtraction n - i is exact on 0 <= i <= n). Boundary/junk cases: at u = 0, wArr 0 = unitSer so Gser 0 k C n = Vmaj k C n; at u = 5, wArr 5 = tFive so Gser 5 k C n = Gmaj k C n; at k = 0, Vmaj 0 C m = (if m = 0 then (C : Int) else 0) - 1; at n = 0, Gser u k C 0 = (C : Int) - 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Plin",
-      "english": "Function Nat -> Nat -> Int. Given H, c : Nat, iterates over all lists nu in allParts (c / 2) where c / 2 is Nat floor division floor(c / 2) (so odd c uses the same partition list as c - 1). For each nu, casts H, nu.length, and nu.headD 0 (the head of nu, or fallback 0 if nu = []) to Int via Nat.cast, computes the exact signed integer numerator (H : Int) + 1 - (nu.length : Int) - 2 * (nu.headD 0 : Int), divides by 2 using Int Euclidean division (Int.ediv, which for divisor 2 equals floor division rounding toward -infinity, e.g. (-1)/2 = -1 and (-3)/2 = -2), and returns the Int sum over all nu. Boundary/junk behavior: for c in {0, 1}, c / 2 = 0, allParts 0 = [[]], nu.length = 0, nu.headD 0 = 0, giving floor((H + 1) / 2); for small H relative to c, individual terms and the sum can be negative integers."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Qsum",
-      "english": "Function Nat -> Nat. Given n : Nat, sums qodd m over m in List.range (n + 1) = [0, 1, ..., n] (inclusive of both 0 and n). Boundary case: Qsum 0 = qodd 0 = 1 (not 0)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
-      "english": "Function Nat -> Nat -> Nat. Given epsilon, c : Nat (epsilon is an arbitrary Nat, though only epsilon % 2 affects the result), sums over j in List.range' 2 c (which is [] when c = 0, giving Rrow epsilon 0 = 0, and [2, 3, ..., c + 1] when c >= 1), and for each such j sums over m in List.range (c + 2 - j) (Nat truncating subtraction, exact and >= 1 since j <= c + 1, giving m = 0, 1, ..., c + 1 - j), of the product of: (1) the number of lists w in allParts m whose entries x all satisfy x % 2 = 1 and x < j (Nat modulo 2; when m = 0, w = [] vacuously passes, giving count 1), and (2) the number of lists e in allParts (c + 1 - j - m) (Nat truncating subtractions, exact since m <= c + 1 - j) whose entries x all satisfy x % 2 = 0 and j <= x + 1, AND such that (e.length + epsilon + j) % 2 = 0 (Nat modulo 2). Boundary case: when m = c + 1 - j, c + 1 - j - m = 0 and allParts 0 = [[]], so e = [] contributes 1 iff (epsilon + j) % 2 = 0 and 0 otherwise."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Tcount",
-      "english": "Function Nat -> Nat. Given s : Nat, returns the sum of nu.length over all lists nu in allParts s (total number of parts across all partitions of s). Boundary case: Tcount 0 = 0 (allParts 0 = [[]], [].length = 0)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.Vmaj",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given k, C, n : Nat (no positivity or parity guard on k), computes (if n = 0 then (C : Int) else 0) - 1 - 2 * (k : Int) * ((k : Int) + 1) * (ratio k n - ratio (k + 1) n) in Int, with C and k cast from Nat to Int via Nat.cast and exact signed Int arithmetic. Boundary/junk cases: at k = 0, the factor 2 * k * (k + 1) is 0 so Vmaj 0 C n = (if n = 0 then (C : Int) else 0) - 1; at n = 0, ratio k 0 = ratio (k + 1) 0 = 0 so Vmaj k C 0 = (C : Int) - 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.allParts",
-      "english": "Function Nat -> List (List Nat). Given s : Nat, defined as partsGen s s s (fuel s, target sum s, upper bound s). Returns the list of all integer partitions of s as weakly decreasing lists of positive natural numbers summing to s, each appearing once. Boundary case: allParts 0 = [[]]."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.altArr",
-      "english": "Function Nat -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the first Nat argument with equations: (1) altArr 0 = unitSer; (2) altArr (m + 1) = divXNeg (m + 1) (altArr m). Computes the formal power series coefficients of prod_{i = 1}^{m} 1 / (1 + x^i), i.e., altArr m n is the sum of (-1)^(nu.length) over partitions nu of n into positive parts <= m. Boundary cases: altArr m 0 = 1 for all m; altArr 0 n = 0 for all n >= 1; divXNeg always receives stride m + 1 >= 1 so Nat division by 0 never occurs."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.b",
-      "english": "Function Nat -> Nat -> Nat. Given k, n : Nat, maps each list l in oddParts n to List.count k (hooks l) (the number of occurrences of k in hooks l, with multiplicity) and sums the results in Nat. Boundary/junk cases: b k 0 = 0 for all k (oddParts 0 = [[]], hooks [] = []); b 0 n = 0 for all n (every entry of hooks l ends with '+ 1' and is >= 1)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.bdiff",
-      "english": "Function Nat -> (Nat -> Int) -> Nat -> Int. Given step h : Nat, sequence a : Nat -> Int, and index n : Nat, returns a n - a (n - h) (exact signed Int subtraction; n - h is Nat truncating subtraction, exact under h <= n) if h <= n, and returns a n if n < h (zero-padding a at negative indices). Boundary/junk case: when h = 0, 0 <= n holds for every n : Nat, so bdiff 0 a n = a n - a n = 0 identically."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.bdiffIter",
-      "english": "Function Nat -> Nat -> (Nat -> Int) -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the second argument (iteration count t : Nat) with equations: (1) bdiffIter h 0 a = a; (2) bdiffIter h (t + 1) a = bdiff h (bdiffIter h t a). Applies the backward difference operator bdiff h iteratively t times to a : Nat -> Int. Boundary/junk cases: for t = 0, returns a unchanged even when h = 0; for h = 0 and any t >= 1, returns the identically zero sequence fun _ => 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.binom",
-      "english": "Function Nat -> Nat -> Nat, defined by course-of-values recursion (Nat.brecOn) on the first Nat argument with Pascal's equations: (1) binom n 0 = 1 for all n : Nat; (2) binom 0 (k + 1) = 0 for all k : Nat; (3) binom (n + 1) (k + 1) = binom n k + binom n (k + 1). Standard binomial coefficient C(n, k) in Nat. Boundary cases: binom 0 0 = 1; binom n k = 0 whenever k > n."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.boxCount",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given h, d, n : Nat, casts (boxGen h d n).length : Nat to Int via Nat.cast. Counts (as a nonnegative Int) weakly decreasing length-h lists of entries in {0, ..., d} summing to n (equivalently, partitions of n fitting inside an h x d box). Boundary cases: boxCount 0 d n = (if n = 0 then 1 else 0) and boxCount h 0 n = (if n = 0 then 1 else 0) (since 0 entries are permitted); boxCount h d n = 0 whenever n > h * d."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.boxGen",
-      "english": "Function Nat -> Nat -> Nat -> List (List Nat), defined by course-of-values recursion (Nat.brecOn) on the first Nat argument (exact list length h), taking upper bound d and target sum n, with equations: (1) boxGen 0 d n = if n = 0 then [[]] else []; (2) boxGen (h + 1) d n filters a in List.range (d + 1) = [0, 1, ..., d] by a <= n, recursively calls boxGen h a (n - a) (Nat truncating subtraction, exact since a <= n), prepends a to each sublist, and concatenates via List.flatMap. Enumerates all weakly decreasing lists of exact length h with entries in {0, ..., d} summing to n (0 entries allowed, unlike partsGen). Boundary cases: boxGen h d 0 = [List.replicate h 0]; boxGen h d n = [] whenever n > h * d."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.cArr",
-      "english": "Function Nat -> Int. Given c : Nat, sums pArr s s * (doddL (c - 2 * s) : Int) in Int (casting doddL from Nat to Int via Nat.cast) over s in List.range ((c + 1) / 2), where (c + 1) / 2 is Nat floor division floor((c + 1) / 2) and c - 2 * s is Nat truncating subtraction. For every s < floor((c + 1) / 2), 2 * s <= c - 1, so c - 2 * s >= 1 and never truncates. Boundary cases: cArr 0 = 0 (empty range); cArr 1 = pArr 0 0 * (doddL 1 : Int) = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.cells",
-      "english": "Function List Nat -> List (Nat x Nat). Given an arbitrary l : List Nat (not required to be weakly decreasing or positive), iterates i over List.range' 1 l.length (1, ..., l.length; empty if l = []), and for each i iterates j over List.range' 1 (l.getD (i - 1) 0) (where i - 1 is Nat truncating subtraction, exact and in bounds for 1 <= i <= l.length so getD's fallback 0 is never triggered, producing j = 1, ..., l[i - 1], or empty if l[i - 1] = 0), concatenating all pairs (i, j) in row-major order. Boundary/junk cases: cells [] = []; any 0 entry in l produces no pairs for that row; if l is not weakly decreasing, the output does not form a Young diagram."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.cmax",
-      "english": "Function Nat -> Nat. Hardcoded pattern-matching table mapping 8 -> 0, 10 -> 5, 12 -> 7, 14 -> 9, 16 -> 13, 18 -> 15, 20 -> 19, 22 -> 21, 24 -> 25, 26 -> 29, 28 -> 33, 30 -> 39, 32 -> 43, 34 -> 47, 36 -> 53, 38 -> 57, 40 -> 63, 42 -> 69, 44 -> 75, 46 -> 81, 48 -> 87, 50 -> 93, 52 -> 99, 54 -> 107, 56 -> 113, 58 -> 121, 60 -> 129, and returning the fallback/junk value 0 for every other x : Nat (all x < 8, all odd x, and all x > 60)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.colRest",
-      "english": "Function List Nat -> Nat -> Nat. Given l : List Nat and i : Nat, computes (List.take (i - 1) l).sum + (List.map (fun a => a - 1) (List.drop i l)).sum in Nat, where both i - 1 and a - 1 are Nat truncating subtraction (max(., 0)). Boundary/junk cases: at i = 0, i - 1 truncates to 0 so List.take 0 l = [] and List.drop 0 l = l, yielding the sum of max(a - 1, 0) over all entries of l without omitting any row (unlike i >= 1, which omits the 0-indexed (i - 1)-th entry); for i > l.length, List.take (i - 1) l = l and List.drop i l = [], yielding l.sum; any 0 entry in List.drop i l has 0 - 1 truncated to 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.conj",
-      "english": "Function List Nat -> Nat -> Nat. Given an arbitrary l : List Nat (not required to be sorted or positive) and j : Nat, returns the count of entries a in l satisfying j <= a. Boundary/junk cases: for j = 0, 0 <= a holds for every a : Nat, so conj l 0 = l.length (counting any 0 entries); for l = [] or j larger than all entries of l, returns 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.conv",
-      "english": "Function (Nat -> Int) -> (Nat -> Int) -> Nat -> Int. Given sequences f, g : Nat -> Int and index n : Nat, computes the discrete Cauchy convolution sum_{i = 0}^{n} f i * g (n - i) in Int by mapping over List.range (n + 1) = [0, 1, ..., n]. Since i <= n throughout, the Nat truncating subtraction n - i never truncates. Boundary case: conv f g 0 = f 0 * g 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.cornerRest",
-      "english": "Function List Nat -> Nat. Given l : List Nat, drops the first element of l and sums a - 1 over the remaining elements a in List.drop 1 l using Nat truncating subtraction (max(a - 1, 0)). Boundary/junk cases: returns 0 if l = [] or l.length = 1; any 0 entry in List.drop 1 l has 0 - 1 truncated to 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.divX",
-      "english": "Function Nat -> (Nat -> Int) -> Nat -> Int. Given stride a : Nat, sequence f : Nat -> Int, and index n : Nat, sums f (n - j * a) in Int over j in List.range (n / a + 1) = [0, 1, ..., floor(n / a)], where n / a is Nat floor division and n - j * a is Nat truncating subtraction. For a >= 1, j * a <= n so subtraction never truncates, yielding the formal power series division [x^n] (F(x) / (1 - x^a)). Boundary/junk case: at a = 0, Lean's Nat floor division gives n / 0 = 0, so List.range (0 + 1) = [0] and divX 0 f n = f n (identity rather than undefined)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
-      "english": "Function Nat -> (Nat -> Int) -> Nat -> Int. Given stride a : Nat, sequence f : Nat -> Int, and index n : Nat, sums (if j % 2 = 0 then f (n - j * a) else -f (n - j * a)) in Int over j in List.range (n / a + 1) = [0, 1, ..., floor(n / a)], using Nat floor division n / a, Nat modulo 2 for j % 2, and Nat truncating subtraction n - j * a. For a >= 1, subtraction never truncates and this yields [x^n] (F(x) / (1 + x^a)). Boundary/junk case: at a = 0, n / 0 = 0 so List.range (0 + 1) = [0] and divXNeg 0 f n = f n."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.doddL",
-      "english": "Function Nat -> Nat. Given N : Nat, filters d in List.range' 1 N = [1, 2, ..., N] (empty if N = 0) by d % 2 == 1 and N % d == 0 (Nat modulo; d >= 1 so modulo by 0 never occurs) and returns the length of the filtered list, i.e., the number of positive odd divisors of N. Boundary case: doddL 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
-      "english": "Function Nat -> Bool, computable boolean version of CompDEndpointAt using img01 (Int inequalities), Nat modulo 2 (c % 2 = 1), and Nat truncating subtraction (c - 1). Case split: (1) c = 0 (c <= 19, even, not 2 <= c): true; (2) c <= 19 and c % 2 = 1 (odd c in {1, 3, ..., 19}): decide (img01 20 c < img01 21 (c - 1)); (3) 2 <= c <= 19 and c % 2 = 0 (even c in {2, 4, ..., 18}): decide (img01 (c + 1) (c - 1) <= img01 c c); (4) 20 <= c <= 663 and c % 2 = 1 (odd c in {21, 23, ..., 663}): decide (img01 (c + 1) c < img01 (c + 2) (c - 1)); (5) 20 <= c <= 663 and c % 2 = 0 (even c in {20, 22, ..., 662}): decide (img01 (c + 1) (c - 1) <= img01 c c); (6) c >= 664: true. In every branch evaluating c - 1, c >= 1 holds so Nat subtraction never truncates."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.eqDa",
-      "english": "Polymorphic function {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. Given s, k : alpha in an arbitrary Lean.Grind.Field (no ordering or characteristic assumption), returns s / (2 * (k * (k + 1))) using field multiplication and division (HDiv.hDiv). Boundary/junk cases: if 2 * (k * (k + 1)) = 0 in alpha (e.g., k = 0, k = -1, or char alpha = 2), totalized field division returns 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.eqDe",
-      "english": "Polymorphic function {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. Given s, k : alpha in an arbitrary Lean.Grind.Field (no ordering or characteristic assumption), returns 1 / 2 - eqDa s k / 2 in alpha using field division (HDiv.hDiv). Boundary/junk cases: if k = 0 or k = -1 (with char alpha != 2), eqDa s k = 0 by totalized division so eqDe s k = 1 / 2; if char alpha = 2, all divisions by 2 return 0 so eqDe s k = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.eqDf",
-      "english": "Polymorphic function {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. Given s, k : alpha in an arbitrary Lean.Grind.Field (no ordering or characteristic assumption), returns -k / 4 - (3 + s) / 24 - eqDa s k / 12 in alpha using field division (HDiv.hDiv). Boundary/junk cases: if k = 0 or k = -1, eqDa s k = 0 by totalized division; if char alpha in {2, 3}, denominators 4, 12, and/or 24 equal 0 and those quotients evaluate to 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.gen",
-      "english": "Function Nat -> Nat -> Nat -> List (List Nat), defined by course-of-values recursion (Nat.brecOn) on the first argument (fuel) with equations: (1) gen fuel 0 maxPart = [[]] for all fuel, maxPart : Nat (even fuel = 0 or maxPart = 0); (2) gen 0 (n + 1) maxPart = [] for all n, maxPart : Nat; (3) gen (f + 1) (n + 1) maxPart filters a in List.range' 1 (min (n + 1) maxPart) by a % 2 = 1 (odd parts 1 <= a <= min(n + 1, maxPart); empty if maxPart = 0), recursively calls gen f (n + 1 - a) a (Nat truncating subtraction, exact since a <= n + 1), prepends a to each returned list, and concatenates via List.flatMap. Enumerates all weakly decreasing lists of odd positive natural numbers summing to target, of length <= fuel, with all parts <= maxPart, each once; omits partitions requiring length > fuel."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.gridArm",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given l, d, n : Nat, sums over v in List.range (n + 1) = [0, 1, ..., n] in Int: if d + (v + 1) * (l + 1) <= n, adds conv (boxCount l d) (qpoch (v + 1) d) (n - d - (v + 1) * (l + 1)), else adds 0. Under the guard d + (v + 1) * (l + 1) <= n, both Nat truncating subtractions in (n - d) - (v + 1) * (l + 1) are exact; for any v > n, d + (v + 1) * (l + 1) >= v + 1 > n so truncating the range at n omits no nonzero terms. Boundary case: at n = 0, the guard never holds, so gridArm l d 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.gridRef",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given l, d, n : Nat, returns 1 : Int if 1 <= n and n % (l + d + 1) = 0 (Nat modulo; divisor l + d + 1 >= 1 so modulo by 0 never occurs), and 0 : Int otherwise. Boundary cases: gridRef l d 0 = 0 (since 1 <= 0 fails); gridRef 0 0 n = if 1 <= n then 1 else 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.hook",
-      "english": "Function List Nat -> Nat -> Nat -> Nat. Given arbitrary l : List Nat and i, j : Nat, computes ((l.getD (i - 1) 0) - j) + ((conj l j) - i) + 1 in Nat, where all three subtractions (i - 1, l.getD (i - 1) 0 - j, and conj l j - i) are Nat truncating subtraction (max(., 0)), and l.getD (i - 1) 0 returns fallback 0 when i - 1 >= l.length. Boundary/junk cases: on a valid cell (i, j) in cells l of a weakly decreasing partition l, this is the standard hook length l[i - 1] - j + conj l j - i + 1; however, for i = 0, i - 1 truncates to 0 (reading l[0] and computing max(l.getD 0 0 - j, 0) + conj l j + 1); for out-of-bounds (i, j), truncated differences clamp to 0 so hook l i j still returns at least 1 (never 0); and for non-monotonic l, conj l j - i need not match diagram leg length and may truncate to 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.hooks",
-      "english": "Function List Nat -> List Nat. Given an arbitrary l : List Nat, maps each pair (i, j) in cells l to hook l i j. Boundary/junk cases: returns [] if l = [] or all entries of l are 0; if l is not weakly decreasing, hook l i j evaluates with Nat truncating subtraction on conj l j - i rather than true Young-diagram leg length."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.img01",
-      "english": "Function Nat -> Nat -> Int. Given H, c : Nat (no guard c <= H or 1 <= H in the definition), computes cArr c + rArr (H % 2) c plus a conditional linear-in-H term: if c % 2 = 1, adds 0; if c % 2 = 0 and H % 2 = 0, adds ((H : Int) * pArr (c / 2) (c / 2) - 3 * lArr (c / 2) + oArr (c / 2)) / 2; if c % 2 = 0 and H % 2 = 1, adds (((H : Int) + 1) * pArr (c / 2) (c / 2) - 3 * lArr (c / 2) - oArr (c / 2)) / 2. Here H % 2 and c % 2 are Nat modulo 2, c / 2 is Nat floor division, H is cast to Int via Nat.cast, and the outer '/ 2' is Int Euclidean division (Int.ediv, floor division rounding toward -infinity). Boundary/junk cases: at c = 0, img01 H 0 = floor((H + 1) / 2) (so img01 0 0 = 0); for small H < c with even c, img01 H c can be negative."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.invArr",
-      "english": "Function Nat -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the first Nat argument with equations: (1) invArr 0 = unitSer; (2) invArr (m + 1) = divX (2 * (m + 1)) (invArr m). Computes the formal power series coefficients of prod_{i = 1}^{m} 1 / (1 - x^(2 * i)), i.e., invArr m n is the number of integer partitions of n into even positive parts <= 2 * m (hence 0 for all odd n). Boundary cases: invArr m 0 = 1 for all m; invArr 0 n = 0 for all n >= 1; stride 2 * (m + 1) >= 2 so divX never divides by 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.lArr",
-      "english": "Function Nat -> Int. Given s : Nat, sums (tauL j : Int) * pArr s (s - j) in Int (casting tauL j from Nat to Int via Nat.cast) over j in List.range' 1 s = [1, 2, ..., s] (empty when s = 0, giving lArr 0 = 0). Since 1 <= j <= s, the Nat truncating subtraction s - j never truncates."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
-      "english": "Function Nat -> Rat. Given H : Nat, sums 1 / (2 * ((H - (A + 1) / 2 : Nat) : Rat)) in exact Rat arithmetic over A in List.range H = [0, 1, ..., H - 1] (empty when H = 0, giving laurentA 0 = 0). Inside the Nat -> Rat cast, (A + 1) / 2 is Nat floor division floor((A + 1) / 2) and H - (A + 1) / 2 is Nat truncating subtraction; for every H >= 1 and 0 <= A <= H - 1, (A + 1) / 2 <= H / 2 <= H - 1, so H - (A + 1) / 2 >= 1 never truncates and the Rat denominator is always >= 2 (never 0). Boundary cases: laurentA 0 = 0; laurentA 1 = 1 / 2."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.laurentE",
-      "english": "Function Nat -> Rat. Given H : Nat, casts H to Rat via Nat.cast and returns -((H : Rat) + laurentA H) / 2 using exact rational field division by 2. Boundary case: laurentE 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
-      "english": "Function Nat -> Rat. Given H : Nat, returns 1 + ((H * H - H * H / 4 : Nat) : Rat) / 6 - laurentA H / 12 in exact Rat arithmetic (exact rational divisions by 6 and 12). Inside the Nat -> Rat cast, H * H / 4 is Nat floor division floor(H^2 / 4) and H * H - H * H / 4 is Nat truncating subtraction (exact since H^2 / 4 <= H^2): it equals 3 * H^2 / 4 when H is even and (3 * H^2 + 1) / 4 when H is odd (i.e., ceil(3 * H^2 / 4)). Boundary case: laurentF 0 = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.minUpTo",
-      "english": "Function (Nat -> Int) -> Nat -> Int. Given sequence f : Nat -> Int and bound p : Nat, computes List.foldl min (f 0) (List.map f (List.range p)) in Int. For p >= 1, returns min_{0 <= j < p} f j (minimum of f over {0, 1, ..., p - 1}, inclusive of 0 and exclusive of p). Boundary/junk case: at p = 0, List.range 0 = [] so minUpTo f 0 returns the initial accumulator f 0 (not 0 or +infinity)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.mulOneMinus",
-      "english": "Function Nat -> (Nat -> Int) -> Nat -> Int. Given shift a : Nat, sequence f : Nat -> Int, and index n : Nat, computes f n - (if a <= n then f (n - a) else 0) in Int (exact signed Int subtraction; Nat truncating subtraction n - a is exact under a <= n). Represents formal power series multiplication by (1 - x^a) (pointwise equal to bdiff a f n). Boundary/junk case: at a = 0, 0 <= n holds for all n so mulOneMinus 0 f n = 0 identically."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.oArr",
-      "english": "Function Nat -> Int. Given s : Nat, computes (pArr s s - altArr s s) / 2 in Int, using exact signed Int subtraction and Int Euclidean division by 2 (Int.ediv, floor division rounding toward -infinity). Counts partitions of s of odd length. Boundary case: oArr 0 = (1 - 1) / 2 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.oddParts",
-      "english": "Function Nat -> List (List Nat). Given n : Nat, defined as gen n n n (fuel n, target sum n, upper bound n). Returns the list of all integer partitions of n into odd positive natural numbers as weakly decreasing lists summing to n, each appearing once (fuel n and bound n never exclude any odd-part partition of n since every part is >= 1). Boundary case: oddParts 0 = [[]]."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.oneOddSize",
-      "english": "Function List Nat -> Bool. Given nu : List Nat, filters nu to the sublist of odd entries (a % 2 = 1, Nat modulo 2). Returns false if that filtered sublist is empty (no odd entries), and if it is a :: t, returns true iff every element x in t equals a (vacuously true when t = [], i.e., a single odd entry). Even entries (including 0) are ignored. Boundary case: oneOddSize [] = false."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.pArr",
-      "english": "Function Nat -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the first Nat argument with equations: (1) pArr 0 = unitSer; (2) pArr (m + 1) = divX (m + 1) (pArr m). Computes the formal power series coefficients of prod_{i = 1}^{m} 1 / (1 - x^i), i.e., pArr m n is the number of integer partitions of n into positive parts <= m (as an Int). Boundary cases: pArr m 0 = 1 for all m; pArr 0 n = 0 for all n >= 1; stride m + 1 >= 1 so divX never divides by 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen",
-      "english": "Function Nat -> Nat -> Nat -> List (List Nat), defined by course-of-values recursion (Nat.brecOn) on the first argument (fuel) with equations: (1) partsGen fuel 0 maxPart = [[]] for all fuel, maxPart : Nat (even fuel = 0 or maxPart = 0); (2) partsGen 0 (n + 1) maxPart = [] for all n, maxPart : Nat; (3) partsGen (f + 1) (n + 1) maxPart iterates a over List.range' 1 (min (n + 1) maxPart) (1 <= a <= min(n + 1, maxPart); empty if maxPart = 0), recursively calls partsGen f (n + 1 - a) a (Nat truncating subtraction, exact since a <= n + 1), prepends a to each returned list, and concatenates via List.flatMap. Enumerates all weakly decreasing lists of positive natural numbers summing to target, of length <= fuel, with all parts <= maxPart, each once; omits partitions requiring length > fuel."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.pcount",
-      "english": "Function Nat -> Nat. Given s : Nat, returns (allParts s).length, the number of unrestricted integer partitions of s into positive natural numbers. Boundary case: pcount 0 = 1 (since allParts 0 = [[]])."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.qBig",
-      "english": "Function Nat -> Nat. Given n : Nat, filters l in allParts n to those whose entries x all satisfy x % 2 == 1 (Nat modulo 2, odd) and 11 <= x, and returns the length of the filtered list (number of partitions of n into odd parts >= 11). Boundary cases: qBig 0 = 1 (since allParts 0 = [[]] and [].all ... = true vacuously); qBig n = 0 for 1 <= n <= 10; qBig 11 = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.qWindow",
-      "english": "Function Nat -> Nat -> Nat. Given M, J : Nat, sums qodd (M - j) over j in List.range (J + 1) = [0, 1, ..., J] (J + 1 terms, inclusive of 0 and J), where M - j is Nat truncating subtraction (max(M - j, 0)). Boundary/junk cases: when J <= M, M - j never truncates and qWindow M J equals sum_{r = M - J}^{M} qodd r; when J > M, every j with M <= j <= J truncates M - j to 0 and contributes qodd 0 = 1, yielding Qsum M + (J - M) rather than Qsum M; at J = 0, returns qodd M; at M = 0, returns J + 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.qodd",
-      "english": "Function Nat -> Nat. Given n : Nat, returns (oddParts n).length, the number of integer partitions of n into odd positive integers. Boundary case: qodd 0 = 1 (since oddParts 0 = [[]])."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.qpoch",
-      "english": "Function Nat -> Nat -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the second Nat argument (factor count m) with first argument a : Nat, via equations: (1) qpoch a 0 = unitSer; (2) qpoch a (m + 1) = mulOneMinus (a + m) (qpoch a m). Computes the formal power series coefficients of prod_{j = 0}^{m - 1} (1 - q^(a + j)). Boundary/junk cases: qpoch a 0 = unitSer even when a = 0; for a = 0 and any m >= 1, the first factor is mulOneMinus 0 so qpoch 0 m n = 0 identically for all n : Nat."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.rArr",
-      "english": "Function Nat -> Nat -> Int. Given epsilon, c : Nat, sums over u in List.range' 1 c = [1, 2, ..., c] (empty when c = 0, giving rArr epsilon 0 = 0) in Int the sum of two conditional terms: (1) if 2 * u - 1 <= c (Nat truncating subtraction, exact since u >= 1), conv (wArr u) (sArr u epsilon) (c - (2 * u - 1)) (exact under guard), else 0; plus (2) if 2 * u <= c, conv (wArr u) (sArr u (1 - epsilon)) (c - 2 * u) (exact under guard), else 0. Boundary/junk behavior on epsilon: 1 - epsilon is Nat truncating subtraction, and sArr checks exact equality l % 2 = epsilon. For epsilon in {0, 1}, 1 - epsilon flips parity cleanly; for epsilon >= 2, sArr u epsilon is identically 0 while 1 - epsilon truncates to 0 (evaluating sArr u 0 in the second term), so rArr epsilon c diverges from Rrow epsilon c when epsilon >= 2."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.ratio",
-      "english": "Function Nat -> Nat -> Int. Given H, n : Nat, computes a double sum in Int: outer sum over A in List.range H = [0, 1, ..., H - 1] (empty when H = 0, so ratio 0 n = 0), inner sum over r in List.range (A / 2 + 1) = [0, 1, ..., floor(A / 2)] (Nat floor division A / 2), of divX (2 * (H - 1 - A + 1 + r)) (ratioNum H A r) n. Whenever the outer sum is non-empty (H >= 1, 0 <= A <= H - 1), Nat truncating subtractions H - 1 and (H - 1) - A are exact, so the stride 2 * (H - 1 - A + 1 + r) = 2 * (H - A + r) >= 2 (never 0, avoiding divX's a = 0 junk case). Boundary cases: ratio 0 n = 0 for all n; ratio H 0 = 0 for all H."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Int. Given H, A, r, n : Nat, let shift := 2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) in Nat (using Nat floor division A / 2, Nat modulo 2 for A % 2, and Nat truncating subtractions r - 1, H - 1, and (H - 1) - A; note r * (r - 1) = 0 at r = 0). If shift <= n and (n - shift) % 2 = 0 (exact Nat subtraction under guard, Nat modulo 2), returns (if r % 2 = 0 then 1 else -1) * conv (boxCount (H - 1 - A) (A / 2)) (boxCount r (A / 2 - r)) ((n - shift) / 2) in Int (exact Nat floor division by 2 since n - shift is even, and Nat truncating subtractions H - 1 - A and A / 2 - r); otherwise returns 0. Boundary/junk cases outside A < H and r <= A / 2: if A >= H or H = 0, H - 1 - A truncates to 0 (making H - 1 - A + 1 + r = 1 + r and boxCount 0 (A / 2) = unitSer); if r > A / 2, A / 2 - r truncates to 0 (making boxCount r 0 = unitSer rather than 0)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.rowRest",
-      "english": "Function List Nat -> Nat -> Nat. Given l : List Nat and j : Nat, computes (j - 1) + sum over a in List.drop 1 l of (a - (if j <= a then 1 else 0)) in Nat, where both subtractions are Nat truncating subtraction (max(., 0)). Boundary/junk cases: at j = 0, j - 1 truncates to 0 and 0 <= a holds for every a : Nat, so rowRest l 0 = sum_{a in drop 1 l} max(a - 1, 0) = cornerRest l (with 0 - 1 truncated to 0); if l = [] or l.length = 1, List.drop 1 l = [] and rowRest l j = max(j - 1, 0); ignores l[0] and does not require l to be sorted or j <= l[0]."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.sArr",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given u, e, n : Nat, sums over l in List.range (n + 1) = [0, 1, ..., n] in Int: if l % 2 = e (Nat modulo 2) and 2 * u * l <= n, adds invArr l (n - 2 * u * l) (Nat truncating subtraction, exact under guard), else 0. Boundary/junk cases: if e >= 2, l % 2 = e is never satisfied so sArr u e n = 0 identically; if u = 0, 2 * 0 * l = 0 <= n holds for every l in {0, ..., n}, giving sum_{0 <= l <= n, l % 2 = e} invArr l n; for u >= 1 and e in {0, 1}, counts partitions of n into even parts >= 2 * u with part-count parity e."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaConv",
-      "english": "Function Nat -> Nat. Given s : Nat, computes the sum over j in List.range' 1 s (1 <= j <= s; empty if s = 0, giving sigmaConv 0 = 0) of sigmaL j * pcount (s - j). Since 1 <= j <= s, the Nat truncating subtraction s - j never truncates."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaL",
-      "english": "Function Nat -> Nat. Given j : Nat, filters d in List.range' 1 j (1 <= d <= j; empty if j = 0) by j % d = 0 (Nat modulo; d >= 1 so modulo by 0 never occurs) and returns the Nat sum of those divisors d (the sum-of-divisors function sigma_1(j) for j >= 1). Boundary case: sigmaL 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tFive",
-      "english": "Function Nat -> Int, defined directly as wArr 5. Returns for each n : Nat the coefficient of x^n in 1 / ((1 - x)(1 - x^3)(1 - x^5)(1 - x^7)(1 - x^9)), i.e., the number of partitions of n into odd parts in {1, 3, 5, 7, 9} (as a nonnegative Int). Boundary case: tFive 0 = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailComp",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, s : Nat (and final index n : Nat), returns divX h (divX s (conv (tailPoly u h) (tailNum k s))) n in Int, i.e., the n-th coefficient of the formal power series obtained by convolving tailPoly u h with tailNum k s, applying divX s (division by 1 - x^s), and then applying divX h (division by 1 - x^h). Boundary/junk cases: no positivity guards on u, h, k, or s; if s = 0 or h = 0, divX 0 acts as the identity (since Nat floor division gives n / 0 = 0); if u = 0, tailPoly 0 h = unitSer; if k = 0, tailNum 0 s n = if s = 1 then -unitSer n else 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailCompSum",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, n : Nat, sums tailComp u h k s n in Int over all s in tailDenoms k = [1, 2, 4, ..., 2 * (k + 1)]. Boundary/junk cases: every s in tailDenoms k is >= 1 so the inner divX s never hits the s = 0 junk case, whereas h = 0 is unguarded and falls through to divX 0 acting as the identity; at k = 0, tailDenoms 0 = [1, 2]."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailDelta",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, B, s, i : Nat, computes the exact signed Int difference tailComp u h k s (B + i + h * tailPer h s) - tailComp u h k s (B + i), measuring the increment of tailComp u h k s across one period step h * tailPer h s (= lcm(h, s) for h, s >= 1) starting from B + i. Boundary/junk cases: no guards on h, s, B, or i (in particular i need not be < h); if h = 0 or s = 0, then h * tailPer h s = 0 (since tailPer h 0 = 0), so tailDelta returns 0 identically."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailDenoms",
-      "english": "Function Nat -> List Nat. Given k : Nat, returns 1 :: List.map (fun t => 2 * (t + 1)) (List.range (k + 1)), the list of length k + 2 consisting of 1 followed by the first k + 1 positive even integers: [1, 2, 4, 6, ..., 2 * (k + 1)]. Boundary cases: always non-empty with every entry >= 1; at k = 0, returns [1, 2]."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailGeo",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given s, h, n : Nat, returns 1 : Int if n < h and n % s = 0 (using Nat modulo n % s), and 0 : Int otherwise. When 1 <= s and s divides h, this is [x^n] ((1 - x^h) / (1 - x^s)). Boundary/junk cases: does not require s | h, 1 <= s, or 1 <= h; if h = 0, n < 0 is always false so tailGeo s 0 n = 0 identically (even at n = 0); if s = 0 and h >= 1, Lean's Nat modulo satisfies n % 0 = n, so n % 0 = 0 holds iff n = 0, yielding tailGeo 0 h = unitSer."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailMin",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, C, B, i : Nat, casts tailScale h k and C from Nat to Int via Nat.cast and returns in exact Int arithmetic: (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + sum_{s in tailDenoms k} minUpTo (tailPhi u h k B s i) (tailPer h s). Because every s in tailDenoms k satisfies s >= 1, tailPer h s >= 1 for all h : Nat (including h = 0), so each minUpTo computes min_{0 <= j < tailPer h s} tailPhi u h k B s i j without hitting minUpTo's p = 0 fallback. Boundary/junk cases: no guards on u, h, k, B, or i; at h = 0, tailScale 0 k = 1, tailPer 0 s = 1, divX 0 acts as identity, and tailPoly u 0 is unitSer for u = 0 or identically 0 for u >= 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailNum",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given k, s, n : Nat, casts k : Nat to Int via Nat.cast and returns in exact signed Int arithmetic: (if s = 1 then -unitSer n else 0) - 2 * (k : Int) * ((k : Int) + 1) * (tailNumAt k s n - tailNumAt (k + 1) s n). Boundary/junk cases: no guards on k or s (s need not lie in tailDenoms k); at k = 0, the second term vanishes leaving (if s = 1 then -unitSer n else 0); at s = 1, tailNumAt H 1 n = 0 for all H (since 2 * (...) is always even), so tailNum k 1 n = -unitSer n; for s = 0, any odd s >= 3, or any s > 2 * (k + 1), tailNum k s n = 0 identically."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given H, s, n : Nat, computes a double sum in Int: outer sum over A in List.range H = [0, 1, ..., H - 1] (empty when H = 0), inner sum over r in List.range (A / 2 + 1) = [0, 1, ..., floor(A / 2)] (Nat floor division A / 2), of (if 2 * (H - 1 - A + 1 + r) = s then ratioNum H A r n else 0). Whenever the outer sum is non-empty (H >= 1, 0 <= A <= H - 1), the Nat truncating subtractions H - 1 and (H - 1) - A are exact, so 2 * (H - 1 - A + 1 + r) = 2 * (H - A + r) is always an even integer in {2, 4, ..., 2 * H}. Boundary cases: tailNumAt 0 s n = 0; tailNumAt H s n = 0 whenever s = 0, s is odd, or s > 2 * H; tailNumAt H s 0 = 0 for all H, s."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumDeg",
-      "english": "Function Nat -> Nat. Given k : Nat, computes the maximum in Nat (defaulting to 0 on empty lists via List.foldr max 0) of tailTermDeg (k + e) A r over e in List.range 2 = [0, 1] (i.e., H in {k, k + 1}), A in List.range (k + e) = [0, ..., k + e - 1], and r in List.range (A / 2 + 1) = [0, ..., floor(A / 2)] (Nat floor division A / 2). Within the loops, A < k + e and r <= A / 2 always hold, avoiding tailTermDeg's out-of-range truncation junk cases. Boundary case: at k = 0, the e = 0 branch is empty (max 0) and the e = 1 branch has A = 0, r = 0 with tailTermDeg 1 0 0 = 1, so tailNumDeg 0 = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailPer",
-      "english": "Function Nat -> Nat -> Nat. Given h, s : Nat, returns s / s.gcd h using Nat floor division (/) and Nat.gcd. For s >= 1, s.gcd h >= 1 divides s, so the division is exact and returns s / gcd(s, h) >= 1 (which equals lcm(h, s) / h when h >= 1). Boundary/junk cases: at s = 0, 0 / (0.gcd h) = 0 for all h : Nat (including h = 0, since 0 / 0 = 0 in Lean's Nat division); at h = 0 and s >= 1, s.gcd 0 = s so tailPer 0 s = 1; at s = 1, tailPer h 1 = 1 for all h."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, B, s, i, j : Nat, casts tailScale h k, j, and the Nat floor quotient tailScale h k / tailPer h s from Nat to Int via Nat.cast, and returns in exact signed Int arithmetic: (tailScale h k : Int) * tailComp u h k s (B + i + h * j) - (j : Int) * ((tailScale h k / tailPer h s : Nat) : Int) * tailDelta u h k B s i. When s is in tailDenoms k, tailPer h s >= 1 divides tailScale h k, so the Nat floor division is exact. Boundary/junk cases: no guard that s belongs to tailDenoms k or that h, s >= 1; for s not in tailDenoms k, tailScale h k / tailPer h s may truncate via Nat floor division; at s = 0, tailPer h 0 = 0 so tailScale h k / 0 evaluates to 0 (and tailDelta = 0), returning (tailScale h k : Int) * tailComp u h k 0 (B + i + h * j); at j = 0, returns (tailScale h k : Int) * tailComp u h k s (B + i)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhiSum",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, B, i, j : Nat, sums tailPhi u h k B s i (j % tailPer h s) in Int over all s in tailDenoms k = [1, 2, 4, ..., 2 * (k + 1)], where j % tailPer h s is Nat modulo. Because every s in tailDenoms k satisfies s >= 1, tailPer h s >= 1 for all h : Nat (including h = 0), so modulo by 0 never occurs and tailPer h s always divides tailScale h k. Boundary cases: at j = 0, returns (tailScale h k : Int) * tailCompSum u h k (B + i); at h = 0, tailPer 0 s = 1 so j % 1 = 0 for all j and tailScale 0 k = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailPoly",
-      "english": "Function Nat -> Nat -> Nat -> Int. Given u, h : Nat, returns the sequence Nat -> Int built by List.foldl (fun acc t => conv (tailGeo (2 * t + 1) h) acc) unitSer (List.range u), convolving tailGeo (2 * t + 1) h for t = 0, 1, ..., u - 1 starting from unitSer. When h >= 1 is divisible by 2 * t + 1 for every 0 <= t < u, this is the coefficient sequence of prod_{t = 0}^{u - 1} (1 - x^h) / (1 - x^(2 * t + 1)) (supported on degrees <= u * h - u^2 < u * h for u >= 1). Boundary/junk cases: no divisibility guard (2 * t + 1) | h and no guard 1 <= h or 1 <= u; at u = 0, returns unitSer (even if h = 0); at u >= 1 and h = 0, tailGeo (2 * t + 1) 0 is identically 0 so tailPoly u 0 = fun _ => 0; stride 2 * t + 1 is always >= 1 so tailGeo never hits its s = 0 junk case."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailScale",
-      "english": "Function Nat -> Nat -> Nat. Given h, k : Nat, computes List.foldr (fun s acc => (tailPer h s).lcm acc) 1 (tailDenoms k), the least common multiple in Nat of tailPer h s = s / gcd(s, h) over all s in tailDenoms k = [1, 2, 4, ..., 2 * (k + 1)]. Boundary cases: since every s in tailDenoms k is >= 1, every tailPer h s >= 1 (for all h : Nat, including h = 0), so tailScale h k >= 1 always (never 0); at h = 0, tailPer 0 s = 1 for every s in tailDenoms k so tailScale 0 k = 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailSlope",
-      "english": "Function Nat -> Nat -> Nat -> Nat -> Nat -> Int. Given u, h, k, B, i : Nat, sums ((tailScale h k / tailPer h s : Nat) : Int) * tailDelta u h k B s i in Int over all s in tailDenoms k = [1, 2, 4, ..., 2 * (k + 1)], where tailScale h k / tailPer h s is Nat floor division (exact for every s in tailDenoms k since tailPer h s >= 1 divides tailScale h k) cast from Nat to Int via Nat.cast. Boundary/junk cases: no guards on u, h, B, or i; at h = 0, tailDelta u 0 k B s i = 0 for all s so tailSlope u 0 k B i = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
-      "english": "Function Nat -> Nat -> Nat -> Nat. Given H, A, r : Nat, returns in Nat: 2 * (A / 2) + r * (r - 1) + (if A % 2 = 0 then 1 else 3) * (H - 1 - A + 1 + r) + 2 * ((H - 1 - A) * (A / 2) + r * (A / 2 - r)), using Nat floor division A / 2, Nat modulo 2 for A % 2, and Nat truncating subtractions r - 1, H - 1, (H - 1) - A, and A / 2 - r. When A < H and r <= A / 2, none of the subtractions truncate (except 0 - 1 = 0 at r = 0, multiplied by 0), giving the maximum degree of ratioNum H A r. Boundary/junk cases outside A < H and r <= A / 2: if H = 0 or A >= H, H - 1 - A truncates to 0 (making H - 1 - A + 1 + r equal 1 + r and (H - 1 - A) * (A / 2) equal 0); if r > A / 2, A / 2 - r truncates to 0 (dropping r * (A / 2 - r) to 0); at H = 0, A = 0, r = 0, returns 1."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tauConv",
-      "english": "Function Nat -> Nat. Given s : Nat, computes the sum over j in List.range' 1 s (1 <= j <= s; empty if s = 0, giving tauConv 0 = 0) of tauL j * pcount (s - j). Since 1 <= j <= s, the Nat truncating subtraction s - j never truncates."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tauL",
-      "english": "Function Nat -> Nat. Given j : Nat, filters d in List.range' 1 j (1 <= d <= j; empty if j = 0) by j % d = 0 (Nat modulo; d >= 1 so modulo by 0 never occurs) and returns the length of the filtered list (the positive-divisor count tau(j) for j >= 1). Boundary case: tauL 0 = 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.tauSigmaExcess",
-      "english": "Function Nat -> Nat. Given J : Nat, computes the Nat sum over j in List.range' 1 J (1 <= j <= J; empty if J = 0, giving tauSigmaExcess 0 = 0) of 8 * tauL j - sigmaL j, where '-' is Nat truncating subtraction: every term with 8 * tauL j <= sigmaL j evaluates to 0 rather than a negative integer, so tauSigmaExcess J sums only the positive excesses max(8 * tauL j - sigmaL j, 0) for 1 <= j <= J."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.unitSer",
-      "english": "Function Nat -> Int. Given n : Nat, returns 1 : Int if n = 0 and 0 : Int if n >= 1 (the formal power series multiplicative identity 1 under conv)."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.wArr",
-      "english": "Function Nat -> Nat -> Int, defined by course-of-values recursion (Nat.brecOn) on the first Nat argument with equations: (1) wArr 0 = unitSer; (2) wArr (m + 1) = divX (2 * m + 1) (wArr m). Computes the formal power series coefficients of prod_{i = 0}^{m - 1} 1 / (1 - x^(2 * i + 1)), i.e., wArr m n is the number of integer partitions of n into odd positive parts <= 2 * m - 1 (as an Int). Boundary cases: wArr m 0 = 1 for all m; wArr 0 n = 0 for all n >= 1; stride 2 * m + 1 >= 1 so divX never divides by 0."
-    },
-    {
-      "name": "OddPartHooksQuZangConjectureFails.Spec.y2",
-      "english": "Polymorphic function {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. Given k, c : alpha in an arbitrary Lean.Grind.Field (no ordering or characteristic assumption in the definition itself), returns 1 - 1 / (2 * k) + (1 / 12 - c) / (k * k) using field division (HDiv.hDiv). Boundary/junk cases: no nonzero guard on k, 2, or 12; if k = 0, totalized field division returns 0 for both quotients so y2 0 c = 1; if char alpha in {2, 3}, denominators 2 and/or 12 vanish and those quotients evaluate to 0."
-    }
-  ]
+ "schema_version": 1,
+ "packet_sha256": "16a198ed7f4881217d2e637ac1db1205a54d9da53502e8ded578374fb229405e",
+ "model": "claude-opus-5-5",
+ "family": "anthropic",
+ "harness": "claude",
+ "definitions": [
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
+   "english": "Ccol : Nat -> Nat. Ccol c = sum over even a in {0,...,c-1} (List.range c filtered by a % 2 = 0) of sum over u in List.range' (a+1) (c-a) = {a+1,...,c} of (number of partitions U of u (from allParts u) all of whose parts x are odd with x >= a+1) times (number of partitions V of c-u all of whose parts x are even with x <= a). Nat subtractions c-a and c-u never truncate here because a < c and u <= c. Ccol 0 = 0 (empty outer range)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Ccount",
+   "english": "Ccount : Nat -> Nat. Ccount c = number of partitions of c (elements of allParts c) satisfying oneOddSize, i.e. having at least one odd part and all odd parts equal to one another (even parts unrestricted). Ccount 0 = 0 (the empty partition has no odd part)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt",
+   "english": "CompDEndpointAt : Nat -> Prop, a piecewise case split on c. If c <= 19: if c is odd, the proposition b 20 (20+c) < b 21 (20+c); if c is even and 2 <= c, the proposition b (c+1) (c+c) <= b c (c+c); if c = 0, True. Else if 20 <= c <= 663: if c is odd, b (c+1) (c+1+c) < b (c+2) (c+1+c) (strict); if c is even, b (c+1) (c+c) <= b c (c+c) (non-strict). Else (c >= 664): True. So the predicate is trivially True at c = 0 and at every c >= 664."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+   "english": "Conjecture17 : Prop. For all natural numbers k and n: if k is even (k % 2 = 0), 8 <= k, and n != k+1, then b (k+1) n <= b k n, i.e. among partitions of n into odd parts the total number of hooks of length k+1 is at most the total number of hooks of length k. Quantifiers range over all n (including n = 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Fcount",
+   "english": "Fcount : Nat -> Nat. Fcount s = sum over all partitions nu of s of floor(length(nu) / 2) (Nat floor division by 2). Fcount 0 = 0 (the empty partition has length 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Fk",
+   "english": "Fk : {alpha : Type} -> [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha -> alpha. Fk k c y = 1 - y - (k/2 + 1/6) / (k*(k+1)*y) - c / (k*(k+1)). generic type alpha with only [Lean.Grind.Field alpha]; field division x / 0 = 0 (Grind fields have inverse of 0 equal to 0), so at y = 0, k = 0 or k = -1 the corresponding fractions evaluate to 0 rather than being undefined."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
+   "english": "FkReal : Nat -> Real -> Real. FkReal k y = 1 - y - ((k:R)/2 + 1/6) / ((k:R)*((k:R)+1)*y) - 3 / (pi^2 * ((k:R)*((k:R)+1))), with k cast Nat -> Real. This is Fk at c = 3/pi^2 over the reals. Real division by 0 is 0, so FkReal 0 y = 1 - y (both fractions vanish at k = 0) and the middle fraction is 0 at y = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Gmaj",
+   "english": "Gmaj : Nat -> Nat -> Nat -> Int. Gmaj k C n = conv tFive (Vmaj k C) n = sum_{i=0}^{n} tFive i * Vmaj k C (n-i), i.e. the n-th coefficient of the product of the series tFive (generating function of partitions into parts from {1,3,5,7,9}) with the integer series Vmaj k C."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Gser",
+   "english": "Gser : Nat -> Nat -> Nat -> Nat -> Int. Gser u k C n = conv (wArr u) (Vmaj k C) n, the n-th coefficient of the product of wArr u (generating function prod_{t=0}^{u-1} 1/(1-x^(2t+1))) with Vmaj k C."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Plin",
+   "english": "Plin : Nat -> Nat -> Int. Plin H c = sum over all partitions nu of floor(c/2) (Nat floor division) of ((H:Int) + 1 - (length nu : Int) - 2*(nu.headD 0 : Int)) / 2, where the outer / 2 is Int division (Int.ediv, which for divisor 2 is floor division, also on negative numerators, e.g. -3/2 = -2) and nu.headD 0 is the first (largest, since lists are weakly decreasing) part, or 0 for the empty partition. Defined for every c, odd or even (c/2 floors)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Qsum",
+   "english": "Qsum : Nat -> Nat. Qsum n = sum_{m=0}^{n} qodd m, the partial sum of the counts of partitions into odd parts."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
+   "english": "Rrow : Nat -> Nat -> Nat. Rrow eps c = sum over j in List.range' 2 c = {2,...,c+1} of sum over m in {0,...,c+1-j} (List.range (c+2-j)) of (number of partitions w of m all of whose parts x are odd with x < j) times (number of partitions e of c+1-j-m all of whose parts x are even with j <= x+1, and with (length e + eps + j) even). The Nat subtractions c+2-j and c+1-j-m do not truncate in range (j <= c+1, m <= c+1-j). eps is any Nat; only its parity matters. Rrow eps 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Tcount",
+   "english": "Tcount : Nat -> Nat. Tcount s = sum over all partitions of s of their number of parts (total number of parts across all partitions of s). Tcount 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.Vmaj",
+   "english": "Vmaj : Nat -> Nat -> Nat -> Int. Vmaj k C n = (if n = 0 then (C:Int) else 0) - 1 - 2*(k:Int)*((k:Int)+1)*(ratio k n - ratio (k+1) n). Note the constant -1 is subtracted at every n (not only at n = 0), so Vmaj k C 0 = C - 1 - 2k(k+1)(ratio k 0 - ratio (k+1) 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.allParts",
+   "english": "allParts : Nat -> List (List Nat). allParts s = partsGen s s s, the list of all integer partitions of s, each written as a weakly decreasing list of positive parts (allParts 0 = [[]])."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.altArr",
+   "english": "altArr : Nat -> Nat -> Int, defined by structural recursion: altArr 0 = unitSer; altArr (m+1) = divXNeg (m+1) (altArr m). So altArr m is the coefficient sequence of prod_{i=1}^{m} 1/(1+x^i) (divXNeg a multiplies by 1/(1+x^a))."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.b",
+   "english": "b : Nat -> Nat -> Nat. b k n = sum over all partitions l of n into odd parts (oddParts n) of the number of cells of the Young diagram of l whose hook length equals k (List.count k (hooks l)). So b k n is the total number of k-hooks across all odd-part partitions of n. b 0 n = 0 since every hook length is >= 1; b k 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.bdiff",
+   "english": "bdiff : Nat -> (Nat -> Int) -> Nat -> Int. bdiff h a n = a n - a (n-h) if h <= n, else a n. This is the coefficient sequence of (1 - x^h) * A(x); the guard h <= n keeps the Nat subtraction n-h from truncating. With h = 0 it gives a n - a n = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.bdiffIter",
+   "english": "bdiffIter : Nat -> Nat -> (Nat -> Int) -> Nat -> Int. bdiffIter h 0 a = a; bdiffIter h (t+1) a = bdiff h (bdiffIter h t a). So bdiffIter h t a is the coefficient sequence of (1 - x^h)^t * A(x)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.binom",
+   "english": "binom : Nat -> Nat -> Nat, the Pascal recursion: binom x 0 = 1; binom 0 (n+1) = 0; binom (n+1) (k+1) = binom n k + binom n (k+1). This is the ordinary binomial coefficient C(n,k), equal to 0 when k > n."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.boxCount",
+   "english": "boxCount : Nat -> Nat -> Nat -> Int. boxCount h d n = (length of boxGen h d n : Int), the number of weakly decreasing lists of exactly h entries from {0,...,d} with sum n, i.e. partitions of n fitting in an h x d box; as a series in n this is the Gaussian binomial coefficient [h+d choose h]_x."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.boxGen",
+   "english": "boxGen : Nat -> Nat -> Nat -> List (List Nat). boxGen 0 x n = [[]] if n = 0 else []; boxGen (h+1) x n = all lists a :: rest with a in {0,...,x}, a <= n, and rest in boxGen h a (n-a). So it enumerates weakly decreasing length-h lists with entries in {0,...,x} (zeros allowed) summing to n. The Nat subtraction n-a is guarded by a <= n."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.cArr",
+   "english": "cArr : Nat -> Int. cArr c = sum over s with 0 <= s < floor((c+1)/2) (Nat floor division) of pArr s s * (doddL (c - 2s) : Int). Since s < (c+1)/2 gives 2s <= c, the Nat subtraction c-2s does not truncate; for odd c the term s = (c-1)/2 has c-2s = 1, and for even c the largest s is c/2 - 1 so c-2s >= 2 (c-2s = 0 never occurs; doddL 0 = 0 anyway). cArr 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.cells",
+   "english": "cells : List Nat -> List (Nat x Nat). cells l = list of pairs (i,j) with i in {1,...,length l} and j in {1,...,l_i}, where l_i = l.getD (i-1) 0 (1-indexed row i). The Nat subtraction i-1 is exact as i >= 1. These are the Young-diagram cells (row, column)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.cmax",
+   "english": "cmax : Nat -> Nat, a lookup table by pattern match: cmax 8 = 0, cmax 10 = 5, cmax 12 = 7, cmax 14 = 9, cmax 16 = 13, cmax 18 = 15, cmax 20 = 19, cmax 22 = 21, cmax 24 = 25, cmax 26 = 29, cmax 28 = 33, cmax 30 = 39, cmax 32 = 43, cmax 34 = 47, cmax 36 = 53, cmax 38 = 57, cmax 40 = 63, cmax 42 = 69, cmax 44 = 75, cmax 46 = 81, cmax 48 = 87, cmax 50 = 93, cmax 52 = 99, cmax 54 = 107, cmax 56 = 113, cmax 58 = 121, cmax 60 = 129 (27 explicit entries, one per even k from 8 to 60), and cmax x = 0 for every other x (default branch; note the explicit entry at 8 also equals 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.colRest",
+   "english": "colRest : List Nat -> Nat -> Nat. colRest l i = (sum of the first i-1 entries of l) + sum over entries a of l after position i (List.drop i l) of (a - 1). Nat truncating: i-1 is 0 at i = 0, and a-1 is 0 at a = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.conj",
+   "english": "conj : List Nat -> Nat -> Nat. conj l j = number of entries a of l with j <= a; for a partition this is the length of column j of the Young diagram (the conjugate partition part lambda'_j)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.conv",
+   "english": "conv : (Nat -> Int) -> (Nat -> Int) -> Nat -> Int. conv f g n = sum_{i=0}^{n} f i * g (n-i), the Cauchy product (coefficient of x^n in F(x)G(x)). The Nat subtraction n-i is exact since i <= n."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.cornerRest",
+   "english": "cornerRest : List Nat -> Nat. cornerRest l = sum over entries a of l after the first (List.drop 1 l) of (a - 1) (Nat subtraction, 0 at a = 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+   "english": "crossingY : Nat -> Nat -> Real. crossingY k n = Real.sqrt(12 * (n:R) / pi^2) / ((k:R) * ((k:R) + 1)). The radicand is >= 0 because n is a Nat, so Real.sqrt is never applied to a negative number here (Real.sqrt returns 0 on negatives). At k = 0 the denominator is 0 and Real division gives crossingY 0 n = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.divX",
+   "english": "divX : Nat -> (Nat -> Int) -> Nat -> Int. divX a f n = sum_{j=0}^{floor(n/a)} f (n - j*a). For a >= 1 this is the coefficient sequence of F(x)/(1 - x^a); the Nat subtraction is exact since j*a <= n. Edge case: Lean n / 0 = 0, so divX 0 f n = f n (divX 0 is the identity, not a divergent sum)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
+   "english": "divXNeg : Nat -> (Nat -> Int) -> Nat -> Int. divXNeg a f n = sum_{j=0}^{floor(n/a)} (-1)^j f (n - j*a) (sign +1 for even j, -1 for odd j). For a >= 1 this is the coefficient sequence of F(x)/(1 + x^a). Edge case: n / 0 = 0 so divXNeg 0 f n = f n."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.doddL",
+   "english": "doddL : Nat -> Nat. doddL N = number of odd d in {1,...,N} with N % d = 0, i.e. the number of odd divisors of N; doddL 0 = 0 (empty range)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
+   "english": "endpointCheck : Nat -> Bool, a Boolean mirror of CompDEndpointAt built from img01. If c <= 19: if c odd, decide(img01 20 c < img01 21 (c-1)); if c even and 2 <= c, decide(img01 (c+1) (c-1) <= img01 c c); if c = 0, true. Else if c <= 663: if c odd, decide(img01 (c+1) c < img01 (c+2) (c-1)); if c even, decide(img01 (c+1) (c-1) <= img01 c c). Else (c >= 664) true. The Nat subtraction c-1 is only evaluated when c >= 1 (c odd or c >= 2), so it does not truncate."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.eqDa",
+   "english": "eqDa : {alpha} [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. eqDa s k = s / (2 * (k * (k+1))); generic type alpha with only [Lean.Grind.Field alpha]; field division x / 0 = 0 (Grind fields have inverse of 0 equal to 0), so eqDa s 0 = eqDa s (-1) = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.eqDe",
+   "english": "eqDe : {alpha} [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. eqDe s k = 1/2 - eqDa s k / 2. generic type alpha with only [Lean.Grind.Field alpha]; field division x / 0 = 0 (Grind fields have inverse of 0 equal to 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.eqDf",
+   "english": "eqDf : {alpha} [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. eqDf s k = -k/4 - (3 + s)/24 - eqDa s k / 12. generic type alpha with only [Lean.Grind.Field alpha]; field division x / 0 = 0 (Grind fields have inverse of 0 equal to 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.gen",
+   "english": "gen : Nat -> Nat -> Nat -> List (List Nat) (fuel f, remaining sum n, upper bound x). gen x 0 y = [[]]; gen 0 (n+1) x = []; gen (f+1) (n+1) x = all lists a :: rest with a odd in {1,...,min(n+1, x)} and rest in gen f (n+1-a) a. So gen f n x lists the partitions of n into odd parts each <= x, in weakly decreasing order, with at most f parts (fuel). n+1-a is exact since a <= n+1."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.gridArm",
+   "english": "gridArm : Nat -> Nat -> Nat -> Int. gridArm l d n = sum over v in {0,...,n} of: if d + (v+1)*(l+1) <= n then conv (boxCount l d) (qpoch (v+1) d) (n - d - (v+1)*(l+1)) else 0. The Nat subtraction is guarded by the if-condition."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.gridRef",
+   "english": "gridRef : Nat -> Nat -> Nat -> Int. gridRef l d n = 1 if 1 <= n and n % (l+d+1) = 0 (n a positive multiple of l+d+1), else 0. The modulus l+d+1 is >= 1, so no mod-by-zero case."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.hook",
+   "english": "hook : List Nat -> Nat -> Nat -> Nat. hook l i j = (l.getD (i-1) 0 - j) + (conj l j - i) + 1, i.e. arm + leg + 1 for cell (i,j) with arm = l_i - j and leg = lambda'_j - i. All three subtractions are Nat-truncating (i-1, l_i - j, conj l j - i): for cells of a weakly decreasing list they are exact, but for (i,j) outside the diagram or unsorted lists they clamp to 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.hooks",
+   "english": "hooks : List Nat -> List Nat. hooks l = [hook l i j for (i,j) in cells l], the multiset (as a list) of hook lengths of all cells."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.img01",
+   "english": "img01 : Nat -> Nat -> Int. img01 H c = cArr c + rArr (H % 2) c + (if c even then T else 0), where with s = c/2 (Nat floor): if H even, T = ((H:Int) * pArr s s - 3 * lArr s + oArr s) / 2; if H odd, T = (((H:Int)+1) * pArr s s - 3 * lArr s - oArr s) / 2. The outer / 2 is Int (Euclidean = floor for divisor 2) division."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.invArr",
+   "english": "invArr : Nat -> Nat -> Int. invArr 0 = unitSer; invArr (m+1) = divX (2*(m+1)) (invArr m). So invArr m is the coefficient sequence of prod_{i=1}^{m} 1/(1 - x^(2i)) (partitions into even parts <= 2m)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.lArr",
+   "english": "lArr : Nat -> Int. lArr s = sum over j in {1,...,s} of (tauL j : Int) * pArr s (s - j). Nat subtraction s-j exact for j <= s."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
+   "english": "laurentA : Nat -> Rat. laurentA H = sum_{A=0}^{H-1} 1 / (2 * ((H - floor((A+1)/2) : Nat) : Rat)), with Nat floor division (A+1)/2 and Nat-truncating subtraction H - (A+1)/2 (not actually truncating, since (A+1)/2 <= H/2 < H for A < H, H >= 1, so the denominator is >= 2). laurentA 0 = 0 (empty sum)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.laurentE",
+   "english": "laurentE : Nat -> Rat. laurentE H = -((H:Rat) + laurentA H) / 2."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
+   "english": "laurentF : Nat -> Rat. laurentF H = 1 + ((H*H - floor(H*H/4) : Nat) : Rat) / 6 - laurentA H / 12, with Nat floor division H*H/4 and Nat subtraction (exact since H*H/4 <= H*H); so the middle term is ceil(3H^2/4)/6."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.minUpTo",
+   "english": "minUpTo : (Nat -> Int) -> Nat -> Int. minUpTo f p = foldl min (f 0) [f 0, f 1, ..., f (p-1)], i.e. min_{0 <= j < p} f j for p >= 1; edge case: minUpTo f 0 = f 0 (not an empty-min junk value)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.mulOneMinus",
+   "english": "mulOneMinus : Nat -> (Nat -> Int) -> Nat -> Int. mulOneMinus a f n = f n - (if a <= n then f (n-a) else 0), the coefficient sequence of (1 - x^a) F(x); n-a guarded. With a = 0 it gives f n - f n = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.oArr",
+   "english": "oArr : Nat -> Int. oArr s = (pArr s s - altArr s s) / 2 with Int (Euclidean/floor) division by 2."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.oddParts",
+   "english": "oddParts : Nat -> List (List Nat). oddParts n = gen n n n, the partitions of n into odd parts, as weakly decreasing lists (oddParts 0 = [[]])."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.oneOddSize",
+   "english": "oneOddSize : List Nat -> Bool. Filter the odd entries of nu; if none, false; otherwise true iff every odd entry equals the first odd entry. I.e. nu has at least one odd part and exactly one distinct odd part size."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.pArr",
+   "english": "pArr : Nat -> Nat -> Int. pArr 0 = unitSer; pArr (m+1) = divX (m+1) (pArr m). So pArr m is the coefficient sequence of prod_{i=1}^{m} 1/(1 - x^i) (partitions with parts <= m)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.partsGen",
+   "english": "partsGen : Nat -> Nat -> Nat -> List (List Nat) (fuel, sum, upper bound). partsGen x 0 y = [[]]; partsGen 0 (n+1) x = []; partsGen (f+1) (n+1) x = all a :: rest with a in {1,...,min(n+1,x)} and rest in partsGen f (n+1-a) a. Enumerates partitions of n with parts <= x, weakly decreasing, at most f parts."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.pcount",
+   "english": "pcount : Nat -> Nat. pcount s = length of allParts s = p(s), the number of partitions of s (pcount 0 = 1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.qBig",
+   "english": "qBig : Nat -> Nat. qBig n = number of partitions of n all of whose parts are odd and >= 11 (qBig 0 = 1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.qWindow",
+   "english": "qWindow : Nat -> Nat -> Nat. qWindow M J = sum_{j=0}^{J} qodd (M - j), with Nat-truncating M - j (if J > M the terms with j > M all equal qodd 0 = 1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.qodd",
+   "english": "qodd : Nat -> Nat. qodd n = number of partitions of n into odd parts (length of oddParts n); qodd 0 = 1."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.qpoch",
+   "english": "qpoch : Nat -> Nat -> Nat -> Int. qpoch a 0 = unitSer; qpoch a (m+1) = mulOneMinus (a+m) (qpoch a m). So qpoch a m is the coefficient sequence of prod_{i=0}^{m-1} (1 - x^(a+i)). Edge case: a = 0, m >= 1 gives the factor (1 - x^0) and the zero series."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.rArr",
+   "english": "rArr : Nat -> Nat -> Int. rArr eps c = sum over u in {1,...,c} of [ (if 2u-1 <= c then conv (wArr u) (sArr u eps) (c - (2u-1)) else 0) + (if 2u <= c then conv (wArr u) (sArr u (1 - eps)) (c - 2u) else 0) ]. The subtractions c-(2u-1), c-2u are guarded; 2u-1 is exact since u >= 1; 1 - eps is Nat-truncating (equals 0 for eps >= 1, so eps = 1 gives 0, eps >= 2 also gives 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.ratio",
+   "english": "ratio : Nat -> Nat -> Int. ratio H n = sum over A in {0,...,H-1} of sum over r in {0,...,floor(A/2)} of divX (2 * (H - 1 - A + 1 + r)) (ratioNum H A r) n. The Nat expression H - 1 - A + 1 + r means ((H-1)-A)+1+r, which equals H - A + r since A < H; the divisor is thus 2(H-A+r) >= 2. ratio 0 n = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
+   "english": "ratioNum : Nat -> Nat -> Nat -> Nat -> Int. Let D = 2*floor(A/2) + r*(r-1) + (1 if A even else 3) * (((H-1)-A)+1+r) (Nat, with truncating r-1, which gives r*(r-1) = 0 at r = 0, and truncating H-1-A). If D <= n and (n - D) is even, ratioNum H A r n = (+1 if r even else -1) * conv (boxCount (H-1-A) (floor(A/2))) (boxCount r (floor(A/2) - r)) ((n - D)/2); otherwise 0. floor(A/2) - r truncates to 0 if r > A/2 (does not happen inside ratio). (n-D)/2 is exact because n-D is even."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.rowRest",
+   "english": "rowRest : List Nat -> Nat -> Nat. rowRest l j = (j - 1) + sum over entries a of l after the first of (a - (1 if j <= a else 0)). Nat-truncating: j-1 = 0 at j = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.sArr",
+   "english": "sArr : Nat -> Nat -> Nat -> Int. sArr u e n = sum over l in {0,...,n} of (if l % 2 = e and 2*u*l <= n then invArr l (n - 2*u*l) else 0). The Nat subtraction is guarded. If e >= 2 the parity condition never holds and sArr u e = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaConv",
+   "english": "sigmaConv : Nat -> Nat. sigmaConv s = sum_{j=1}^{s} sigmaL j * pcount (s - j) (exact subtraction since j <= s)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.sigmaL",
+   "english": "sigmaL : Nat -> Nat. sigmaL j = sum of all d in {1,...,j} dividing j (j % d = 0), the divisor sum sigma(j); sigmaL 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tFive",
+   "english": "tFive : Nat -> Int, tFive = wArr 5, the coefficient sequence of 1/((1-x)(1-x^3)(1-x^5)(1-x^7)(1-x^9)) (partitions into parts from {1,3,5,7,9})."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailComp",
+   "english": "tailComp : Nat -> Nat -> Nat -> Nat -> Nat -> Int. tailComp u h k s = divX h (divX s (conv (tailPoly u h) (tailNum k s))), i.e. the series tailPoly u h * tailNum k s / ((1 - x^s)(1 - x^h)); divX by 0 would be the identity (Lean n/0 = 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailCompSum",
+   "english": "tailCompSum : Nat -> Nat -> Nat -> Nat -> Int. tailCompSum u h k n = sum over s in tailDenoms k of tailComp u h k s n."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailDelta",
+   "english": "tailDelta : Nat^6 -> Int. tailDelta u h k B s i = tailComp u h k s (B + i + h * tailPer h s) - tailComp u h k s (B + i), the increment of tailComp over one full period h*tailPer h s."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailDenoms",
+   "english": "tailDenoms : Nat -> List Nat. tailDenoms k = 1 :: [2(t+1) for t = 0..k] = [1, 2, 4, 6, ..., 2(k+1)] (k+2 entries, all >= 1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailGeo",
+   "english": "tailGeo : Nat -> Nat -> Nat -> Int. tailGeo s h n = 1 if n < h and n % s = 0, else 0; for s >= 1 this is the polynomial sum_{0 <= m*s < h} x^(m*s). Edge case: n % 0 = n in Lean, so for s = 0 it is 1 only at n = 0 (when h >= 1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailMin",
+   "english": "tailMin : Nat^6 -> Int. tailMin u h k C B i = (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + sum over s in tailDenoms k of minUpTo (tailPhi u h k B s i) (tailPer h s) (minimum of tailPhi over j in {0,...,tailPer h s - 1})."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailNum",
+   "english": "tailNum : Nat -> Nat -> Nat -> Int. tailNum k s n = (if s = 1 then -unitSer n else 0) - 2*(k:Int)*((k:Int)+1) * (tailNumAt k s n - tailNumAt (k+1) s n)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
+   "english": "tailNumAt : Nat -> Nat -> Nat -> Int. tailNumAt H s n = sum over A in {0,...,H-1}, r in {0,...,floor(A/2)} of (if 2*(((H-1)-A)+1+r) = s then ratioNum H A r n else 0): the part of ratio H whose divX denominator equals s, before division."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailNumDeg",
+   "english": "tailNumDeg : Nat -> Nat. tailNumDeg k = maximum (foldr max with base 0) over e in {0,1}, A in {0,...,k+e-1}, r in {0,...,floor(A/2)} of tailTermDeg (k+e) A r. (A nested max of foldr max 0, so the value is 0 if all lists are empty.)"
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailPer",
+   "english": "tailPer : Nat -> Nat -> Nat. tailPer h s = s / gcd(s, h) (Nat floor division, exact since gcd divides s). Edge case: s = h = 0 gives 0/0 = 0; s = 0 gives 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
+   "english": "tailPhi : Nat^7 -> Int. tailPhi u h k B s i j = (tailScale h k : Int) * tailComp u h k s (B + i + h*j) - (j : Int) * ((tailScale h k / tailPer h s : Nat) : Int) * tailDelta u h k B s i, with Nat floor division tailScale/tailPer (exact when tailPer h s >= 1 divides the lcm; if tailPer were 0, Lean gives x/0 = 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailPhiSum",
+   "english": "tailPhiSum : Nat^6 -> Int. tailPhiSum u h k B i j = sum over s in tailDenoms k of tailPhi u h k B s i (j % tailPer h s) (Nat mod; x % 0 = x)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailPoly",
+   "english": "tailPoly : Nat -> Nat -> Nat -> Int. tailPoly u h = foldl over t in {0,...,u-1} of acc |-> conv (tailGeo (2t+1) h) acc, starting from unitSer; i.e. prod_{t=0}^{u-1} (sum_{0 <= m(2t+1) < h} x^(m(2t+1))), which equals prod (1 - x^h)/(1 - x^(2t+1)) when each 2t+1 divides h."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailScale",
+   "english": "tailScale : Nat -> Nat -> Nat. tailScale h k = foldr (s, acc) |-> lcm (tailPer h s) acc, base 1, over tailDenoms k: the lcm of tailPer h s over s in tailDenoms k (Nat.lcm with 0 is 0)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailSlope",
+   "english": "tailSlope : Nat^5 -> Int. tailSlope u h k B i = sum over s in tailDenoms k of ((tailScale h k / tailPer h s : Nat) : Int) * tailDelta u h k B s i (Nat floor division)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
+   "english": "tailTermDeg : Nat -> Nat -> Nat -> Nat. tailTermDeg H A r = 2*floor(A/2) + r*(r-1) + (1 if A even else 3) * (((H-1)-A)+1+r) + 2 * ((H-1-A)*floor(A/2) + r*(floor(A/2) - r)), all in Nat with truncating subtraction (r-1, H-1-A, A/2 - r) and floor division A/2: the shift D of ratioNum plus twice the top degree of the box-count product."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tauConv",
+   "english": "tauConv : Nat -> Nat. tauConv s = sum_{j=1}^{s} tauL j * pcount (s - j)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tauL",
+   "english": "tauL : Nat -> Nat. tauL j = number of d in {1,...,j} with j % d = 0, the divisor-counting function tau(j); tauL 0 = 0."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.tauSigmaExcess",
+   "english": "tauSigmaExcess : Nat -> Nat. tauSigmaExcess J = sum_{j=1}^{J} (8 * tauL j - sigmaL j) with Nat-truncating subtraction, i.e. sum_{j=1}^{J} max(8 tau(j) - sigma(j), 0) (intentionally the positive part)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.unitSer",
+   "english": "unitSer : Nat -> Int. unitSer n = 1 if n = 0 else 0, the series 1."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.wArr",
+   "english": "wArr : Nat -> Nat -> Int. wArr 0 = unitSer; wArr (m+1) = divX (2m+1) (wArr m). So wArr m is the coefficient sequence of prod_{t=0}^{m-1} 1/(1 - x^(2t+1)) (partitions into odd parts <= 2m-1)."
+  },
+  {
+   "name": "OddPartHooksQuZangConjectureFails.Spec.y2",
+   "english": "y2 : {alpha} [Lean.Grind.Field alpha] -> alpha -> alpha -> alpha. y2 k c = 1 - 1/(2k) + (1/12 - c)/(k*k). generic type alpha with only [Lean.Grind.Field alpha]; field division x / 0 = 0 (Grind fields have inverse of 0 equal to 0), so at k = 0 y2 0 c = 1."
+  }
+ ],
+ "renderings": [
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount",
+   "english": "For every c : Nat, Ccol c = Ccount c (equality in Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le",
+   "english": "For every s : Nat, Ccount (2s+1) <= pcount s + 2 * Tcount s (Nat inequality)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+   "english": "For every k : Nat with 5 <= k, there exists y0 : Real such that 1/2 <= y0, y0 <= 1, FkReal k y0 = 0, and for every y : Real, if 1/2 <= y and FkReal k y = 0 then y = y0. So FkReal k has exactly one zero on the whole half-line [1/2, infinity), and that zero lies in [1/2, 1]."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c : alpha, if 3 <= k, 0 <= c and c <= 1, then 0 < Fk k c (1/2) (strict)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c y : alpha, if 0 < k and y != 0, then k*(k+1)*y * Fk k c y = -(k*(k+1)*y*y - (k*(k+1) - c)*y + (k/2 + 1/6)). (Clearing the denominators of Fk; no hypothesis on c.)"
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c y y' : alpha, if 4 <= k, 1/2 <= y and y <= y', then (y' - y)/2 <= Fk k c y - Fk k c y'. No hypothesis is imposed on c (c is arbitrary in alpha). So Fk k c is decreasing with slope at most -1/2 on [1/2, infinity)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c : alpha, if 2 <= k, 0 <= c and c <= 1, then 144 * (k*k*k) * (k*(k+1)) * y2 k c * Fk k c (y2 k c) = -((36 - 72c) * (k*k) + (132c - 11) * k + (144 c*c - 24 c + 1))."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c : alpha, if 5 <= k, 0 <= c and c <= 1, then -1/(k*k*k) <= Fk k c (y2 k c) and Fk k c (y2 k c) <= 1/(k*k*k) (both non-strict). Here -1 / (k*k*k) is (-1)/(k^3)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_five",
+   "english": "Gser 5 = Gmaj, an equality of functions Nat -> Nat -> Nat -> Int (for all k C n, Gser 5 k C n = Gmaj k C n)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
+   "english": "For all u h k C B : Nat (k = 0 allowed): if 1 <= u; 1 <= h; for every t < u, (2t+1) divides h (h % (2t+1) = 0); u*h + tailNumDeg k <= B; for every i < h, tailSlope u h k B i = 0; for every i < h, 0 <= tailMin u h k C B i; for every t with 1 <= t and t < u - 1 (Nat-truncating u-1) and every m with B - h <= m < B (Nat-truncating B-h), 0 <= bdiffIter h t (Gser u k C) m; and for every m < B, 0 <= Gser u k C m; then for every n : Nat, 0 <= Gser u k C n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
+   "english": "For all H c : Nat with H % 2 = 0 (no parity hypothesis on c; c/2 floors): Plin H c = (pcount (c/2) : Int) * ((H/2 : Nat) : Int) - (Tcount (c/2) : Int) - (Fcount (c/2) : Int), in Int, with Nat floor divisions c/2 and H/2."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
+   "english": "For all H c : Nat with H % 2 = 1 (any c): Plin H c = (pcount (c/2) : Int) * (((H+1)/2 : Nat) : Int) - 2 * (Tcount (c/2) : Int) + (Fcount (c/2) : Int), in Int, with Nat floor divisions."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le",
+   "english": "For every s : Nat, Rrow 0 (2s+1) <= Rrow 1 (2s) + pcount s + Tcount s (Nat inequality)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero",
+   "english": "For every c : Nat, Rrow 1 c <= Rrow 0 (c+1) (Nat inequality)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau",
+   "english": "For every s : Nat, Tcount s = tauConv s, i.e. the total number of parts over partitions of s equals sum_{j=1}^{s} tau(j) p(s-j)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
+   "english": "For every s : Nat, altArr s s = (pcount s : Int) - 2 * ((Tcount s : Int) - 2 * (Fcount s : Int)) (Int equality: the s-th coefficient of prod_{i=1}^{s} 1/(1+x^i) equals p(s) - 2T(s) + 4F(s))."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
+   "english": "For all d j : Nat with j < d: sum_{r=0}^{d} (if r even then 1 else -1) * (binom d r) * r^j = 0, with binom d r and r cast by up-arrow into a ring containing -1 (target not printed; Int is the natural reading). Note r^j uses 0^0 = 1 at r = 0, j = 0."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio",
+   "english": "For all H n : Nat with 1 <= H: (b H n : Int) = conv (fun m => (qodd m : Int)) (ratio H) n, i.e. the total number of H-hooks in odd-part partitions of n equals sum_{i=0}^{n} qodd i * ratio H (n-i)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.bands",
+   "english": "For all k n : Nat: if k % 2 = 0, 8 <= k, k <= 60 and n != k+1, then (b k n < b (k+1) n) iff (k+3 <= n and (n - k) % 2 = 1 and n - k <= cmax k), with Nat-truncating n - k (exact under k+3 <= n). This is a biconditional over the finite family of even k in [8, 60] and all n, with cmax the 27-entry lookup table (cmax 8 = 0 means no failure for k = 8)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
+   "english": "For all h d : Nat: sum_{r=0}^{d} (if r even then 1 else -1) * binom(h+d, d) * binom(d, r) / (h+1+r) = 1 / (h+d+1), computed in Rat (division at Rat; the denominators h+1+r and h+d+1 are >= 1, so no division by zero)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.cArr_eq",
+   "english": "For every c : Nat, cArr c = (Ccount c : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB",
+   "english": "For all c H : Nat with c <= H and 1 <= H: (b H (H+c) : Int) = (if c % 2 = 0 then Plin H c else 0) + (Rrow (H % 2) c : Int) + (Ccount c : Int). (Plin enters only for even c; Rrow uses the parity H % 2.)"
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
+   "english": "For all c H : Nat with c % 2 = 0, c <= H and 1 <= H: (b (H+2) (H+2+c) : Int) = (b H (H+c) : Int) + (pcount (c/2) : Int) (Nat values are cast with up-arrow into a ring with true subtraction; the cast target is not printed in the statement, and no nat_truncating_sub footgun is reported for this theorem, consistent with Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
+   "english": "For all c H : Nat with c % 2 = 1 and c <= H (no explicit 1 <= H, but c odd forces c >= 1 so H >= 1): b (H+2) (H+2+c) = b H (H+c) in Nat."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
+   "english": "For every c : Nat with 2 <= c: (b (c-1) (2c-1) : Int) = (if c % 2 = 0 then Plin (c-1) c else 0) + (Rrow ((c-1) % 2) c : Int) + (Ccount c : Int) + (if c % 2 = 0 then 1 else -1). Nat subtractions c-1 and 2c-1 are exact since c >= 2. This is the H = c-1 case just outside compB's range c <= H, with a correction +1 (c even) or -1 (c odd)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+   "english": "There exist k0 : Nat and C_W, C_N : Real (no leading universal binders) with 5 <= k0, 0 < C_W, 0 < C_N, such that for every ODD k : Nat (k % 2 = 1) with k0 <= k there exists y0 : Real satisfying all of: (i) 1/2 <= y0, y0 <= 1, FkReal k y0 = 0, and every y : Real with 1/2 <= y and FkReal k y = 0 equals y0; (ii) for every n : Nat, if 1/2 <= crossingY k n and crossingY k n < y0 - C_W / k^3 then b (k+1) n < b k n (strict); (iii) for every n : Nat, if y0 + C_W / k^3 < crossingY k n then b k n < b (k+1) n (strict, no lower bound 1/2 needed); (iv) there exists Nstar : Nat with 1 <= Nstar, b (k+1) (Nstar-1) <= b k (Nstar-1) (non-strict; Nstar-1 exact since Nstar >= 1), for every n >= Nstar b k n < b (k+1) n (strict), crossingY k (Nstar-1) <= y0 + C_W / k^3, y0 - C_W / k^3 <= crossingY k Nstar, and |Nstar / (pi^2/12 * k^3 * (k+1)) - (1 - (7/12 + 6/pi^2) / k^2)| <= C_N / k^3. All of C_W/k^3 parse as C_W / (k^3) with k cast to Real. The constants k0, C_W, C_N are only asserted to exist (not given numerically). Note the theorem concerns odd k, comparing hooks of length k+1 (even) against length k (odd)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
+   "english": "For all k C n : Nat with 1 <= k: if for every m <= n, 0 <= Gmaj k C m, then 2*k*(k+1)*((b k n : Int) - (b (k+1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int) (Int inequality)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
+   "english": "For all u h k C B n : Nat: if 1 <= u; 1 <= h; for every t < u, (2t+1) divides h (h % (2t+1) = 0); 1 <= k; u*h + tailNumDeg k <= B; for every i < h, tailSlope u h k B i = 0; for every i < h, 0 <= tailMin u h k C B i; for every t with 1 <= t < u - 1 and every m with B - h <= m < B, 0 <= bdiffIter h t (Gser u k C) m; and for every m < B, 0 <= Gser u k C m; then 2*k*(k+1)*((b k n : Int) - (b (k+1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int). (Nat-truncating u-1 and B-h.)"
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
+   "english": "For all k C M J c0 Nstar n : Nat: assume 1 <= k; J + 32 <= M; Nstar <= M; C * qodd M < qWindow M J (Nat, strict); for every r with 33 <= r < n, qodd (r-1) * qodd (r+1) <= qodd r * qodd r (log-concavity on [33, n)); the implication (M <= n -> 2*k*(k+1)*((b k n : Int) - (b (k+1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int)); and for every m < M, (b k m < b (k+1) m) iff ((k+1 <= m and m <= k + c0 and (m - k) % 2 = 1) or Nstar <= m). Then (b k n < b (k+1) n) iff ((k+1 <= n and n <= k + c0 and (n - k) % 2 = 1) or Nstar <= n). Conjunction binds tighter than disjunction; m - k, n - k, r - 1 are Nat-truncating (exact where used under k+1 <= m, r >= 33)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
+   "english": "For all k C M J n : Nat: if 1 <= k, J + 32 <= M, M <= n, C * qodd M < qWindow M J (Nat, strict), for every r with 33 <= r < n qodd (r-1) * qodd (r+1) <= qodd r * qodd r, and 2*k*(k+1)*((b k n : Int) - (b (k+1) n : Int)) <= (C : Int) * (qodd n : Int) - (Qsum n : Int), then b k n < b (k+1) n (strict)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD",
+   "english": "For all k c : Nat with k % 2 = 0, 20 <= k, 1 <= c and c <= k: (b k (k+c) < b (k+1) (k+c)) iff c % 2 = 1. Note c = 1 (n = k+1) is included here, so it asserts b k (k+1) < b (k+1) (k+1) for even k >= 20."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag",
+   "english": "For every m : Nat with 9 <= m: b (2m+2) (4m+3) < b (2m+3) (4m+3) (k = 2m+2 even, c = 2m+1 = k-1)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints",
+   "english": "For every m : Nat with 9 <= m: if CompDEndpointAt (2m+1), then b (2m+2) (4m+3) < b (2m+3) (4m+3)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint",
+   "english": "For every c : Nat (no hypotheses), CompDEndpointAt c holds."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19",
+   "english": "For every c : Nat with c <= 19, CompDEndpointAt c holds."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+   "english": "For all k c : Nat with k % 2 = 0, c % 2 = 0, 2 <= c and c <= k (no explicit 2 <= k; implied by 2 <= c <= k): b (k+1) (k+c) <= b k (k+c) (non-strict, Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint",
+   "english": "For every s : Nat with 332 <= s: b (2s+1) (4s) <= b (2s) (4s) (k = 2s, c = 2s, non-strict)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
+   "english": "For all k c : Nat with k % 2 = 0, c % 2 = 0, 2 <= c, c <= k, and CompDEndpointAt c: b (k+1) (k+c) <= b k (k+c)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
+   "english": "For all c k : Nat with c % 2 = 0, 2 <= c and c <= k: (b (k+2) (k+2+c)) - (b (k+3) (k+2+c)) = (b k (k+c)) - (b (k+1) (k+c)) + (pcount (c/2)), all cast by up-arrow (Nat values are cast with up-arrow into a ring with true subtraction; the cast target is not printed in the statement, and no nat_truncating_sub footgun is reported for this theorem, consistent with Int). Raising k by 2 at fixed c raises the difference b_k - b_(k+1) by p(c/2)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint",
+   "english": "For every s : Nat with 332 <= s: b (2s+2) (4s+3) < b (2s+3) (4s+3) (strict)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
+   "english": "For all c k : Nat with c % 2 = 1 and c <= k: (b (k+2) (k+2+c)) - (b (k+3) (k+2+c)) = (b k (k+c)) - (b (k+1) (k+c)) - (pcount (c/2)) with c/2 Nat floor (= (c-1)/2), cast (Nat values are cast with up-arrow into a ring with true subtraction; the cast target is not printed in the statement, and no nat_truncating_sub footgun is reported for this theorem, consistent with Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
+   "english": "For all k c : Nat with k % 2 = 0, 20 <= k, 1 <= c, c <= k, and CompDEndpointAt c: (b k (k+c) < b (k+1) (k+c)) iff c % 2 = 1."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false",
+   "english": "Not Conjecture17 (literally the negation; classically equivalent to: there exist k, n with k even, 8 <= k, n != k+1 and b k n < b (k+1) n )."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
+   "english": "For all k C n : Nat with 1 <= k: conv (fun m => (qBig m : Int)) (Gmaj k C) n = (C : Int)*(qodd n : Int) - (Qsum n : Int) - 2*k*(k+1)*((b k n : Int) - (b (k+1) n : Int)) (Int identity)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c y : alpha with 0 < k and y != 0: 2 * (eqDa (-1) k * (k*(k+1)*y + 1/2 + c) + eqDe (-1) k + eqDf (-1) k / (k*(k+1)*y)) = Fk k c y + 1 / (12 * (k*(k+1)) * (k*(k+1)) * y). (eqD* evaluated at s = -1.)"
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.eight_T_le",
+   "english": "For every s : Nat, 8 * Tcount s <= (s + 199) * pcount s (Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff",
+   "english": "For every c : Nat, endpointCheck c = true iff CompDEndpointAt c."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
+   "english": "For every k : Nat with k % 2 = 0 and 10 <= k: b k (k+3) < b (k+1) (k+3)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff",
+   "english": "For every k : Nat with 3 <= k: (b k (k+3) < b (k+1) (k+3)) iff 9 <= k (any parity of k)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.five_T_lt",
+   "english": "For every s : Nat with 332 <= s: 5 * Tcount s < s * pcount s (strict, Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.grid_collapse",
+   "english": "For all l d n : Nat, gridArm l d n = gridRef l d n (Int; equals 1 iff n >= 1 and (l+d+1) divides n, else 0)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
+   "english": "For all u h k C B : Nat (k = 0 allowed): if 1 <= u; 1 <= h; for every t < u, (2t+1) divides h (h % (2t+1) = 0); u*h + tailNumDeg k <= B; for every i < h, tailSlope u h k B i = 0; for every i < h, 0 <= tailMin u h k C B i; then for every n with B <= n, 0 <= bdiffIter h (u-1) (Gser u k C) n (Nat-truncating u-1, exact as u >= 1)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.img01_eq",
+   "english": "For all H c : Nat with max c 1 <= H (i.e. 1 <= H and c <= H): img01 H c = (b H (H+c) : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.k_eight",
+   "english": "For every n : Nat with n != 9: b 9 n <= b 8 n (Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.lArr_eq",
+   "english": "For every s : Nat, lArr s = (Tcount s : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
+   "english": "For every k : Nat with 1 <= k: laurentA k - laurentA (k+1) = eqDa (if k % 2 = 0 then 1 else -1) (k : Rat), in Rat (alpha := Rat; s = +1 for even k, -1 for odd k)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
+   "english": "For every k : Nat with 1 <= k: laurentE k - laurentE (k+1) = eqDe (if k % 2 = 0 then 1 else -1) (k : Rat), in Rat."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
+   "english": "For every k : Nat with 1 <= k: laurentF k - laurentF (k+1) = eqDf (if k % 2 = 0 then 1 else -1) (k : Rat), in Rat."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
+   "english": "For all k n : Nat: if k % 2 = 0, 8 <= k, n != k+1 and b k n < b (k+1) n, then 13 <= n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
+   "english": "For every k : Nat: if k % 2 = 0, 8 <= k, 13 != k+1 (i.e. k != 12) and b k 13 < b (k+1) 13, then k = 10."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.line",
+   "english": "For every k : Nat with 3 <= k: b k (k+3) = 5 and b (k+1) (k+3) = (k+3)/2 (Nat floor division)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma",
+   "english": "For every s : Nat, s * pcount s = sigmaConv s = sum_{j=1}^{s} sigma(j) p(s-j) (Nat)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
+   "english": "For every a : Nat -> Int and all h r B : Nat: if 1 <= h, h <= B, for every n >= B 0 <= bdiffIter h r a n, for every t with 1 <= t < r and every n with B - h <= n < B 0 <= bdiffIter h t a n (Nat-truncating B-h, exact since h <= B), and for every n < B 0 <= a n, then for every n : Nat, 0 <= a n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c : alpha with 0 < k: (k+1)/k * (y2 k c * y2 k c) = 1 - (7/12 + 2c)/(k*k) + (1/3 - c)/(k*k*k) + (c*c + 5c/6 - 11/144)/(k*k*k*k) + (c*c - c/6 + 1/144)/(k*k*k*k*k), where 5*c/6 = (5c)/6."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
+   "english": "For every s : Nat, oArr s = (Tcount s : Int) - 2 * (Fcount s : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
+   "english": "For implicit n : Nat and l : List Nat: if l is in oddParts n and (1,1) is in cells l, then n - hook l 1 1 = cornerRest l and (n - hook l 1 1) % 2 = 0 (Nat-truncating n - hook; 2-way conjunction)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
+   "english": "For implicit n, l, i: if l in oddParts n, (i,1) in cells l and 2 <= i, then n - hook l i 1 = colRest l i (Nat subtraction)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
+   "english": "For implicit n, l, j: if l in oddParts n, (1,j) in cells l and 2 <= j, then BOTH n - hook l 1 j = rowRest l j AND for every a in List.drop 1 l, 1 <= a - (if j <= a then 1 else 0) (Nat subtraction; 2-way conjunction)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
+   "english": "For implicit n, l, i, j: if l in oddParts n, (i,j) in cells l, 2 <= i and 2 <= j, then the 3-way conjunction holds: l.getD (i-1) 0 + (conj l j - i + 1) * (j - 1) <= n - hook l i j, AND hook l i j + 2 <= n - hook l i j, AND 4 <= n - hook l i j (all subtractions Nat-truncating; conj l j - i + 1 means (conj l j - i) + 1)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pArr_eq",
+   "english": "For all m s : Nat with s <= m: pArr m s = (pcount s : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pcount_mono",
+   "english": "For implicit s t : Nat with s <= t: pcount s <= pcount t."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig",
+   "english": "For every n : Nat, (qodd n : Int) = conv (fun m => (qBig m : Int)) tFive n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_pos",
+   "english": "For every n : Nat, 0 < qodd n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
+   "english": "For all j m n : Nat: if j + 32 <= m, m <= n, and for every r with 33 <= r < n qodd (r-1) * qodd (r+1) <= qodd r * qodd r, then qodd (m - j) * qodd n <= qodd (n - j) * qodd m (Nat; m - j, n - j exact since j < m <= n)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.rArr_eq",
+   "english": "For all eps c : Nat with eps <= 1: rArr eps c = (Rrow eps c : Int)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
+   "english": "for every type alpha : Type with the six instances [Lean.Grind.Field alpha] [LE alpha] [LT alpha] [Std.IsLinearOrder alpha] [Std.LawfulOrderLT alpha] [Lean.Grind.OrderedRing alpha] (alpha implicit; i.e. any linearly ordered field in the Grind sense, where x / 0 = 0), for all k c y : alpha: if 5 <= k, 0 <= c, c <= 1, 1/2 <= y and Fk k c y = 0, then y2 k c - 2/(k*k*k) <= y and y <= y2 k c + 2/(k*k*k)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
+   "english": "For all u h k C n : Nat (any k, including 0): if 1 <= u; 1 <= h; for every t < u, (2t+1) divides h (h % (2t+1) = 0), then bdiffIter h (u-1) (Gser u k C) n = (C : Int) * divX h (tailPoly u h) n + tailCompSum u h k n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
+   "english": "For all k C n : Nat (no hypotheses): bdiffIter 315 4 (Gmaj k C) n = (C : Int) * divX 315 (tailPoly 5 315) n + tailCompSum 5 315 k n."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
+   "english": "For all u h k C B i j : Nat (any k): if 1 <= u; 1 <= h; for every t < u, (2t+1) divides h (h % (2t+1) = 0) and u*h + tailNumDeg k <= B, then (tailScale h k : Int) * bdiffIter h (u-1) (Gser u k C) (B + i + h*j) = (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + tailPhiSum u h k B i j + (j : Int) * tailSlope u h k B i. (No restriction i < h.)"
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
+   "english": "For all k C B i j : Nat with 5*315 + tailNumDeg k <= B: (tailScale 315 k : Int) * bdiffIter 315 4 (Gmaj k C) (B + i + 315*j) = (tailScale 315 k : Int) * (C : Int) * divX 315 (tailPoly 5 315) (B + i) + tailPhiSum 5 315 k B i j + (j : Int) * tailSlope 5 315 k B i."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head",
+   "english": "tauSigmaExcess 63 = 199, i.e. sum_{j=1}^{63} max(8 tau(j) - sigma(j), 0) = 199 (Nat-truncated terms)."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail",
+   "english": "For every j : Nat with 64 <= j: 8 * tauL j <= sigmaL j."
+  },
+  {
+   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.witness",
+   "english": "b 10 13 = 5 and b 11 13 = 6 (concrete Nat values; so b 10 13 < b 11 13 with 13 != 11)."
+  }
+ ]
 }

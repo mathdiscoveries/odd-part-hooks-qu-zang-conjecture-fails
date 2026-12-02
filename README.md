@@ -2,7 +2,7 @@
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 
-Palomar’s comparison selects 77 theorems. These cover 10 of the companion paper’s 13 main results and 8 of its 11 abstract claims unconditionally in Lean. The near-band parity law also uses 644 externally checked endpoint signs. The six odd-hook classifications use external certificates and Dong–Ji log-concavity. The crossing asymptotic has a written proof with compared algebraic lemmas.
+Palomar’s comparison selects 83 theorems. These cover 12 of the companion paper’s 13 main results and 10 of its 11 abstract claims unconditionally in pure-kernel Lean 4 — including the full near-band parity law (`Spec.compD`, discharging all 644 finite endpoint signs `20 <= c <= 663` in the kernel) and the full uniform odd-`k` crossing asymptotic (`Spec.compC_asymp`, proved unconditionally via Cauchy saddle-point analysis without external Dong–Ji asymptotics). Only the six finite odd-hook classifications (`thm:compC-finite`, odd `3 <= k <= 13`) remain conditional on external C+GMP/Python certificates and Dong–Ji log-concavity; see `BARRIERS.md`.
 
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails
