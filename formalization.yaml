@@ -307,3 +307,5 @@ alignment:
       informal: "Unique real root of the crossing model function: for every k >= 5, F_k(y) = 1 - y - (k/2 + 1/6)/(k(k+1)y) - 3/(pi^2 k(k+1)) has a unique root y_0 in [1/2, infinity), and 1/2 <= y_0 <= 1."
     - name: "compC_asymp"
       informal: "Unconditional Uniform Odd-k Crossing Asymptotic (Theorem thm:compC-asymp): there exist k_0 >= 5 and constants C_W, C_N > 0 such that for every odd k >= k_0, F_k has a unique root y_0 in [1/2, infinity) with 1/2 <= y_0 <= 1, b(k + 1, n) < b(k, n) for 1/2 <= y_n < y_0 - C_W/k^3, b(k, n) < b(k + 1, n) for y_n > y_0 + C_W/k^3, and there is a threshold N^*(k) >= 1 with b(k + 1, N^* - 1) <= b(k, N^* - 1), b(k, n) < b(k + 1, n) for all n >= N^*, y_{N^*-1} <= y_0 + C_W/k^3, y_{N^*} >= y_0 - C_W/k^3, and |N^*(k)/((pi^2/12)k^3(k+1)) - (1 - (7/12 + 6/pi^2)/k^2)| <= C_N/k^3."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to W. Craig, W. Qu, G. Singh, and E. Kim and cited authors in sources."
