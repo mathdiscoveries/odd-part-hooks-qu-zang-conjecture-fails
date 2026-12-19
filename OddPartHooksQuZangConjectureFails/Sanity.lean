@@ -9,7 +9,7 @@ public import OddPartHooksQuZangConjectureFails
 import Mathlib.Tactic.Linarith
 
 /-!
-# Sanity tests for the frozen statements (`Spec.lean`)
+# Sanity tests for the frozen statements (`Challenge.lean`)
 
 Kernel-checked tests (`decide +kernel`, zero `sorry`, zero `native_decide`):
 - Affirmative and negative definition tests for every custom Spec identifier
@@ -17,31 +17,31 @@ Kernel-checked tests (`decide +kernel`, zero `sorry`, zero `native_decide`):
   Draft 2 companions `partsGen`, `allParts`, `pcount`, `Tcount`, `Fcount`, `Plin`, `oneOddSize`, `Ccount`,
   `Ccol`, `Rrow`, `tauL`, `sigmaL`, `cornerRest`, `rowRest`, `colRest`, `tauSigmaExcess`,
   `tauConv`, `sigmaConv`, and the odd-`k` identifiers `qodd`, `Qsum`, `qWindow`, `bdiff`,
-  `bdiffIter`; round 3: the checker recurrences `conv`, `divX`, `divXNeg`, `unitSer`, `pArr`,
+  `bdiffIter`; Part 3: the checker recurrences `conv`, `divX`, `divXNeg`, `unitSer`, `pArr`,
   `altArr`, `oArr`, `lArr`, `doddL`, `cArr`, `wArr`, `invArr`, `sArr`, `rArr`, `img01`,
   `endpointCheck`, the majorant series `boxGen`, `boxCount`, `ratioNum`, `ratio`, `tFive`,
   `qBig`, `Vmaj`, `Gmaj`, the grid `mulOneMinus`, `qpoch`, `gridArm`, `gridRef`, and the
   Laurent and crossing algebra `binom`, `laurentA`, `laurentE`, `laurentF`, `eqDa`, `eqDe`,
-  `eqDf`, `Fk`, `y2`, the generic ones over `ℚ`; round 4: the periodic-residue tail `Gser`,
+  `eqDf`, `Fk`, `y2`, the generic ones over `ℚ`; Part 4: the periodic-residue tail `Gser`,
   `tailGeo`, `tailPoly`, `tailDenoms`, `tailNumAt`, `tailNum`, `tailTermDeg`, `tailNumDeg`,
   `tailComp`, `tailCompSum`, `tailPer`, `tailScale`, `tailDelta`, `tailSlope`, `tailPhi`,
   `tailPhiSum`, `minUpTo`, `tailMin`);
 - Planted mutant (hook without `+ 1`) explicitly shown to disagree with `b`;
 - Concrete instances of the frozen theorems by direct computation;
-- Exact kernel-bound non-vacuity witnesses for every theorem with hypotheses.
+- Exact kernel-bound hypothesis-satisfiability witnesses for every theorem with hypotheses.
 
 The endpoint sign `Spec.CompDEndpointAt c` of Theorem `thm:compD` (a condition only for
-`1 ≤ c ≤ 663`, checked by exact computation outside the kernel for all `663` values) has
+`1 ≤ c ≤ 663`, proved unconditionally inside the Lean 4 kernel by `CompDEndpoints.lean`) has
 affirmative tests at `c = 1, 2, 3, 665` and negative tests (it is not the even-sign mutant at
 `c = 1`, and it places no condition on `c ≥ 664`). Every theorem with hypotheses, the six that
 take an endpoint sign, log-concavity of `q` below `n` or the majorant at `n` included, has a
 kernel witness of its canonical non-vacuity proposition: the endpoint signs at `c = 1, 2`
 are decided outright, `c = 665` needs none, log-concavity is decided at `r = 33` (and shown to
 fail at `r = 32`), and the majorant and prefix are decided at `(k, n) = (30, 33)`.
-The round 4 tail theorems are stated for every `u` and every period `h` divisible by
+The Part 4 tail theorems are stated for every `u` and every period `h` divisible by
 `1, 3, …, 2u − 1`; the certificate is `(u, h) = (5, 315)` (where `Gser 5 = Gmaj`), whose
 structural hypotheses are decided here, while the residue checks themselves are large external
-evaluations. Their non-vacuity witnesses take the toy instance `(u, h, k, C, B) = (1, 1, 1, 6, 4)`,
+evaluations. Their hypothesis-satisfiability witnesses take the toy instance `(u, h, k, C, B) = (1, 1, 1, 6, 4)`,
 where the slope vanishes and the lower bound is `0` (and `−4` at `C = 5`, where `[x^5] G_1 = −1`).
 
 Generated and checked by AI systems.
@@ -544,7 +544,7 @@ theorem nonneg_of_bdiff_cert_nonvacuous :
     fun n hn => by simp [Spec.bdiffIter, Spec.bdiff, show 1 ≤ n from hn],
     fun t h1 h2 => absurd h2 (by omega), fun _ _ => by simp, 0, trivial⟩
 
-/-! ## Round 3 definition tests: the endpoint recurrences (`SpecDefsRec`) -/
+/-! ## Part 3 definition tests: the endpoint recurrences (`SpecDefsRec`) -/
 
 theorem conv_pos_def :
     Spec.conv (fun n => (n : Int)) (fun n => (n : Int) + 1) 3 = 10 := by decide +kernel
@@ -609,7 +609,7 @@ theorem endpointCheck_pos_def :
 theorem endpointCheck_neg_def : ¬ (Spec.img01 21 2 ≤ Spec.img01 20 3) := by decide +kernel
 theorem endpointCheck_ne_def : Spec.endpointCheck 3 ≠ false := by decide +kernel
 
-/-! ## Round 3 definition tests: the majorant convolution and the grid (`SpecDefsConv`) -/
+/-! ## Part 3 definition tests: the majorant convolution and the grid (`SpecDefsConv`) -/
 
 theorem boxGen_pos_def : Spec.boxGen 2 2 2 = [[1, 1], [2, 0]] := by decide +kernel
 theorem boxGen_neg_def : [0, 2] ∉ Spec.boxGen 2 2 2 := by decide +kernel
@@ -658,7 +658,7 @@ theorem gridRef_pos_def :
     (List.range 10).map (Spec.gridRef 1 1) = [0, 0, 0, 1, 0, 0, 1, 0, 0, 1] := by decide +kernel
 theorem gridRef_neg_def : Spec.gridRef 1 1 0 ≠ 1 := by decide +kernel
 
-/-! ## Round 3 definition tests: the Laurent and crossing algebra (`SpecDefsAsymp`) -/
+/-! ## Part 3 definition tests: the Laurent and crossing algebra (`SpecDefsAsymp`) -/
 
 theorem binom_pos_def : (List.range 6).map (Spec.binom 5) = [1, 5, 10, 10, 5, 1] := by
   decide +kernel
@@ -690,7 +690,7 @@ theorem Fk_root_def : Spec.Fk (5 : Rat) (1 / 27) (9 / 10) = 0 := by decide +kern
 theorem y2_pos_def : Spec.y2 (2 : Rat) 0 = 37 / 48 := by decide +kernel
 theorem y2_neg_def : Spec.y2 (2 : Rat) 0 ≠ 3 / 4 := by decide +kernel
 
-/-! ## Round 3 non-vacuity: the majorant convolution (`thm:compC-finite`) -/
+/-! ## Part 3 non-vacuity: the majorant convolution (`thm:compC-finite`) -/
 
 theorem b_eq_conv_ratio_nonvacuous :
     ∃ (H : Nat), ∃ (_n : Nat), ∃ (_hH : 1 ≤ H), True := ⟨1, 0, by decide +kernel, trivial⟩
@@ -709,7 +709,7 @@ theorem compC_maj_of_Gmaj_nonvacuous :
     obtain rfl : m = 0 := by omega
     decide +kernel, trivial⟩
 
-/-! ## Round 3 non-vacuity: the binomial cancellations and the grid (`thm:compC-asymp`) -/
+/-! ## Part 3 non-vacuity: the binomial cancellations and the grid (`thm:compC-asymp`) -/
 
 theorem beta_sum_nonvacuous : ∃ (_h : Nat), ∃ (_d : Nat), True := ⟨0, 0, trivial⟩
 
@@ -725,7 +725,7 @@ theorem beta_sum_instance :
         ((1 + 1 + r : Nat) : Rat))).sum = 1 / 4 := by
   decide +kernel
 
-/-! ## Round 3 non-vacuity: the Laurent differences and the crossing algebra -/
+/-! ## Part 3 non-vacuity: the Laurent differences and the crossing algebra -/
 
 theorem laurent_Da_nonvacuous : ∃ (k : Nat), ∃ (_hk : 1 ≤ k), True := ⟨1, by decide +kernel, trivial⟩
 theorem laurent_De_nonvacuous : ∃ (k : Nat), ∃ (_hk : 1 ≤ k), True := ⟨1, by decide +kernel, trivial⟩
@@ -804,7 +804,7 @@ theorem crossing_main_instance :
       Spec.Fk 5 (1 / 27) (9 / 10) + 1 / (12 * (5 * (5 + 1)) * (5 * (5 + 1)) * (9 / 10)) := by
   decide +kernel
 
-/-! ## Round 3 non-vacuity and instances: the checker recurrences (`thm:compD`) -/
+/-! ## Part 3 non-vacuity and instances: the checker recurrences (`thm:compD`) -/
 
 theorem pArr_eq_nonvacuous : ∃ (m : Nat), ∃ (s : Nat), ∃ (_hs : s ≤ m), True :=
   ⟨0, 0, by decide, trivial⟩
@@ -823,7 +823,7 @@ theorem compD_endpoint_le19_nonvacuous : ∃ (c : Nat), ∃ (_hc : c ≤ 19), Tr
 /-- `img01_eq` at `(H, c) = (10, 4)`: the checker value is the enumerated hook count. -/
 theorem img01_eq_instance : Spec.img01 10 4 = (Spec.b 10 14 : Int) := by decide +kernel
 
-/-! ## Round 4 definition tests: the periodic-residue tail (`SpecDefsTail`) -/
+/-! ## Part 4 definition tests: the periodic-residue tail (`SpecDefsTail`) -/
 
 theorem Gser_pos_def :
     (List.range 10).map (Spec.Gser 1 1 6) = [5, 0, 3, 2, 1, 0, 3, 2, 1, 0] := by decide +kernel
@@ -916,7 +916,7 @@ theorem tailMin_pos_def :
     Spec.tailMin 1 1 1 6 4 0 = 0 ∧ Spec.tailMin 1 1 1 7 4 0 = 4 := by decide +kernel
 theorem tailMin_neg_def : ¬ (0 ≤ Spec.tailMin 1 1 1 5 4 0) := by decide +kernel
 
-/-! ## Round 4 instances and non-vacuity: the periodic-residue tail (`thm:compC-finite`) -/
+/-! ## Part 4 instances and non-vacuity: the periodic-residue tail (`thm:compC-finite`) -/
 
 /-- `tail_decomp` at `(u, h, k, C, n) = (1, 1, 1, 6, 5)`. -/
 theorem tail_decomp_instance :

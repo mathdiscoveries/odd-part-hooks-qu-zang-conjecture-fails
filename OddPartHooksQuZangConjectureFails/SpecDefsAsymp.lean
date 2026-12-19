@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefsConv
 
 /-!
-# Zero-import frozen `Spec` definitions, round 3: the Laurent and crossing algebra (`SpecDefsAsymp`)
+# Zero-import frozen `Spec` definitions, Part 3: the Laurent and crossing algebra (`SpecDefsAsymp`)
 
-Pure-`Init` mirror of the round 3 definitions in `Challenge.lean` for the exact finite identities
+Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for the exact finite identities
 in the proof of Theorem `thm:compC-asymp`: binomial coefficients, the Laurent coefficients
 `A_H`, `e_H`, `f_H` of `R_H` at `q = 1` and their differences `D_a`, `D_e`, `D_f` of Equation
 `eq:laurent`, the model function `F_k(y)` and its second-order root approximation. The crossing
@@ -24,7 +24,7 @@ Generated and checked by AI systems.
 
 namespace OddPartHooksQuZangConjectureFails.Spec
 
-/-! ## Round 3 companion definitions: the Laurent coefficients (Equation `eq:laurent`) -/
+/-! ## Part 3 companion definitions: the Laurent coefficients (Equation `eq:laurent`) -/
 
 /-- The binomial coefficient `n choose k`, by Pascal's rule. -/
 def binom : Nat → Nat → Nat
@@ -53,7 +53,7 @@ def eqDe {α : Type} [Lean.Grind.Field α] (s k : α) : α := 1 / 2 - eqDa s k /
 /-- `D_f = −k/4 − (3 + s)/24 − D_a/12` with `s = (−1)^k` (Equation `eq:laurent`). -/
 def eqDf {α : Type} [Lean.Grind.Field α] (s k : α) : α := -k / 4 - (3 + s) / 24 - eqDa s k / 12
 
-/-! ## Round 3 companion definitions: the crossing algebra (Theorem `thm:compC-asymp`) -/
+/-! ## Part 3 companion definitions: the crossing algebra (Theorem `thm:compC-asymp`) -/
 
 /-- The model function `F_k(y) = 1 − y − (k/2 + 1/6)/(K y) − c/K` with `K = k(k + 1)`, in any
 field; the theorem uses `c = 3/π²` in `ℝ`. -/

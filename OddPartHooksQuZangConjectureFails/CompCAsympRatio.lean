@@ -29,14 +29,14 @@ for odd `k ≥ 6`:
 2. Cauchy derivative estimate `‖iteratedDeriv a fC w‖ ≤ a!` on `‖w‖ ≤ 1/4` via
    `Complex.norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le`, combined with 1D MVT
    induction on `fwdDiff` to bound `corrOp d z fC ((l+1)*z)`.
-3. Uniform geometric tail bound for arms `a ≥ 6` (`‖∑_{a ∈ Ico 6 H} corrArm H a z‖ ≤ C * H^3 * ‖z‖^3`)
-   on `‖z‖ ≤ 1 / (200 * H)`.
-4. Exact order-2 expansion of arms `a = 0..5` giving
-   `‖corrH H z - (z + (2 * H - 11) * z^2)‖ ≤ C_corr * H^3 * ‖z‖^3`.
+3. Uniform geometric tail bound for arms `a ≥ 6` (`‖∑_{a ∈ Ico 6 H} corrArm H a z‖ ≤ C * H^3 * ‖z‖^3`,
+   proved as `norm_corrTail_le`) on `‖z‖ ≤ 1 / (1000 * H)`.
+4. Exact order-2 expansion of arms `a = 0..5` (`norm_corrH_taylor`) giving
+   `‖corrH H z - (z + (2 * H - 11) * z^2)‖ ≤ C_corr * H^3 * ‖z‖^3` on `‖z‖ ≤ 1 / (1000 * H)`.
 5. Telescoping of `refH k z - refH (k + 1) z` to 3 terms combined with `CompCAsymp.laurent_Da`,
    `laurent_De`, `laurent_Df`, yielding:
    - `norm_deltaK_major`: `‖deltaK k (exp (-z))‖ ≤ C_R * (k * ‖z‖^2 + k^3 * ‖z‖^3)` for
-     odd `k ≥ 6`, `0 < z.re`, `‖z‖ ≤ 1 / (200 * (k + 1))`.
+     odd `k ≥ 6`, `0 < z.re`, `‖z‖ ≤ 1 / (1000 * (k + 1))`.
    - `norm_deltaK_minor`: `‖deltaK k (exp (-t + I * θ))‖ ≤ C_4 * 4^k / t` for
      odd `k ≥ 6`, `0 < t ≤ 1`.
 

@@ -151,13 +151,13 @@ def tauConv (s : Nat) : Nat := ((List.range' 1 s).map (fun j => tauL j * pcount 
 /-- `Σ_{j=1}^{s} σ(j) p(s − j)`. -/
 def sigmaConv (s : Nat) : Nat := ((List.range' 1 s).map (fun j => sigmaL j * pcount (s - j))).sum
 
-/-! ## Round 2 companion definitions (Theorems `thm:compD` and `thm:compC-finite`) -/
+/-! ## Part 2 companion definitions (Theorems `thm:compD` and `thm:compC-finite`) -/
 
 /-- The endpoint sign at a single complement `c` (Theorem `thm:compD`): `D(20, 20 + c) < 0` for
 odd `c ≤ 19`, `D(c + 1, 2c + 1) < 0` for odd `21 ≤ c ≤ 663`, `D(c, 2c) ≥ 0` for even
 `2 ≤ c ≤ 662`, and no condition (`True`) for `c = 0` or `c ≥ 664`, where the endpoint is proved
-for every `c`. The `663` signs for `1 ≤ c ≤ 663` are checked by exact computation outside the
-kernel. -/
+for every `c`. All `663` signs for `1 ≤ c ≤ 663` (and every `c : Nat`) are proved unconditionally
+inside the Lean 4 kernel by `CompDEndpoints.compD_endpoint`. -/
 def CompDEndpointAt (c : Nat) : Prop :=
   if c ≤ 19 then
     if c % 2 = 1 then b 20 (20 + c) < b 21 (20 + c)

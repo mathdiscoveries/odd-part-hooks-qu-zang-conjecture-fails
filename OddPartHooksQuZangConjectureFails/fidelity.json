@@ -1,1825 +1,1722 @@
 {
- "schema_version": 2,
- "target": "OddPartHooksQuZangConjectureFails",
- "spec_module": "Challenge",
- "source_doc": "sources/claims.md",
- "sources_sha256": "cf4e02467ad3129019b41277875f4016d1cbabb4b3b814b703a7ea43a339b3f2",
- "packet_sha256": "16a198ed7f4881217d2e637ac1db1205a54d9da53502e8ded578374fb229405e",
- "first_reading_sha256": "e0c0c843303ccf4675a344f9e9d95b78f7c9474cbc902468b456e695ae963b03",
- "backtranslation_sha256": "c0840aa6d519e729617ad113b8b04f3f3fa6562c28cbf695b458d2e6c74af571",
- "spec_author": {
-  "model": "antigravity-gemini",
-  "family": "google"
- },
- "auditors": [
-  {
-   "seat": "lean-auditor-blind",
-   "model": "claude-opus-5-5",
-   "family": "anthropic",
-   "harness": "claude",
-   "verdict": "PASS",
-   "blocking_reds": 0,
-   "first_reading_sha256": "e0c0c843303ccf4675a344f9e9d95b78f7c9474cbc902468b456e695ae963b03",
-   "backtranslation_sha256": "c0840aa6d519e729617ad113b8b04f3f3fa6562c28cbf695b458d2e6c74af571"
-  }
- ],
- "scope": "All 83 compared pure-kernel Lean 4.35 + Mathlib theorems of OddPartHooksQuZangConjectureFails.Spec in Challenge.lean (83 audited declarations in Verify.lean across 69 .lean files / 53,000 lines total, 67 source files in sources_sha256; 90 frozen public definitions; 300 named Sanity theorems in Sanity.lean covering all 78/78 kernel binder-bearing compared theorems, with 5/83 kernel binder-free; 0 sorry in the proof library, 0 native_decide, standard axioms {propext, Classical.choice, Quot.sound} only). They prove 12 of 13 main results and 10 of 11 abstract claims unconditionally, including unconditional Spec.compD across all 644 finite endpoints 20 <= c <= 663 and unconditional Spec.compC_asymp via Cauchy saddle-point analysis without Dong-Ji Bessel asymptotics. Plus 1 documented irreducible outside-Lean barrier (U01, the thm:compC-finite six-case odd-k classifications for 3 <= k <= 13), which relies on Dong-Ji log-concavity and exact external C+GMP/Python certificates and is backed by 17 kernel-proved Lean deductions.",
- "external_hypotheses": [],
- "claims": [
-  {
-   "claim_id": "C01",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "`b 10 13 = 5` and `b 11 13 = 6`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.witness",
-   "lean_statement_sha256": "4c8d1da3611956c1660ead4c21af72210a77d456249c5de367711b8e9a1812e7",
-   "nonvacuous_witness": "",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Blind reading gives the two concrete Nat equalities b 10 13 = 5 and b 11 13 = 6; kernel statement is the same binder-free conjunction; claims.md states it verbatim. Seat recomputed both values from the literal gen/cells/hook definitions."
-  },
-  {
-   "claim_id": "C02",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For every natural number `k` with `3 ≤ k`, `b k (k + 3) = 5` and `b (k + 1) (k + 3) = (k + 3) / 2` (natural-number floor division `⌊(k + 3)/2⌋`).",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.line",
-   "lean_statement_sha256": "4655da8c0a2457ec34b414fa6a00ce20a11b47bc8b3286c509e9cf53de768df3",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.line_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "All three agree: for k >= 3, b k (k+3) = 5 and b (k+1) (k+3) = (k+3)/2 with Nat floor division, which claims.md spells out as floor((k+3)/2). Seat checked 3 <= k <= 61 exactly; at k = 2 b(2,5) = 4, so the k >= 3 bound is necessary."
-  },
-  {
-   "claim_id": "C03",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For every natural number `k` with `k % 2 = 0` and `10 ≤ k`, `b k (k + 3) < b (k + 1) (k + 3)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
-   "lean_statement_sha256": "0196bb53cfe0b1dae7d238001c1fc76192b1929dd48966840517c89c98866c20",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even k >= 10 gives strict b k (k+3) < b (k+1) (k+3) in all three texts; it follows from C02 since 5 < (k+3)/2 iff k >= 9."
-  },
-  {
-   "claim_id": "C04",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "`¬ Conjecture17`, i.e., Qu-Zang Conjecture 1.7 is false.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false",
-   "lean_statement_sha256": "9a3d31f854d28a7797e45c36e37889227f3f932f71b583f039df09f7eec17338",
-   "nonvacuous_witness": "",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Kernel statement is literally the negation of the frozen Conjecture17 Prop, whose body matches Qu-Zang Conjecture 1.7 (even k >= 8, n != k+1, b(k+1,n) <= b(k,n)) as quoted in the Challenge.lean header. The blind reading notes the classical existential reading; claims.md is the same."
-  },
-  {
-   "claim_id": "C05",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For all natural numbers `k` and `n`, if `k % 2 = 0`, `8 ≤ k`, `n ≠ k + 1`, and `b k n < b (k + 1) n`, then `13 ≤ n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
-   "lean_statement_sha256": "0f8a088c12e856e9613a6c5c1d4d7e27c5facfc9697a0d185fff78569b299b72",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.least_failure_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Universal over k, n with the four hypotheses (k even, 8 <= k, n != k+1, strict failure) concluding 13 <= n; all three texts identical. Seat found no failure with n < 13 among even 8 <= k <= 64, n <= 64."
-  },
-  {
-   "claim_id": "C06",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For every natural number `n` with `n ≠ 9`, `b 9 n ≤ b 8 n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.k_eight",
-   "lean_statement_sha256": "4b5295bebc56ba7a62a92dd8e11dbffe6f7f970a0e9b4c72715d884e0a772bba",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.k_eight_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For n != 9, b 9 n <= b 8 n (non-strict, Nat); identical in all three. The n = 9 exclusion is the conjecture own n = k+1 case and is a genuine reversal (b(8,9) = 2 < b(9,9) = 5)."
-  },
-  {
-   "claim_id": "C07",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For all natural numbers `k` and `n` with `k % 2 = 0`, `8 ≤ k`, `k ≤ 60`, and `n ≠ k + 1`, `b k n < b (k + 1) n` holds if and only if `k + 3 ≤ n`, `(n - k) % 2 = 1`, and `n - k ≤ cmax k`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.bands",
-   "lean_statement_sha256": "b3c9a12115cbcdb3b608893525146f7cc55f87ff8150cf3169afe7bea53ba13e",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.bands_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Biconditional for even 8 <= k <= 60, n != k+1: failure iff k+3 <= n, (n-k) odd, n-k <= cmax k. The n-k subtraction is exact under k+3 <= n; cmax is the 27-entry table that claims.md reproduces entry by entry. Seat checked every even k in [8,60] against all n <= 64."
-  },
-  {
-   "claim_id": "C08",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every `n : Nat` and `l : List Nat` with `l ∈ oddParts n` and `(1, 1) ∈ cells l`, `n - hook l 1 1 = cornerRest l` and `(n - hook l 1 1) % 2 = 0`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
-   "lean_statement_sha256": "d6bbdd917b3520c1b733f4300a3d4a98fe06f59e551a814edf7668690c614b0e",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_corner_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Outside-Cell Lemma (a): two-conjunct result n - hook l 1 1 = cornerRest l and that value is even; blind reading, kernel and claims.md agree. Nat subtraction is exact because a hook never exceeds n; seat checked every cell of every odd-part partition with n <= 16."
-  },
-  {
-   "claim_id": "C09",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every `n : Nat`, `l : List Nat`, and `j : Nat` with `l ∈ oddParts n`, `(1, j) ∈ cells l`, and `2 ≤ j`, `n - hook l 1 j = rowRest l j` and every `a ∈ l.drop 1` satisfies `1 ≤ a - (if j ≤ a then 1 else 0)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
-   "lean_statement_sha256": "9c81e4b28dd1f865fb77aff9e0cf10623d695e8d28411d14ac24f890f644f705",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_first_row_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Lemma (b): two conjuncts (n - hook l 1 j = rowRest l j, and every a in l.drop 1 has 1 <= a - [j <= a]); claims.md states both conjuncts, matching the kernel and the blind reading."
-  },
-  {
-   "claim_id": "C10",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every `n : Nat`, `l : List Nat`, and `i : Nat` with `l ∈ oddParts n`, `(i, 1) ∈ cells l`, and `2 ≤ i`, `n - hook l i 1 = colRest l i`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
-   "lean_statement_sha256": "bc018c87875aaedb70d7f0c94bd3b6c1050c6e5c095be2e2c604ef44f30f1fab",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_first_col_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Lemma (c): single equation n - hook l i 1 = colRest l i under l in oddParts n, (i,1) in cells l, 2 <= i; identical in all three."
-  },
-  {
-   "claim_id": "C11",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every `n : Nat`, `l : List Nat`, and `i, j : Nat` with `l ∈ oddParts n`, `(i, j) ∈ cells l`, `2 ≤ i`, and `2 ≤ j`, `l.getD (i - 1) 0 + (conj l j - i + 1) * (j - 1) ≤ n - hook l i j`, `hook l i j + 2 ≤ n - hook l i j`, and `4 ≤ n - hook l i j`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
-   "lean_statement_sha256": "839f2b13f41e6871e2925327a654ccf6094e2170167e3266c5998849dc257b54",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_interior_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Lemma (d): three conjuncts, with conj l j - i + 1 parsed as (conj l j - i) + 1, which is exact on cells; claims.md lists all three conjuncts in the same order as the kernel."
-  },
-  {
-   "claim_id": "C12",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For every natural number `k` with `3 ≤ k`, `b k (k + 3) < b (k + 1) (k + 3)` holds if and only if `9 ≤ k`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff",
-   "lean_statement_sha256": "f3e84720bdd809bd20c886d4bdac4eac25008a6ccfaf99ad0bb806c31aef39aa",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_iff_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For k >= 3 (either parity), failure on the line n = k+3 iff 9 <= k; biconditional in all three texts, consistent with C02. Seat checked 3 <= k <= 61."
-  },
-  {
-   "claim_id": "C13",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For every natural number `k` with `k % 2 = 0`, `8 ≤ k`, `13 ≠ k + 1`, and `b k 13 < b (k + 1) 13`, we have `k = 10`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
-   "lean_statement_sha256": "abe4cca2c9fb24f8bbb231e1d6f27d4a57aa355198fa3b92e23e7f11c68f5339",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.least_failure_unique_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Hypotheses k even, 8 <= k, 13 != k+1 (excluding k = 12), and b k 13 < b (k+1) 13 give k = 10; same quantifier structure in all three. Seat confirmed that the only failure at n = 13 is k = 10."
-  },
-  {
-   "claim_id": "C14",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `j` with `64 ≤ j`, `8 * tauL j ≤ sigmaL j`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail",
-   "lean_statement_sha256": "e2805c7d1cbf3a241a6291771fd94e15afc864a8fc77d381274c69736d139e6a",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tau_sigma_tail_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For j >= 64, 8 tauL j <= sigmaL j; identical. Seat checked 64 <= j <= 200; the largest j < 64 with 8 tau(j) > sigma(j) is j = 24."
-  },
-  {
-   "claim_id": "C15",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "`tauSigmaExcess 63 = 199`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head",
-   "lean_statement_sha256": "709e49919947252f3be6c371949f6a41e4f72395612ae2e4ceda035f3e0a14e4",
-   "nonvacuous_witness": "",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Binder-free value tauSigmaExcess 63 = 199, where the Nat truncation is the intended positive part; matches claims.md, which states the max(.,0) reading. Seat recomputed 199."
-  },
-  {
-   "claim_id": "C16",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `s` and `t` with `s ≤ t`, `pcount s ≤ pcount t`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pcount_mono",
-   "lean_statement_sha256": "81af345dce359c1e897a5f48e09519e682dea335ac4b51ff1d7f9e357302e039",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.pcount_mono_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Monotonicity of pcount under s <= t (implicit binders); identical."
-  },
-  {
-   "claim_id": "C17",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `Tcount s = tauConv s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau",
-   "lean_statement_sha256": "d4a6b25c2ef9dc60dfafeede2497fd14d8271b4903394e4709043a58bcbb3f0b",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Tcount_eq_sum_tau_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Tcount s = tauConv s for every s; identical, and claims.md defines tauConv as sum_{j=1}^{s} tau(j) p(s-j) with exact Nat subtraction s - j for j <= s."
-  },
-  {
-   "claim_id": "C18",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `s * pcount s = sigmaConv s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma",
-   "lean_statement_sha256": "b67991835eadf7186a83710403e067954c4c82330900282677eab1b28c44f1a0",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.mul_pcount_eq_sum_sigma_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "s * pcount s = sigmaConv s; identical in all three."
-  },
-  {
-   "claim_id": "C19",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `8 * Tcount s ≤ (s + 199) * pcount s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.eight_T_le",
-   "lean_statement_sha256": "c9aa49f716a906bcaeaa7367da9763d38e3ada7400ec4eef837e7e784c0be314",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.eight_T_le_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "8 Tcount s <= (s + 199) pcount s for every s; identical. Seat checked s <= 400 with exact generating-function values."
-  },
-  {
-   "claim_id": "C20",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `s` with `332 ≤ s`, `5 * Tcount s < s * pcount s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.five_T_lt",
-   "lean_statement_sha256": "c847f772bfea15912b00b81d0f94e0786196478fbe4cd3aaf07877d2f4dd0000",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.five_T_lt_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Strict 5 Tcount s < s pcount s for s >= 332; identical. Seat checked 332 <= s <= 400 (the last failure at or below 400 is s = 127, so the threshold is safe, not tight)."
-  },
-  {
-   "claim_id": "C21",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `Ccount (2 * s + 1) ≤ pcount s + 2 * Tcount s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le",
-   "lean_statement_sha256": "902511e8eef7dc2c1d9691dcd35c030ac3ab64f6b37f7006d8acdee5ff515d6b",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Ccount_odd_le_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Ccount (2s+1) <= pcount s + 2 Tcount s; identical."
-  },
-  {
-   "claim_id": "C22",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `H` and `c` with `H % 2 = 0`, `Plin H c = (pcount (c / 2) : Int) * ((H / 2 : Nat) : Int) - (Tcount (c / 2) : Int) - (Fcount (c / 2) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-   "lean_statement_sha256": "0e9f7b03d4c957241fa5baaada5d2aabcafa82bedcd9af6f3ffc7cce526207ad",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Plin_even_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even H, any c (c/2 floors; no parity hypothesis on c): Int closed form p(c/2) (H/2) - T(c/2) - F(c/2). The blind reading flags that c is arbitrary, and claims.md states for all H and c with H % 2 = 0. Seat checked H <= 9, c <= 16, including odd c."
-  },
-  {
-   "claim_id": "C23",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `H` and `c` with `H % 2 = 1`, `Plin H c = (pcount (c / 2) : Int) * (((H + 1) / 2 : Nat) : Int) - 2 * (Tcount (c / 2) : Int) + (Fcount (c / 2) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-   "lean_statement_sha256": "417335c7a1557568bb3942a579416c03715c32aaf126dc08aea4798b4302c79d",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Plin_odd_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Odd H, any c: p(c/2) ((H+1)/2) - 2T(c/2) + F(c/2) in Int; identical in all three, and checked numerically together with C22."
-  },
-  {
-   "claim_id": "C24",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `c`, `Ccol c = Ccount c`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount",
-   "lean_statement_sha256": "74ab553b12757e4ec9f4558d5ee3167dc827058b46448d10a61959bb44962b08",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Ccol_eq_Ccount_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Ccol c = Ccount c for every c (Nat); identical. Seat checked c <= 12."
-  },
-  {
-   "claim_id": "C25",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For all natural numbers `c` and `H` with `c ≤ H` and `1 ≤ H`, `(b H (H + c) : Int) = (if c % 2 = 0 then Plin H c else 0) + (Rrow (H % 2) c : Int) + (Ccount c : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB",
-   "lean_statement_sha256": "21a3feea2301708be91b1d71b758963b5da34a64129ce258e1cc8bd41203a210",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Under c <= H and 1 <= H: (b H (H+c) : Int) = [c even] Plin H c + Rrow (H%2) c + Ccount c. The blind reading, kernel and claims.md agree term by term. Seat checked c <= 6, max(c,1) <= H <= 12, and confirmed the identity fails at H = c - 1, so c <= H is needed."
-  },
-  {
-   "claim_id": "C26",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `c` with `2 ≤ c`, `(b (c - 1) (2 * c - 1) : Int) = (if c % 2 = 0 then Plin (c - 1) c else 0) + (Rrow ((c - 1) % 2) c : Int) + (Ccount c : Int) + (if c % 2 = 0 then 1 else -1)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
-   "lean_statement_sha256": "292abc11c7040b301ff41acb1457b9cff22e92d90fb80e68890e7d146a415883",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_sharp_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For c >= 2, b (c-1) (2c-1) equals the compB right-hand side at H = c-1 plus 1 (even c) or -1 (odd c); c - 1 and 2c - 1 are exact. Identical in all three; seat checked c = 2..6."
-  },
-  {
-   "claim_id": "C27",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `c` and `H` with `c % 2 = 1` and `c ≤ H`, `b (H + 2) (H + 2 + c) = b H (H + c)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
-   "lean_statement_sha256": "93efe9464a632adfc11aeb63eb24388e384f6983b6b721efd5ce24b4cef54874",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_odd_parity_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Odd c <= H gives b (H+2) (H+2+c) = b H (H+c) in Nat. There is no explicit 1 <= H, but odd c forces H >= 1, as the blind reading notes. Identical."
-  },
-  {
-   "claim_id": "C28",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `c` and `H` with `c % 2 = 0`, `c ≤ H`, and `1 ≤ H`, `(b (H + 2) (H + 2 + c) : Int) = (b H (H + c) : Int) + (pcount (c / 2) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
-   "lean_statement_sha256": "0fd02b43eecd9985a1dd0d459e955e34b525a9d7ea04a78033d2a61f0268396d",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_even_affine_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even c, c <= H, 1 <= H: the Int identity b(H+2, H+2+c) = b(H, H+c) + p(c/2); identical in all three."
-  },
-  {
-   "claim_id": "C29",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `c`, `Rrow 1 c ≤ Rrow 0 (c + 1)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero",
-   "lean_statement_sha256": "5323052d80218ae20de8aec73f8ea70be0cf659a3a4fba01d29861565c523668",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_one_le_zero_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Rrow 1 c <= Rrow 0 (c+1) for every c; identical."
-  },
-  {
-   "claim_id": "C30",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `Rrow 0 (2 * s + 1) ≤ Rrow 1 (2 * s) + pcount s + Tcount s`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le",
-   "lean_statement_sha256": "77ff35b1f7b3804c37350e780028dfe0f59ea7e7f2663fa508610251a382d53e",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_odd_excess_le_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Rrow 0 (2s+1) <= Rrow 1 (2s) + pcount s + Tcount s; identical."
-  },
-  {
-   "claim_id": "C31",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s` with `332 ≤ s`, `b (2 * s + 2) (4 * s + 3) < b (2 * s + 3) (4 * s + 3)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint",
-   "lean_statement_sha256": "604748aabc2575c59b528033c70184db4772470f886a2f0ebcacc7c7566dcc4a",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_odd_endpoint_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For s >= 332, strict b (2s+2) (4s+3) < b (2s+3) (4s+3) (odd endpoint, c = 2s+1 >= 665); identical."
-  },
-  {
-   "claim_id": "C32",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s` with `332 ≤ s`, `b (2 * s + 1) (4 * s) ≤ b (2 * s) (4 * s)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint",
-   "lean_statement_sha256": "fbf4951c543bd690742cbdaaebbddbc673c2be93f2237bf4241056800b0a56fb",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_endpoint_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For s >= 332, non-strict b (2s+1) (4s) <= b (2s) (4s) (even endpoint, c = 2s >= 664); identical."
-  },
-  {
-   "claim_id": "C33",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `c` and `k` with `c % 2 = 1` and `c ≤ k`, `(b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) - (pcount (c / 2) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-   "lean_statement_sha256": "2bb079f8898e77b973837165788a15fd70368dc78a64815cc2c669032a0dbc5b",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_odd_step_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Odd c <= k: the Int identity D(k+2, k+2+c) = D(k, k+c) - p(c/2), where c/2 = (c-1)/2 for odd c; identical in all three. Seat checked every c <= k with k+2+c <= 64."
-  },
-  {
-   "claim_id": "C34",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `c` and `k` with `c % 2 = 0`, `2 ≤ c`, and `c ≤ k`, `(b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) + (pcount (c / 2) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-   "lean_statement_sha256": "38153f34b1cefa5ced7b1fa1e02576e9fcf2a83f3f5e9efb9be0801d3cd49e66",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_step_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even 2 <= c <= k: D(k+2, k+2+c) = D(k, k+c) + p(c/2) in Int; identical, and checked numerically together with C33."
-  },
-  {
-   "claim_id": "C35",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `20 ≤ k`, `1 ≤ c`, `c ≤ k`, and `CompDEndpointAt c`, `b k (k + c) < b (k + 1) (k + c)` holds if and only if `c % 2 = 1`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
-   "lean_statement_sha256": "cfdec891b4ba724e3da81662e112c046e248286ef1481a9063b6d85f7917a414",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_of_endpoints_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even k >= 20, 1 <= c <= k, plus the hypothesis CompDEndpointAt c: failure iff c odd. CompDEndpointAt is frozen identically in claims.md section 1.3; c = 1 (n = k+1) is included, as the blind reading flags. Identical."
-  },
-  {
-   "claim_id": "C36",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `c % 2 = 0`, `2 ≤ c`, `c ≤ k`, and `CompDEndpointAt c`, `b (k + 1) (k + c) ≤ b k (k + c)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
-   "lean_statement_sha256": "0a027b6440e4e1d26c224a49334181205369061f7b25aa52d9a7992826be486b",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_of_endpoints_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even k, even 2 <= c <= k, plus CompDEndpointAt c: b (k+1) (k+c) <= b k (k+c). There is no 20 <= k bound, which is correct because the even endpoint sits at k = c. Identical."
-  },
-  {
-   "claim_id": "C37",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `m` with `9 ≤ m` and `CompDEndpointAt (2 * m + 1)`, `b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints",
-   "lean_statement_sha256": "773b99fed6f78003797edeaf17616a1b55e21129924a8dfbd28ddf34a89eb893",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_diag_of_endpoints_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "m >= 9 and CompDEndpointAt (2m+1) give the strict diagonal failure at k = 2m+2, n = 4m+3; identical."
-  },
-  {
-   "claim_id": "C38",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `n`, `0 < qodd n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_pos",
-   "lean_statement_sha256": "14505d745dba86c50a953e0630ffab1a2edc0d4ac3046af77d8e45dc1fc47e26",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_one_le_zero_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "0 < qodd n for every n; identical. Its single unconstrained Nat binder is matched to the kernel-bound witness Rrow_one_le_zero_nonvacuous : exists _c : Nat, True, which is adequate because the theorem has no hypotheses."
-  },
-  {
-   "claim_id": "C39",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `j, m, n` with `j + 32 ≤ m`, `m ≤ n`, and `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, we have `qodd (m - j) * qodd n ≤ qodd (n - j) * qodd m`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
-   "lean_statement_sha256": "a7276c89a59a4670d404d273be52186df2e460ce70f056bee848b68f66150bca",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.qodd_ratio_mono_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "j + 32 <= m <= n and log-concavity of qodd at every 33 <= r < n give qodd(m-j) qodd n <= qodd(n-j) qodd m. Log-concavity is an explicit hypothesis, not assumed; the subtractions are exact. Identical. Seat confirmed the range is sharp: log-concavity fails at r = 32 (152320 > 152100) and holds at r = 33."
-  },
-  {
-   "claim_id": "C40",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k, C, M, J, n` with `1 ≤ k`, `J + 32 ≤ M`, `M ≤ n`, `C * qodd M < qWindow M J`, `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, and `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`, we have `b k n < b (k + 1) n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
-   "lean_statement_sha256": "d1c9673153ad1b27b8a9f6c30b182e2e04e3371de44a90165f747edff82a8906",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_tail_neg_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Six hypotheses (k >= 1, J+32 <= M <= n, ratio floor C q(M) < qWindow M J, log-concavity on [33,n), Int majorant at n) give strict b k n < b (k+1) n. The same hypotheses appear in the same order in all three texts."
-  },
-  {
-   "claim_id": "C41",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k, C, M, J, c0, Nstar, n` with `1 ≤ k`, `J + 32 ≤ M`, `Nstar ≤ M`, `C * qodd M < qWindow M J`, `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, `M ≤ n → 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`, and `∀ m : Nat, m < M → (b k m < b (k + 1) m ↔ ((k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1) ∨ Nstar ≤ m))`, we have `b k n < b (k + 1) n ↔ ((k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1) ∨ Nstar ≤ n)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
-   "lean_statement_sha256": "a443f90f77a9ef35265bc1f34c76983d1ee5b12f4036ccaa8ade8d63c264acac",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_neg_set_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Biconditional classification of n from the prefix classification on m < M, the ratio floor, log-concavity on [33,n), and the majorant guarded by M <= n. The disjunction groups as (band) or (Nstar <= n), and m - k is evaluated only under k+1 <= m. Identical in all three."
-  },
-  {
-   "claim_id": "C42",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every `a : Nat → Int` and natural numbers `h, r, B` with `1 ≤ h`, `h ≤ B`, `∀ n : Nat, B ≤ n → 0 ≤ bdiffIter h r a n`, `∀ t : Nat, 1 ≤ t → t < r → ∀ n : Nat, B - h ≤ n → n < B → 0 ≤ bdiffIter h t a n`, and `∀ n : Nat, n < B → 0 ≤ a n`, we have `∀ n : Nat, 0 ≤ a n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
-   "lean_statement_sha256": "3a67c8665622c2af2b68665278f9041f5335adc3a35d5d4b87e5828960eeeb4f",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.nonneg_of_bdiff_cert_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Generic step-h certificate: 1 <= h <= B, the tail condition on bdiffIter h r, boundary conditions for 1 <= t < r on [B-h, B), and the prefix on [0, B) give a >= 0 everywhere. B - h is exact; identical."
-  },
-  {
-   "claim_id": "C43",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `m` and `s` with `s ≤ m`, `pArr m s = (pcount s : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pArr_eq",
-   "lean_statement_sha256": "93c561b4c2fe54c8f6bc3c2dd66ec76c16d04054de18d989eb1346ad476239f4",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.pArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "pArr m s = pcount s for s <= m; identical. Seat checked m <= 14."
-  },
-  {
-   "claim_id": "C44",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `altArr s s = (pcount s : Int) - 2 * ((Tcount s : Int) - 2 * (Fcount s : Int))`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
-   "lean_statement_sha256": "9b53be3db427ea1264569b5918e3f3e1daafef3267776e6cae1866e46ecf5ae7",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.altArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "altArr s s = p(s) - 2(T(s) - 2F(s)) in Int; identical."
-  },
-  {
-   "claim_id": "C45",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `oArr s = (Tcount s : Int) - 2 * (Fcount s : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
-   "lean_statement_sha256": "b0deaa40d87a09b414f9bb726688bd7ef3198c152ff8adc137dad82bef4744ad",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.oArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "oArr s = T(s) - 2F(s). The Int division by 2 in oArr is exact (the numerator is twice the odd-length count); identical."
-  },
-  {
-   "claim_id": "C46",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `s`, `lArr s = (Tcount s : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.lArr_eq",
-   "lean_statement_sha256": "04417798d501aec7a277e6a4d0e663cf9367551817b2ea5ec4b3cf1acc614587",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.lArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "lArr s = Tcount s; identical."
-  },
-  {
-   "claim_id": "C47",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `c`, `cArr c = (Ccount c : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.cArr_eq",
-   "lean_statement_sha256": "922b92bf64ecab6b1f9924881005c4b65c18eb14e31f030a68ce3dc2867b0243",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.cArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "cArr c = Ccount c; identical. Seat checked c <= 14."
-  },
-  {
-   "claim_id": "C48",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `ε` and `c` with `ε ≤ 1`, `rArr ε c = (Rrow ε c : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.rArr_eq",
-   "lean_statement_sha256": "d3c8584f96de171d4168ecdc788931a358aacb4c1eac53789457c5ff15ae9508",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.rArr_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "rArr eps c = Rrow eps c under eps <= 1, which excludes the truncated 1 - eps branch; identical. Seat checked c <= 10."
-  },
-  {
-   "claim_id": "C49",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `H` and `c` with `max c 1 ≤ H`, `img01 H c = (b H (H + c) : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.img01_eq",
-   "lean_statement_sha256": "e4a18737d132915fcc18114798babb4cf5b68484f4e7e7c9a36b3a9147f9bbb8",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.img01_eq_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "img01 H c = b H (H+c) under max c 1 <= H; identical. Seat checked H <= 12, c <= 6."
-  },
-  {
-   "claim_id": "C50",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `c`, `endpointCheck c = true` holds if and only if `CompDEndpointAt c`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff",
-   "lean_statement_sha256": "f9de4795aa839c4bcba7090769c2b6a6c58181bec45b5c9c8a365d8c11442092",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.endpointCheck_iff_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "endpointCheck c = true iff CompDEndpointAt c, for every c; identical. Each img01 call in endpointCheck meets the max c 1 <= H domain of C49."
-  },
-  {
-   "claim_id": "C51",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `c` with `c ≤ 19`, `CompDEndpointAt c`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19",
-   "lean_statement_sha256": "a999f59781f80ff09ad6dea8a77b01424129e527aa04416a74501a0c6891060d",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_endpoint_le19_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "CompDEndpointAt c for c <= 19; identical. Seat confirmed the c <= 19 endpoint signs directly from hook counts."
-  },
-  {
-   "claim_id": "C52",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `H` and `n` with `1 ≤ H`, `(b H n : Int) = conv (fun m => (qodd m : Int)) (ratio H) n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio",
-   "lean_statement_sha256": "90c3f9e3f68295eb86f89cc94dbc67086cfb2a19736e242c1e7f5e41b23e7bc4",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.b_eq_conv_ratio_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "1 <= H gives (b H n : Int) = conv qodd (ratio H) n; identical. Seat checked 1 <= H <= 5, n <= 12."
-  },
-  {
-   "claim_id": "C53",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `n`, `(qodd n : Int) = conv (fun m => (qBig m : Int)) tFive n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig",
-   "lean_statement_sha256": "3f8b21db1beb33c3115e4d413f6b4bba4787c2e09bb2cb0235ef08e20a54b160",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.qodd_eq_conv_qBig_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "qodd n = conv qBig tFive n; identical. Seat checked n <= 16."
-  },
-  {
-   "claim_id": "C54",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `k, C, n` with `1 ≤ k`, `conv (fun m => (qBig m : Int)) (Gmaj k C) n = (C : Int) * (qodd n : Int) - (Qsum n : Int) - 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int))`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
-   "lean_statement_sha256": "03a47b4fe39c48e2f6466147477abd519fa376100b86a928b4c98e144fcceed1",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.conv_qBig_Gmaj_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 1: conv qBig (Gmaj k C) n = C q(n) - Q_1(n) - 2k(k+1) D(k,n) in Int; identical. Seat checked k <= 3, C in {0,5}, n <= 10."
-  },
-  {
-   "claim_id": "C55",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k, C, n` with `1 ≤ k` and `∀ m : Nat, m ≤ n → 0 ≤ Gmaj k C m`, we have `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
-   "lean_statement_sha256": "4e4482a782a22721c7e48bdee7f177bb37c95976245a68fd6d0226b224f71f77",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_maj_of_Gmaj_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 1 and Gmaj k C m >= 0 for every m <= n give the Int majorant at n; identical."
-  },
-  {
-   "claim_id": "C56",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `h` and `d`, `((List.range (d + 1)).map (fun r => (if r % 2 = 0 then (1 : Rat) else -1) * ((binom (h + d) d : Nat) : Rat) * ((binom d r : Nat) : Rat) / ((h + 1 + r : Nat) : Rat))).sum = 1 / ((h + d + 1 : Nat) : Rat)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-   "lean_statement_sha256": "25cf7ce39da0c1ff33f392d2578141f452be02b9db020a1c6cfa73b0490be0bd",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.beta_sum_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Rat identity sum_r (-1)^r C(h+d,d) C(d,r)/(h+1+r) = 1/(h+d+1) with positive denominators; identical. Seat checked h, d <= 5."
-  },
-  {
-   "claim_id": "C57",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `d` and `j` with `j < d`, `((List.range (d + 1)).map (fun r => (if r % 2 = 0 then (1 : Int) else -1) * (binom d r : Int) * (r : Int) ^ j)).sum = 0`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
-   "lean_statement_sha256": "0f1b3d5be8eeb886b5dc21162e39ec5d0466dd93adc6d4a5ba239e5386b25b69",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.alt_binom_pow_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "For j < d, sum_r (-1)^r C(d,r) r^j = 0 in Int (0^0 = 1); identical. Seat checked d <= 6, and confirmed that j = d gives (-1)^d d!, so the strict bound j < d is needed."
-  },
-  {
-   "claim_id": "C58",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `l, d, n`, `gridArm l d n = gridRef l d n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.grid_collapse",
-   "lean_statement_sha256": "2686533376b158b4b60fc82245da1c725128d3beec37ce831b46b10187993498",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.grid_collapse_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "gridArm l d n = gridRef l d n for all l, d, n; identical. Seat checked l, d <= 3, n <= 12."
-  },
-  {
-   "claim_id": "C59",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentA k - laurentA (k + 1) = eqDa (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
-   "lean_statement_sha256": "39a7df5f30f9d1203e8ec273bd6f0d9ee06a625f49a6ce113e9d9b425762f98c",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_Da_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 1: laurentA k - laurentA (k+1) = eqDa ((-1)^k) k over Rat; identical. Seat checked 1 <= k <= 12 and found the identity false at k = 0."
-  },
-  {
-   "claim_id": "C60",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentE k - laurentE (k + 1) = eqDe (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
-   "lean_statement_sha256": "cb436ef8dbdad1bad09cc59a2d21ca9149fc286840088990403a1a8e13df528f",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_De_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 1: the laurentE difference equals eqDe ((-1)^k) k; identical. claims.md section 4 note 1 correctly limits the Laurent-coefficient interpretation to H >= 3, while the algebraic identity holds for all k >= 1."
-  },
-  {
-   "claim_id": "C61",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentF k - laurentF (k + 1) = eqDf (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
-   "lean_statement_sha256": "a558acb6e7e05ae4b8162a04545537be19f34f7f185cfb3373fc53c7d36058a9",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_Df_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 1: the laurentF difference equals eqDf ((-1)^k) k; identical, with the same H >= 3 interpretation note."
-  },
-  {
-   "claim_id": "C62",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `0 < k` and `y ≠ 0`, `k * (k + 1) * y * Fk k c y = -(k * (k + 1) * y * y - (k * (k + 1) - c) * y + (k / 2 + 1 / 6))`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
-   "lean_statement_sha256": "86459e0f2196dd21f869beb20898efc0980dcd8d5f339b061e6d5a63c9d91f81",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_quadratic_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Over any linearly ordered Grind field with 0 < k and y != 0: k(k+1)y Fk = -(k(k+1)y^2 - (k(k+1)-c)y + k/2 + 1/6). The guards rule out the x/0 = 0 junk values. claims.md lists the six instance classes. Seat checked it at exact rational points."
-  },
-  {
-   "claim_id": "C63",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `3 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `0 < Fk k c (1 / 2)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
-   "lean_statement_sha256": "4fe0371b4c5c9ce97004472ad52ce380216a773c04231b47fa9d9c0c3d475438",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_half_pos_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "3 <= k, 0 <= c <= 1 give strict 0 < Fk k c (1/2); identical. Seat found Fk(2,1,1/2) = -1/18, so the k >= 3 bound is needed at c = 1."
-  },
-  {
-   "claim_id": "C64",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y, y' : α` with `4 ≤ k`, `1 / 2 ≤ y`, and `y ≤ y'`, `(y' - y) / 2 ≤ Fk k c y - Fk k c y'`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
-   "lean_statement_sha256": "5a910747210676ddca938dc096e8fb75409a7393da29ad5653189ace6dcda86d",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_slope_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "4 <= k and 1/2 <= y <= y' give (y'-y)/2 <= Fk k c y - Fk k c y' with c unconstrained. That is correct because c enters only through a y-independent term, so the claim is c-independent, as the blind reading notes. The bound fails at k = 3 near y = 1/2."
-  },
-  {
-   "claim_id": "C65",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `2 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `144 * (k * k * k) * (k * (k + 1)) * y2 k c * Fk k c (y2 k c) = -((36 - 72 * c) * (k * k) + (132 * c - 11) * k + (144 * c * c - 24 * c + 1))`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2",
-   "lean_statement_sha256": "2757c2de9ccba26a2da12f3d07f5e2c105ef58b0f647dada29744c83bac58ca6",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_y2_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "2 <= k, 0 <= c <= 1: the exact polynomial identity for 144 k^3 K y2 Fk(y2); identical. Seat checked it at exact rational points."
-  },
-  {
-   "claim_id": "C66",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `5 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `-1 / (k * k * k) ≤ Fk k c (y2 k c)` and `Fk k c (y2 k c) ≤ 1 / (k * k * k)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
-   "lean_statement_sha256": "bb6fbb38be2711ed1ff804814b05fd254bd7111f7f84a611357f7f41bc83e84a",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_y2_small_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "5 <= k, 0 <= c <= 1: -1/k^3 <= Fk(y2) <= 1/k^3 (non-strict); identical. Seat checked k <= 300 on an 11-point c grid."
-  },
-  {
-   "claim_id": "C67",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `5 ≤ k`, `0 ≤ c`, `c ≤ 1`, `1 / 2 ≤ y`, and `Fk k c y = 0`, `y2 k c - 2 / (k * k * k) ≤ y` and `y ≤ y2 k c + 2 / (k * k * k)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
-   "lean_statement_sha256": "89acfffbe8bcb20ba41bbd7e53d116fc78b874eaf1f9e5df1bff97cac954f9bd",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.root_near_y2_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "5 <= k, 0 <= c <= 1, 1/2 <= y, Fk k c y = 0 give |y - y2| <= 2/k^3 as two inequalities; identical. Seat bracketed the roots for k < 40."
-  },
-  {
-   "claim_id": "C68",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `0 < k`, `(k + 1) / k * (y2 k c * y2 k c) = 1 - (7 / 12 + 2 * c) / (k * k) + (1 / 3 - c) / (k * k * k) + (c * c + 5 * c / 6 - 11 / 144) / (k * k * k * k) + (c * c - c / 6 + 1 / 144) / (k * k * k * k * k)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
-   "lean_statement_sha256": "c5a633232eef3613f9950b5233d5677d92278c2fa6bc903d378dae39a3dfe485",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.nstar_coeff_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "0 < k: the exact expansion of ((k+1)/k) y2^2 through k^-5; identical. The k^-2 coefficient at c = 3/pi^2 is -(7/12 + 6/pi^2), consistent with C83."
-  },
-  {
-   "claim_id": "C69",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `0 < k` and `y ≠ 0`, `2 * (eqDa (-1) k * (k * (k + 1) * y + 1 / 2 + c) + eqDe (-1) k + eqDf (-1) k / (k * (k + 1) * y)) = Fk k c y + 1 / (12 * (k * (k + 1)) * (k * (k + 1)) * y)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
-   "lean_statement_sha256": "1e6b64357349a3d23127a77148ab4d1f48e1ae2e1b89091b0ec4e6f9f0ab7052",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.crossing_main_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "0 < k, y != 0: the crossing identity at s = -1; identical. Seat checked it at exact rational points."
-  },
-  {
-   "claim_id": "C70",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "`Gser 5 = Gmaj` as functions `Nat → Nat → Nat → Int`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_five",
-   "lean_statement_sha256": "32c74f4fabe68dbfc2751464ca895ece2acf5346ad35eeb490571ecf643d88c9",
-   "nonvacuous_witness": "",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Binder-free function equality Gser 5 = Gmaj (Nat -> Nat -> Nat -> Int); identical. Seat checked it pointwise."
-  },
-  {
-   "claim_id": "C71",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `u, h, k, C, n` with `1 ≤ u`, `1 ≤ h`, and `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `bdiffIter h (u - 1) (Gser u k C) n = (C : Int) * divX h (tailPoly u h) n + tailCompSum u h k n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
-   "lean_statement_sha256": "3c7031097a4081b816c99f52c56c2f231ca18f78b0e456d8d8cf4dfcf53a1a7f",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_decomp_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "1 <= u, 1 <= h, (2t+1) | h for all t < u: bdiffIter h (u-1) (Gser u k C) n = C divX h (tailPoly u h) n + tailCompSum u h k n for every k (including 0); identical. Seat checked four (u,h) pairs, k <= 2, n < 16."
-  },
-  {
-   "claim_id": "C72",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `u, h, k, C, B, i, j` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, and `u * h + tailNumDeg k ≤ B`, `(tailScale h k : Int) * bdiffIter h (u - 1) (Gser u k C) (B + i + h * j) = (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + tailPhiSum u h k B i j + (j : Int) * tailSlope u h k B i`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
-   "lean_statement_sha256": "c116e0e452a6e7409f8d303928caf328714af599f83c3f0ce0e66453434559d9",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_residue_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Same divisibility hypotheses plus u h + tailNumDeg k <= B; the scaled residue form holds for all i, j (no i < h restriction). Identical. Seat checked it at B = u h + tailNumDeg k, including i >= h."
-  },
-  {
-   "claim_id": "C73",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `k, C, n`, `bdiffIter 315 4 (Gmaj k C) n = (C : Int) * divX 315 (tailPoly 5 315) n + tailCompSum 5 315 k n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
-   "lean_statement_sha256": "65ef695e81818affdd37a206a72b2333aaa970c643e18f9383c0d40bbcddc3c9",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_decomp_Gmaj_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "The h = 315, u = 5 instance of C71 for Gmaj, with no hypotheses (315 is divisible by 1, 3, 5, 7, 9); identical."
-  },
-  {
-   "claim_id": "C74",
-   "is_main": false,
-   "role": "supporting",
-   "informal_statement": "For all natural numbers `k, C, B, i, j` with `5 * 315 + tailNumDeg k ≤ B`, `(tailScale 315 k : Int) * bdiffIter 315 4 (Gmaj k C) (B + i + 315 * j) = (tailScale 315 k : Int) * (C : Int) * divX 315 (tailPoly 5 315) (B + i) + tailPhiSum 5 315 k B i j + (j : Int) * tailSlope 5 315 k B i`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
-   "lean_statement_sha256": "62eb6a522fe266110d73a89389af5d7b0e0e2f5165202c63a71373b10a7c4ef9",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_residue_Gmaj_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "The h = 315, u = 5 instance of C72 under 5*315 + tailNumDeg k <= B; identical."
-  },
-  {
-   "claim_id": "C75",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `u, h, k, C, B` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, and `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, we have `∀ n : Nat, B ≤ n → 0 ≤ bdiffIter h (u - 1) (Gser u k C) n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
-   "lean_statement_sha256": "7aba72ecc9a87186a05412bf8b56d75caab62e7299aa5def36c8885bd67c860c",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.htail_of_tail_checks_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Divisibility, degree bound, zero slope and nonnegative tailMin for all residues i < h give Delta_h^{u-1} G_u >= 0 for n >= B; identical. The witness instance (u,h,k,C,B) = (1,1,1,6,4) was recomputed by the seat: tailSlope = 0, tailMin = 0, tailNumDeg 1 = 3."
-  },
-  {
-   "claim_id": "C76",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `u, h, k, C, B` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, `∀ t : Nat, 1 ≤ t → t < u - 1 → ∀ m : Nat, B - h ≤ m → m < B → 0 ≤ bdiffIter h t (Gser u k C) m`, and `∀ m : Nat, m < B → 0 ≤ Gser u k C m`, we have `∀ n : Nat, 0 ≤ Gser u k C n`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
-   "lean_statement_sha256": "0d00013c3d3fbaa77469a852e7c7734f103d99ebb89f1f8fa29a79bee1d24834",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Gser_nonneg_of_tail_checks_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Adds the boundary block (1 <= t < u-1 on [B-h, B)) and the prefix on [0, B) to conclude Gser u k C n >= 0 for all n. h <= B follows from u h + tailNumDeg k <= B. Identical."
-  },
-  {
-   "claim_id": "C77",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `u, h, k, C, B, n` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `1 ≤ k`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, `∀ t : Nat, 1 ≤ t → t < u - 1 → ∀ m : Nat, B - h ≤ m → m < B → 0 ≤ bdiffIter h t (Gser u k C) m`, and `∀ m : Nat, m < B → 0 ≤ Gser u k C m`, we have `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
-   "lean_statement_sha256": "7759ad7e85a49fe35ddbca2e88d6bee86724b9cdb61aad126d512597eaa65ba3",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_maj_of_tail_checks_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Adds k >= 1 and concludes the majorant for general u. This is mathematically correct for any u >= 1 because P/T_u has nonnegative coefficients and P V_k does not depend on u. Identical in all three."
-  },
-  {
-   "claim_id": "C78",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `c`, `CompDEndpointAt c` holds unconditionally in the Lean 4 kernel (discharging all `644` finite complements `20 ≤ c ≤ 663` as well as `c ≤ 19` and `c ≥ 664`).",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint",
-   "lean_statement_sha256": "8b795d201aca8a6cf954174e0257b51e2f50bce86e6941157cddb148c40899e9",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_endpoint_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Hypothesis-free CompDEndpointAt c for every c; identical. claims.md correctly counts the 644 finite complements 20 <= c <= 663."
-  },
-  {
-   "claim_id": "C79",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `20 ≤ k`, `1 ≤ c`, and `c ≤ k`, `b k (k + c) < b (k + 1) (k + c)` holds if and only if `c % 2 = 1`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD",
-   "lean_statement_sha256": "9239e9cf1490634a2869fe14b005363899eea82bd0201d1982e87fc3029aa908",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even k >= 20, 1 <= c <= k: failure iff c odd, with no endpoint hypothesis; identical, and c = 1 is included. Seat checked every even k in [20,32] and c <= k (n <= 64), consistent with the C07 bands at overlapping k."
-  },
-  {
-   "claim_id": "C80",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `c % 2 = 0`, `2 ≤ c`, and `c ≤ k`, `b (k + 1) (k + c) ≤ b k (k + c)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
-   "lean_statement_sha256": "6128ceb921e3bf373d963243a87e532425bb92e8ae508e4e978bd75ee2f7b631",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Even k, even 2 <= c <= k: b (k+1) (k+c) <= b k (k+c) unconditionally; identical. Seat checked every case with k+c <= 64."
-  },
-  {
-   "claim_id": "C81",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `m` with `9 ≤ m`, `b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3)`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag",
-   "lean_statement_sha256": "554cd1a048f4e2bc4049a939946a3de0ec8eded74b8028764410f2425bca0dd1",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_diag_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "m >= 9: the strict diagonal failure at k = 2m+2, n = 4m+3 unconditionally; identical."
-  },
-  {
-   "claim_id": "C82",
-   "is_main": false,
-   "role": "compound_core",
-   "informal_statement": "For every natural number `k` with `5 ≤ k`, there exists `y0 : ℝ` such that `1 / 2 ≤ y0`, `y0 ≤ 1`, `FkReal k y0 = 0`, and every `y : ℝ` with `1 / 2 ≤ y` and `FkReal k y = 0` satisfies `y = y0`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
-   "lean_statement_sha256": "4196a541ebf3b48df04e6cffcd426d5aa9cf5ed3d9da63e997962b96c4c4cd10",
-   "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.FkReal_unique_root_nonvacuous",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "k >= 5: there exists y0 in [1/2,1] with FkReal k y0 = 0 that is unique on all of [1/2, infinity); identical. Seat bounded FkReal(k,1/2) > 0 > FkReal(k,1) with an exact rational bracket on pi for 5 <= k <= 200."
-  },
-  {
-   "claim_id": "C83",
-   "is_main": true,
-   "role": "main",
-   "informal_statement": "There exist `k0 : Nat` and `C_W, C_N : ℝ` with `5 ≤ k0`, `0 < C_W`, and `0 < C_N` such that for every `k : Nat` with `k % 2 = 1` and `k0 ≤ k`, there exists `y0 : ℝ` with `1 / 2 ≤ y0`, `y0 ≤ 1`, `FkReal k y0 = 0`, and uniqueness `∀ y : ℝ, 1 / 2 ≤ y → FkReal k y = 0 → y = y0`; for every `n : Nat`, `1 / 2 ≤ crossingY k n` and `crossingY k n < y0 - C_W / (k : ℝ) ^ 3` imply `b (k + 1) n < b k n`, and `y0 + C_W / (k : ℝ) ^ 3 < crossingY k n` implies `b k n < b (k + 1) n`; and there exists `Nstar : Nat` with `1 ≤ Nstar`, `b (k + 1) (Nstar - 1) ≤ b k (Nstar - 1)`, `∀ n : Nat, Nstar ≤ n → b k n < b (k + 1) n`, `crossingY k (Nstar - 1) ≤ y0 + C_W / (k : ℝ) ^ 3`, `y0 - C_W / (k : ℝ) ^ 3 ≤ crossingY k Nstar`, and `|(Nstar : ℝ) / ((Real.pi ^ 2 / 12) * (k : ℝ) ^ 3 * ((k : ℝ) + 1)) - (1 - (7 / 12 + 6 / Real.pi ^ 2) / (k : ℝ) ^ 2)| ≤ C_N / (k : ℝ) ^ 3`.",
-   "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
-   "lean_statement_sha256": "42e0ec16de884d674c6f7b30692e929c39d2dbd96824180b826309c332314686",
-   "nonvacuous_witness": "",
-   "fidelity": "exact",
-   "counts_as_lean": true,
-   "notes": "Binder-free existential over k0 >= 5 and C_W, C_N > 0. For odd k >= k0 it gives a unique root y0; strict sign statements below and above the C_W/k^3 window (the lower side also needs 1/2 <= crossingY); and Nstar >= 1 with a non-strict sign at Nstar-1, all n >= Nstar negative, window bounds on crossingY at Nstar-1 and Nstar, and the error bound C_N/k^3 on the normalized Nstar. claims.md lists every conjunct in kernel order; the blind reading agrees. The existential constants are genuine asymptotic content because C_W/k^3 and C_N/k^3 tend to 0."
-  },
-  {
-   "claim_id": "U01",
-   "is_main": false,
-   "role": "outside_lean_barrier",
-   "informal_statement": "For each fixed odd `k ∈ {3, 5, 7, 9, 11, 13}`, the negative set `{n ≥ 0 : b(k, n) < b(k + 1, n)}` equals the union of the finite odd-complement band `{k + c : c odd, 1 ≤ c ≤ c^0(k)}` and the infinite tail `{n ≥ N^*(k)}` where `(N^*(3), N^*(5), N^*(7), N^*(9), N^*(11), N^*(13)) = (82, 587, 2202, 5908, 13009, 25122)`.",
-   "lean_theorem": "",
-   "fidelity": "unformalized",
-   "counts_as_lean": false,
-   "outside_lean_class": "external_literature_not_in_mathlib",
-   "outside_lean_barrier": "The six concrete odd-k negative-set evaluations of thm:compC-finite (k in {3, 5, 7, 9, 11, 13}, N*(k) = 82, 587, 2202, 5908, 13009, 25122) are not kernel-proved. (1) external_literature_not_in_mathlib: they need log-concavity q(r - 1) q(r + 1) <= q(r)^2 for all r >= 33, proved by Dong and Ji (J. Number Theory 260, 2024, Section 5, doi:10.1016/j.jnt.2024.01.002, arXiv:2303.05243) via Hua's Rademacher-Bessel series for q(n), which is not in Mathlib; in Lean it enters only as the explicit hypothesis hLC of Spec.qodd_ratio_mono, Spec.compC_tail_neg and Spec.compC_neg_set (the range r >= 33 is sharp: it fails at r = 32). (2) external_compute_scale: they need exact ~415-bit integer evaluation of the prefix 0 <= n < M = 30,000 (about 4.5e6 multi-precision additions), the M = 30,000 ratio floors, and the step-315 periodic-residue checks (tailSlope 5 315 k B i = 0, tailMin >= 0 for 0 <= i < 315, boundary blocks of orders 1 <= t <= 3, prefix 0 <= m < B with B in {1890, 2205}, tailScale 315 13 = 2288), replayed outside the kernel in exact C+GMP/Python arithmetic. All 17 deductions from these inputs (C38-C42, C52-C55, C70-C77) are kernel-proved.",
-   "notes": "Matches BARRIERS.md (Remaining Irreducible Barrier) and claims.md section 3 exactly, with no Lean theorem asserting the six negative sets. The seat recomputed tailScale 315 13 = 2288 and the r = 32 failure of log-concavity (152320 > 152100)."
-  }
- ],
- "footgun_signoffs": [
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fcount",
-   "justification": "Nat floor division nu.length / 2 by the positive literal 2 is the intended floor(len/2) in F(s)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk",
-   "justification": "Grind-field divisions by k (k + 1) y and k (k + 1); the theorems that use Fk assume 0 < k or k >= 3, 4, 5 and y != 0 or y >= 1/2 (or evaluate at y = 1/2 or y = y2 > 0), so no x/0 = 0 junk value enters."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
-   "justification": "Divides by k (k + 1) y and pi^2 k (k + 1); every use (FkReal_unique_root, compC_asymp) has k >= 5 and y >= 1/2 > 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
-   "justification": "Only the literal 1/2 appears, and FkReal is evaluated at k >= 5, y >= 1/2, so its denominators are positive."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
-   "justification": "Evaluated at y = 1/2 with k >= 3, so k (k + 1) (1/2) > 0; 1/2 is a literal division by 2."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
-   "justification": "Hypotheses 0 < k and y != 0 make k (k + 1) y nonzero in an ordered field, so the identity concerns genuine division."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
-   "justification": "k >= 4 and y, y' >= 1/2 make every denominator k (k + 1) y positive; (y' - y)/2 is division by the literal 2."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
-   "justification": "k >= 5 makes k^3 > 0 and y2 > 0, so the +/- 1/(k k k) bounds and Fk(y2) use nonzero denominators."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin",
-   "justification": "Int.ediv by the positive literal 2 is the intended floor((H + 1 - len - 2 nu_1)/2), also for negative numerators; c / 2 is the intended Nat floor s = floor(c/2)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-   "justification": "Nat floors c / 2 and H / 2 by the literal 2; H / 2 is exact under H % 2 = 0, and c / 2 is the intended floor for arbitrary c (the seat checked odd c too)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-   "justification": "Nat floors c / 2 and (H + 1) / 2 by the literal 2; (H + 1) / 2 is exact under H % 2 = 1."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-   "justification": "Rat denominators h + 1 + r >= 1 and h + d + 1 >= 1, so no Rat division by zero."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.cArr",
-   "justification": "Nat floor (c + 1) / 2 by the literal 2 bounds the range 2s < c, which is the intended index set of C(c) = sum_{2s<c} p(s) d_odd(c - 2s)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
-   "justification": "c / 2 by the literal 2 is exact under the hypothesis c % 2 = 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
-   "justification": "Divisions 1/2, C_W/k^3, C_N/k^3, pi^2/12, 7/12, 6/pi^2, /k^2 all have positive denominators because k >= k0 >= 5 and pi > 0; the Nstar normalization divides by (pi^2/12) k^3 (k + 1) > 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-   "justification": "c / 2 by the literal 2 is exact under c % 2 = 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-   "justification": "c / 2 by the literal 2 under c % 2 = 1 is the intended floor (c - 1)/2, as the docstring states p((c - 1)/2)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
-   "justification": "Divides by Real.pi ^ 2 > 0 and by k (k + 1), which is positive for every k used in compC_asymp (k >= k0 >= 5)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
-   "justification": "Hypotheses 0 < k and y != 0 make k (k + 1) y and 12 (k (k + 1))^2 y nonzero."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.divX",
-   "justification": "n / a sets the range bound; every theorem-level caller passes a >= 1 (m + 1, 2u + 1, 2(l + 1), 2(H - 1 - A + 1 + r) >= 2, h >= 1, s in tailDenoms k with s >= 1), so the n / 0 = 0 branch is never used."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
-   "justification": "n / a with a = m + 1 >= 1 in every use (altArr), so the n / 0 branch is unreachable."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDa",
-   "justification": "Grind-field division by 2 k (k + 1); every theorem using eqDa assumes 0 < k (crossing_main) or uses k >= 1 cast to Rat (laurent_Da), so the denominator is nonzero."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDe",
-   "justification": "Divisions by the literal 2 and through eqDa, whose denominator is nonzero under the users 0 < k / k >= 1 hypotheses."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDf",
-   "justification": "Divisions by the literals 4, 24, 12 and through eqDa; the denominators are nonzero in every theorem that uses it."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
-   "justification": "c / 2 by the literal 2 is exact inside the c % 2 = 0 branch; Int.ediv by 2 of the corner numerators is exact (img01_eq pins img01 H c = b H (H + c), and the seat confirmed this for H <= 12, c <= 6)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
-   "justification": "The Rat denominator 2 (H - ceil(A/2)) is at least 2 for A < H, so there is no division by zero; (A + 1) / 2 is the intended Nat ceil(A/2)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentE",
-   "justification": "Rat division by the literal 2."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
-   "justification": "Rat divisions by the literals 6 and 12; H * H / 4 is the intended Nat floor floor(H^2/4)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.line",
-   "justification": "(k + 3) / 2 is the intended Nat floor, stated explicitly as floor((k + 3)/2) in claims.md; the seat checked it exactly for 3 <= k <= 61."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
-   "justification": "Hypothesis 0 < k makes k, k^2, ..., k^5 nonzero; the remaining divisions are by literals 12, 3, 6, 144."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr",
-   "justification": "Int.ediv by 2 of pArr s s - altArr s s = 2 O(s) is exact (oArr_eq)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratio",
-   "justification": "A / 2 by the literal 2 is the intended floor d = floor(A/2); the divX stride 2(H - 1 - A + 1 + r) is at least 2."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
-   "justification": "A / 2 is the intended floor d; (n - shift) / 2 is exact under the explicit guard (n - shift) % 2 = 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
-   "justification": "k >= 5 and y >= 1/2 make all denominators of Fk positive; 2/(k k k) has denominator k^3 > 0."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
-   "justification": "A / 2 by the literal 2 is the intended floor floor(A/2) bounding r."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumDeg",
-   "justification": "A / 2 by the literal 2 is the intended floor bounding r in the degree maximum."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPer",
-   "justification": "s / Nat.gcd s h is exact because gcd(s, h) divides s, and gcd(s, h) >= 1 for every s >= 1 in tailDenoms k."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
-   "justification": "tailScale h k / tailPer h s is exact: tailScale is the lcm of the tailPer values, each tailPer h s >= 1 and divides it (the seat checked h in {1, 3, 15, 315}, k <= 17)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailSlope",
-   "justification": "tailScale h k / tailPer h s is exact for every s in tailDenoms k (the lcm is divisible by each factor, and each factor is >= 1)."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
-   "justification": "A / 2 by the literal 2 is the intended floor d = floor(A/2) in the degree bound 2d + r(r-1) + m0 E + 2(hd + r(d - r))."
-  },
-  {
-   "kind": "division_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.y2",
-   "justification": "Divisions by 2 k and k * k, nonzero under the 0 < k / k >= 2, 5 hypotheses of Fk_y2, Fk_y2_small, root_near_y2, nstar_coeff."
-  },
-  {
-   "kind": "junk_value_api",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
-   "justification": "Real.sqrt (12 * (n : R) / Real.pi ^ 2): n : Nat gives 12 n / pi^2 >= 0, so the negative-argument junk branch (x < 0 maps to 0) is never reached; the value is the genuine square root."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
-   "justification": "a % 2 == 0 selects even a, and x % 2 tests part parity: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt",
-   "justification": "c % 2 = 1 is a parity test by the literal 2 that selects the odd or even endpoint branch."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
-   "justification": "k % 2 = 0 encodes \"k even\" exactly as in Qu-Zang Conjecture 1.7."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
-   "justification": "h % (2t + 1) = 0 encodes (2t + 1) | h; the modulus 2t + 1 >= 1, so % 0 never occurs."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-   "justification": "H % 2 = 0 is the evenness hypothesis (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-   "justification": "H % 2 = 1 is the oddness hypothesis (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
-   "justification": "x % 2 tests part parity, and (e.length + eps + j) % 2 == 0 is the parity constraint: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
-   "justification": "r % 2 = 0 selects the sign (-1)^r: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
-   "justification": "k % 2 = 0 (even k) and (n - k) % 2 = 1 (odd complement, evaluated under k + 3 <= n): literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-   "justification": "r % 2 = 0 selects the sign (-1)^r: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB",
-   "justification": "c % 2 = 0 selects the Plin term, and H % 2 selects R_eps: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
-   "justification": "c % 2 = 0 is the even-complement hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
-   "justification": "c % 2 = 1 is the odd-complement hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
-   "justification": "c % 2 selects the +1/-1 correction and (c - 1) % 2 selects R_eps: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
-   "justification": "k % 2 = 1 restricts to odd k, matching the odd-k crossing claim."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
-   "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
-   "justification": "(m - k) % 2 = 1 and (n - k) % 2 = 1 encode odd complements, evaluated only together with k + 1 <= m or n."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD",
-   "justification": "k % 2 = 0 and c % 2 = 1: parity by the literal 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
-   "justification": "k % 2 = 0 and c % 2 = 0: parity hypotheses."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
-   "justification": "k % 2 = 0 and c % 2 = 0: parity hypotheses."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-   "justification": "c % 2 = 0 is the even-complement hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-   "justification": "c % 2 = 1 is the odd-complement hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
-   "justification": "k % 2 = 0 hypothesis and c % 2 = 1 in the biconditional: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
-   "justification": "j % 2 = 0 selects the alternating sign (-1)^j."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.doddL",
-   "justification": "d % 2 == 1 (odd divisor) and N % d == 0 with d in List.range' 1 N, so d >= 1 and there is no % 0."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
-   "justification": "c % 2 = 1 selects the odd or even endpoint branch (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
-   "justification": "k % 2 = 0 is the evenness hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.gridRef",
-   "justification": "n % (l + d + 1) = 0 has modulus l + d + 1 >= 1, so it is a genuine divisibility test."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
-   "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
-   "justification": "H % 2 and c % 2 select parity branches (literal modulus 2)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
-   "justification": "k % 2 = 0 selects the sign s = (-1)^k."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
-   "justification": "k % 2 = 0 selects the sign s = (-1)^k."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
-   "justification": "k % 2 = 0 selects the sign s = (-1)^k."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
-   "justification": "k % 2 = 0 is the evenness hypothesis of the conjecture."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
-   "justification": "k % 2 = 0 is the evenness hypothesis."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.oneOddSize",
-   "justification": "a % 2 == 1 filters odd parts (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
-   "justification": "(n - hook l 1 1) % 2 = 0 states that the corner complement is even (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.qBig",
-   "justification": "x % 2 == 1 tests for odd parts (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
-   "justification": "A % 2 selects m0 in {1, 3}, (n - shift) % 2 = 0 guards the exact /2, and r % 2 selects the sign: literal modulus 2."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.sArr",
-   "justification": "l % 2 = e selects the parity class of l (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.sigmaL",
-   "justification": "j % d == 0 with d in List.range' 1 j, so d >= 1 and there is no % 0."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailGeo",
-   "justification": "n % s = 0 is a divisibility test; every caller (tailPoly) uses s = 2t + 1 >= 1."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhiSum",
-   "justification": "j % tailPer h s with tailPer h s = s / gcd(s, h) >= 1 for s >= 1 in tailDenoms k, so there is no % 0."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
-   "justification": "A % 2 = 0 selects m0 in {1, 3} (literal modulus)."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
-   "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
-   "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
-  },
-  {
-   "kind": "modulo_operator",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauL",
-   "justification": "j % d == 0 with d in List.range' 1 j, so d >= 1 and there is no % 0."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
-   "justification": "c - a with a < c (List.range c) and c - u with u <= c (List.range' (a + 1) (c - a)), both exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
-   "justification": "Static-only: every subtraction and negation is in R (1 - y - ... - 3/(pi^2 K)); the kernel finds no Nat subtraction."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
-   "justification": "u - 1 is exact under 1 <= u; B - h is exact since u h + tailNumDeg k <= B with u >= 1 gives h <= B."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin",
-   "justification": "Static-only: H + 1 - len - 2 nu_1 is computed in Int after casts; no Nat subtraction."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
-   "justification": "Static-only: the subtractions -Tcount and -Fcount are in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
-   "justification": "Static-only: -2 Tcount is in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
-   "justification": "c + 2 - j and c + 1 - j - m with j <= c + 1 and m <= c + 1 - j, both exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.Vmaj",
-   "justification": "Static-only: (if n = 0 then C else 0) - 1 - 2k(k+1)(ratio k n - ratio (k+1) n) is all in Int."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
-   "justification": "Static-only: p(s) - 2(T(s) - 2F(s)) is in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
-   "justification": "Static-only: the sign -1 is an Int literal; no Nat subtraction."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
-   "justification": "n - k sits under the conjunct k + 3 <= n in the right-hand side, where it is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.bdiff",
-   "justification": "n - h is evaluated only in the branch h <= n, so it is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
-   "justification": "Static-only: the sign -1 is a Rat literal; no Nat subtraction."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.boxGen",
-   "justification": "Static-only: n - a with a filtered by decide (a <= n), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.cArr",
-   "justification": "c - 2s with 2s < c (s < (c + 1)/2), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.cells",
-   "justification": "i - 1 with i in List.range' 1 l.length (so i >= 1), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.colRest",
-   "justification": "i - 1 with i >= 2, and a - 1 over positive parts, both exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
-   "justification": "c - 1 and 2c - 1 are exact under 2 <= c."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
-   "justification": "Nstar - 1 is exact under the conjunct 1 <= Nstar."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
-   "justification": "Static-only: b k n - b (k+1) n and C q(n) - Q_1(n) are cast to Int before subtracting."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
-   "justification": "u - 1 (u >= 1) and B - h (h <= u h <= B) are exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
-   "justification": "r - 1 (r >= 33); m - k and n - k occur only as conjuncts after k + 1 <= m (n), so they are exact where they matter."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
-   "justification": "r - 1 is exact under 33 <= r; qWindow M J is evaluated with J + 32 <= M."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
-   "justification": "Static-only: both differences of hook counts are in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
-   "justification": "Static-only: both differences and the -pcount term are in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.conv",
-   "justification": "n - i with i in List.range (n + 1), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
-   "justification": "Static-only: the right-hand side subtractions are in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.cornerRest",
-   "justification": "a - 1 over parts of an odd-part partition (each a >= 1), so it is exact where used (outside_corner)."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.divX",
-   "justification": "n - j * a with j <= n / a, so j a <= n and the subtraction is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
-   "justification": "n - j * a with j <= n / a, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
-   "justification": "c - 1 is evaluated only in branches with c odd (so c >= 1) or 2 <= c, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.gen",
-   "justification": "Static-only: n + 1 - a with a drawn from List.range' 1 (min (n + 1) m), so a <= n + 1 and the subtraction is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.gridArm",
-   "justification": "n - d - (v + 1)(l + 1) is evaluated only under the guard d + (v + 1)(l + 1) <= n."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.hook",
-   "justification": "l_i - j and conj l j - i are exact for (i, j) in cells l of a weakly decreasing list (j <= l_i, i <= conj l j); hook is only applied to cells in hooks, b and the outside_* theorems."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
-   "justification": "u - 1 is exact under 1 <= u."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
-   "justification": "Static-only: the corner numerators H p - 3L + O and (H+1) p - 3L - O are in Int."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.lArr",
-   "justification": "s - j with j in List.range' 1 s, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
-   "justification": "H - (A + 1)/2 with A < H, so ceil(A/2) <= A < H (or A = 0) and the subtraction is exact and >= 1."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
-   "justification": "H * H - H * H / 4 is exact (the floor of H^2/4 is <= H^2)."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
-   "justification": "Static-only: laurentA k - laurentA (k + 1) and the sign -1 are in Rat."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
-   "justification": "Static-only: the laurentE difference and the sign -1 are in Rat."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
-   "justification": "Static-only: the laurentF difference and the sign -1 are in Rat."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.mulOneMinus",
-   "justification": "n - a is evaluated only under the guard a <= n."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
-   "justification": "B - h is exact under the hypothesis h <= B."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr",
-   "justification": "Static-only: pArr s s - altArr s s is an Int subtraction."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
-   "justification": "Static-only: T(s) - 2F(s) is in Int after casts."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
-   "justification": "n - hook l 1 1: a hook length never exceeds n = |l|, so this is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
-   "justification": "n - hook l i 1 is exact, and i - 1 >= 1 under 2 <= i."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
-   "justification": "n - hook l 1 j is exact; a - [j <= a] is proved >= 1 in the second conjunct."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
-   "justification": "n - hook l i j is exact; conj l j - i, i - 1 and j - 1 are exact on cells with i, j >= 2."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.partsGen",
-   "justification": "Static-only: n + 1 - a with a <= min (n + 1) m <= n + 1, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.qWindow",
-   "justification": "M - j with j <= J; every theorem using qWindow assumes J + 32 <= M, so it is exact there."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
-   "justification": "m - j and n - j are exact since j + 32 <= m <= n; r - 1 is exact under 33 <= r."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.rArr",
-   "justification": "2u - 1 with u >= 1 is exact; c - (2u - 1) and c - 2u are guarded by explicit ifs; 1 - eps is exact under eps <= 1 (rArr_eq)."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratio",
-   "justification": "H - 1 - A with A in List.range H (A <= H - 1), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
-   "justification": "H - 1 - A is exact for A < H (the range used by ratio and tailNumAt); r - 1 at r = 0 gives r(r - 1) = 0 as intended; A/2 - r is exact for r <= A/2; n - shift is guarded by shift <= n."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.rowRest",
-   "justification": "j - 1 with j >= 2, and a - [j <= a] with a >= 1, both exact (outside_first_row proves 1 <= a - [j <= a])."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.sArr",
-   "justification": "n - 2ul is evaluated only under the guard 2ul <= n."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.sigmaConv",
-   "justification": "s - j with j <= s, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailDelta",
-   "justification": "Static-only: the difference of two tailComp values is in Int."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNum",
-   "justification": "Static-only: -unitSer n and the tailNumAt difference are in Int."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
-   "justification": "H - 1 - A with A < H, which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
-   "justification": "Static-only: the outer subtraction is in Int (tailScale * tailComp - j * scale * tailDelta)."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
-   "justification": "H - 1 - A, r - 1 and A/2 - r: exact on the ranges A < H, r <= A/2 used by tailNumDeg; r - 1 = 0 at r = 0 makes r(r - 1) = 0 as intended."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
-   "justification": "u - 1 is exact under 1 <= u."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
-   "justification": "u - 1 is exact under 1 <= u."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauConv",
-   "justification": "s - j with j in List.range' 1 s (j <= s), which is exact."
-  },
-  {
-   "kind": "nat_truncating_sub",
-   "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauSigmaExcess",
-   "justification": "Intentional truncation: 8 tauL j - sigmaL j in Nat computes max(8 tau(j) - sigma(j), 0), the positive part stated in the docstring and in claims.md; the seat recomputed the sum 199 at J = 63."
-  }
- ]
+  "schema_version": 2,
+  "target": "OddPartHooksQuZangConjectureFails",
+  "spec_module": "Challenge",
+  "sources_sha256": "523e86caf08a99bfe8c7df3b91485d53a311b9f9c775765c81f8001ee36823b5",
+  "scope": "All 83 compared pure-kernel Lean 4.35 + Mathlib theorems of OddPartHooksQuZangConjectureFails.Spec in Challenge.lean (1,014 audited declarations in Verify.lean including all 83 compared theorems across 69 .lean files / 53,000 lines total, 67 source files in sources_sha256; 90 frozen public definitions; 300 named Sanity theorems in Sanity.lean covering all 78/78 kernel binder-bearing compared theorems, with 5/83 kernel binder-free; 0 sorry in the proof library, 0 native_decide, standard axioms {propext, Classical.choice, Quot.sound} only). They prove 12 of 13 main results and 10 of 11 abstract claims unconditionally, including unconditional Spec.compD across all 644 finite endpoints 20 <= c <= 663 and unconditional Spec.compC_asymp via Cauchy saddle-point analysis without Dong-Ji Bessel asymptotics. Plus 1 documented irreducible outside-Lean barrier (U01, the thm:compC-finite six-case odd-k classifications for 3 <= k <= 13), which relies on Dong-Ji log-concavity and exact external C+GMP/Python certificates and is backed by 17 kernel-proved Lean deductions.",
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "`b 10 13 = 5` and `b 11 13 = 6`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.witness",
+      "lean_statement_sha256": "4c8d1da3611956c1660ead4c21af72210a77d456249c5de367711b8e9a1812e7",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C02",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every natural number `k` with `3 ≤ k`, `b k (k + 3) = 5` and `b (k + 1) (k + 3) = (k + 3) / 2` (natural-number floor division `⌊(k + 3)/2⌋`).",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.line",
+      "lean_statement_sha256": "4655da8c0a2457ec34b414fa6a00ce20a11b47bc8b3286c509e9cf53de768df3",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.line_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C03",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every natural number `k` with `k % 2 = 0` and `10 ≤ k`, `b k (k + 3) < b (k + 1) (k + 3)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
+      "lean_statement_sha256": "0196bb53cfe0b1dae7d238001c1fc76192b1929dd48966840517c89c98866c20",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C04",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "`¬ Conjecture17`, i.e., Qu-Zang Conjecture 1.7 is false.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conjecture17_false",
+      "lean_statement_sha256": "9a3d31f854d28a7797e45c36e37889227f3f932f71b583f039df09f7eec17338",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C05",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For all natural numbers `k` and `n`, if `k % 2 = 0`, `8 ≤ k`, `n ≠ k + 1`, and `b k n < b (k + 1) n`, then `13 ≤ n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
+      "lean_statement_sha256": "0f8a088c12e856e9613a6c5c1d4d7e27c5facfc9697a0d185fff78569b299b72",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.least_failure_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every natural number `n` with `n ≠ 9`, `b 9 n ≤ b 8 n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.k_eight",
+      "lean_statement_sha256": "4b5295bebc56ba7a62a92dd8e11dbffe6f7f970a0e9b4c72715d884e0a772bba",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.k_eight_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For all natural numbers `k` and `n` with `k % 2 = 0`, `8 ≤ k`, `k ≤ 60`, and `n ≠ k + 1`, `b k n < b (k + 1) n` holds if and only if `k + 3 ≤ n`, `(n - k) % 2 = 1`, and `n - k ≤ cmax k`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.bands",
+      "lean_statement_sha256": "b3c9a12115cbcdb3b608893525146f7cc55f87ff8150cf3169afe7bea53ba13e",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.bands_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every `n : Nat` and `l : List Nat` with `l ∈ oddParts n` and `(1, 1) ∈ cells l`, `n - hook l 1 1 = cornerRest l` and `(n - hook l 1 1) % 2 = 0`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
+      "lean_statement_sha256": "d6bbdd917b3520c1b733f4300a3d4a98fe06f59e551a814edf7668690c614b0e",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_corner_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every `n : Nat`, `l : List Nat`, and `j : Nat` with `l ∈ oddParts n`, `(1, j) ∈ cells l`, and `2 ≤ j`, `n - hook l 1 j = rowRest l j` and every `a ∈ l.drop 1` satisfies `1 ≤ a - (if j ≤ a then 1 else 0)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
+      "lean_statement_sha256": "9c81e4b28dd1f865fb77aff9e0cf10623d695e8d28411d14ac24f890f644f705",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_first_row_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every `n : Nat`, `l : List Nat`, and `i : Nat` with `l ∈ oddParts n`, `(i, 1) ∈ cells l`, and `2 ≤ i`, `n - hook l i 1 = colRest l i`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
+      "lean_statement_sha256": "bc018c87875aaedb70d7f0c94bd3b6c1050c6e5c095be2e2c604ef44f30f1fab",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_first_col_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every `n : Nat`, `l : List Nat`, and `i, j : Nat` with `l ∈ oddParts n`, `(i, j) ∈ cells l`, `2 ≤ i`, and `2 ≤ j`, `l.getD (i - 1) 0 + (conj l j - i + 1) * (j - 1) ≤ n - hook l i j`, `hook l i j + 2 ≤ n - hook l i j`, and `4 ≤ n - hook l i j`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
+      "lean_statement_sha256": "839f2b13f41e6871e2925327a654ccf6094e2170167e3266c5998849dc257b54",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.outside_interior_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every natural number `k` with `3 ≤ k`, `b k (k + 3) < b (k + 1) (k + 3)` holds if and only if `9 ≤ k`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line_iff",
+      "lean_statement_sha256": "f3e84720bdd809bd20c886d4bdac4eac25008a6ccfaf99ad0bb806c31aef39aa",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.fails_at_line_iff_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For every natural number `k` with `k % 2 = 0`, `8 ≤ k`, `13 ≠ k + 1`, and `b k 13 < b (k + 1) 13`, we have `k = 10`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
+      "lean_statement_sha256": "abe4cca2c9fb24f8bbb231e1d6f27d4a57aa355198fa3b92e23e7f11c68f5339",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.least_failure_unique_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `j` with `64 ≤ j`, `8 * tauL j ≤ sigmaL j`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_tail",
+      "lean_statement_sha256": "e2805c7d1cbf3a241a6291771fd94e15afc864a8fc77d381274c69736d139e6a",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tau_sigma_tail_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "`tauSigmaExcess 63 = 199`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tau_sigma_head",
+      "lean_statement_sha256": "709e49919947252f3be6c371949f6a41e4f72395612ae2e4ceda035f3e0a14e4",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C16",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `s` and `t` with `s ≤ t`, `pcount s ≤ pcount t`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pcount_mono",
+      "lean_statement_sha256": "81af345dce359c1e897a5f48e09519e682dea335ac4b51ff1d7f9e357302e039",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.pcount_mono_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C17",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `Tcount s = tauConv s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Tcount_eq_sum_tau",
+      "lean_statement_sha256": "d4a6b25c2ef9dc60dfafeede2497fd14d8271b4903394e4709043a58bcbb3f0b",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Tcount_eq_sum_tau_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C18",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `s * pcount s = sigmaConv s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.mul_pcount_eq_sum_sigma",
+      "lean_statement_sha256": "b67991835eadf7186a83710403e067954c4c82330900282677eab1b28c44f1a0",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.mul_pcount_eq_sum_sigma_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C19",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `8 * Tcount s ≤ (s + 199) * pcount s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.eight_T_le",
+      "lean_statement_sha256": "c9aa49f716a906bcaeaa7367da9763d38e3ada7400ec4eef837e7e784c0be314",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.eight_T_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C20",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `s` with `332 ≤ s`, `5 * Tcount s < s * pcount s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.five_T_lt",
+      "lean_statement_sha256": "c847f772bfea15912b00b81d0f94e0786196478fbe4cd3aaf07877d2f4dd0000",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.five_T_lt_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C21",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `Ccount (2 * s + 1) ≤ pcount s + 2 * Tcount s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccount_odd_le",
+      "lean_statement_sha256": "902511e8eef7dc2c1d9691dcd35c030ac3ab64f6b37f7006d8acdee5ff515d6b",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Ccount_odd_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C22",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `H` and `c` with `H % 2 = 0`, `Plin H c = (pcount (c / 2) : Int) * ((H / 2 : Nat) : Int) - (Tcount (c / 2) : Int) - (Fcount (c / 2) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
+      "lean_statement_sha256": "0e9f7b03d4c957241fa5baaada5d2aabcafa82bedcd9af6f3ffc7cce526207ad",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Plin_even_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C23",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `H` and `c` with `H % 2 = 1`, `Plin H c = (pcount (c / 2) : Int) * (((H + 1) / 2 : Nat) : Int) - 2 * (Tcount (c / 2) : Int) + (Fcount (c / 2) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
+      "lean_statement_sha256": "417335c7a1557568bb3942a579416c03715c32aaf126dc08aea4798b4302c79d",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Plin_odd_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C24",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `c`, `Ccol c = Ccount c`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Ccol_eq_Ccount",
+      "lean_statement_sha256": "74ab553b12757e4ec9f4558d5ee3167dc827058b46448d10a61959bb44962b08",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Ccol_eq_Ccount_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C25",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For all natural numbers `c` and `H` with `c ≤ H` and `1 ≤ H`, `(b H (H + c) : Int) = (if c % 2 = 0 then Plin H c else 0) + (Rrow (H % 2) c : Int) + (Ccount c : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB",
+      "lean_statement_sha256": "21a3feea2301708be91b1d71b758963b5da34a64129ce258e1cc8bd41203a210",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C26",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `c` with `2 ≤ c`, `(b (c - 1) (2 * c - 1) : Int) = (if c % 2 = 0 then Plin (c - 1) c else 0) + (Rrow ((c - 1) % 2) c : Int) + (Ccount c : Int) + (if c % 2 = 0 then 1 else -1)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
+      "lean_statement_sha256": "292abc11c7040b301ff41acb1457b9cff22e92d90fb80e68890e7d146a415883",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_sharp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C27",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `c` and `H` with `c % 2 = 1` and `c ≤ H`, `b (H + 2) (H + 2 + c) = b H (H + c)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
+      "lean_statement_sha256": "93efe9464a632adfc11aeb63eb24388e384f6983b6b721efd5ce24b4cef54874",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_odd_parity_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C28",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `c` and `H` with `c % 2 = 0`, `c ≤ H`, and `1 ≤ H`, `(b (H + 2) (H + 2 + c) : Int) = (b H (H + c) : Int) + (pcount (c / 2) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
+      "lean_statement_sha256": "0fd02b43eecd9985a1dd0d459e955e34b525a9d7ea04a78033d2a61f0268396d",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compB_even_affine_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C29",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `c`, `Rrow 1 c ≤ Rrow 0 (c + 1)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_one_le_zero",
+      "lean_statement_sha256": "5323052d80218ae20de8aec73f8ea70be0cf659a3a4fba01d29861565c523668",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_one_le_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C30",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `Rrow 0 (2 * s + 1) ≤ Rrow 1 (2 * s) + pcount s + Tcount s`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Rrow_odd_excess_le",
+      "lean_statement_sha256": "77ff35b1f7b3804c37350e780028dfe0f59ea7e7f2663fa508610251a382d53e",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_odd_excess_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C31",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s` with `332 ≤ s`, `b (2 * s + 2) (4 * s + 3) < b (2 * s + 3) (4 * s + 3)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_endpoint",
+      "lean_statement_sha256": "604748aabc2575c59b528033c70184db4772470f886a2f0ebcacc7c7566dcc4a",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_odd_endpoint_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C32",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s` with `332 ≤ s`, `b (2 * s + 1) (4 * s) ≤ b (2 * s) (4 * s)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_endpoint",
+      "lean_statement_sha256": "fbf4951c543bd690742cbdaaebbddbc673c2be93f2237bf4241056800b0a56fb",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_endpoint_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C33",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `c` and `k` with `c % 2 = 1` and `c ≤ k`, `(b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) - (pcount (c / 2) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
+      "lean_statement_sha256": "2bb079f8898e77b973837165788a15fd70368dc78a64815cc2c669032a0dbc5b",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_odd_step_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C34",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `c` and `k` with `c % 2 = 0`, `2 ≤ c`, and `c ≤ k`, `(b (k + 2) (k + 2 + c) : Int) - (b (k + 3) (k + 2 + c) : Int) = (b k (k + c) : Int) - (b (k + 1) (k + c) : Int) + (pcount (c / 2) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
+      "lean_statement_sha256": "38153f34b1cefa5ced7b1fa1e02576e9fcf2a83f3f5e9efb9be0801d3cd49e66",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_step_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C35",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `20 ≤ k`, `1 ≤ c`, `c ≤ k`, and `CompDEndpointAt c`, `b k (k + c) < b (k + 1) (k + c)` holds if and only if `c % 2 = 1`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
+      "lean_statement_sha256": "cfdec891b4ba724e3da81662e112c046e248286ef1481a9063b6d85f7917a414",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_of_endpoints_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C36",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `c % 2 = 0`, `2 ≤ c`, `c ≤ k`, and `CompDEndpointAt c`, `b (k + 1) (k + c) ≤ b k (k + c)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
+      "lean_statement_sha256": "0a027b6440e4e1d26c224a49334181205369061f7b25aa52d9a7992826be486b",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_of_endpoints_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C37",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `m` with `9 ≤ m` and `CompDEndpointAt (2 * m + 1)`, `b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag_of_endpoints",
+      "lean_statement_sha256": "773b99fed6f78003797edeaf17616a1b55e21129924a8dfbd28ddf34a89eb893",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_diag_of_endpoints_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C38",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `n`, `0 < qodd n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_pos",
+      "lean_statement_sha256": "14505d745dba86c50a953e0630ffab1a2edc0d4ac3046af77d8e45dc1fc47e26",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Rrow_one_le_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C39",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `j, m, n` with `j + 32 ≤ m`, `m ≤ n`, and `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, we have `qodd (m - j) * qodd n ≤ qodd (n - j) * qodd m`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
+      "lean_statement_sha256": "a7276c89a59a4670d404d273be52186df2e460ce70f056bee848b68f66150bca",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.qodd_ratio_mono_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C40",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k, C, M, J, n` with `1 ≤ k`, `J + 32 ≤ M`, `M ≤ n`, `C * qodd M < qWindow M J`, `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, and `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`, we have `b k n < b (k + 1) n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
+      "lean_statement_sha256": "d1c9673153ad1b27b8a9f6c30b182e2e04e3371de44a90165f747edff82a8906",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_tail_neg_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C41",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k, C, M, J, c0, Nstar, n` with `1 ≤ k`, `J + 32 ≤ M`, `Nstar ≤ M`, `C * qodd M < qWindow M J`, `∀ r : Nat, 33 ≤ r → r < n → qodd (r - 1) * qodd (r + 1) ≤ qodd r * qodd r`, `M ≤ n → 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`, and `∀ m : Nat, m < M → (b k m < b (k + 1) m ↔ ((k + 1 ≤ m ∧ m ≤ k + c0 ∧ (m - k) % 2 = 1) ∨ Nstar ≤ m))`, we have `b k n < b (k + 1) n ↔ ((k + 1 ≤ n ∧ n ≤ k + c0 ∧ (n - k) % 2 = 1) ∨ Nstar ≤ n)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
+      "lean_statement_sha256": "a443f90f77a9ef35265bc1f34c76983d1ee5b12f4036ccaa8ade8d63c264acac",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_neg_set_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C42",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every `a : Nat → Int` and natural numbers `h, r, B` with `1 ≤ h`, `h ≤ B`, `∀ n : Nat, B ≤ n → 0 ≤ bdiffIter h r a n`, `∀ t : Nat, 1 ≤ t → t < r → ∀ n : Nat, B - h ≤ n → n < B → 0 ≤ bdiffIter h t a n`, and `∀ n : Nat, n < B → 0 ≤ a n`, we have `∀ n : Nat, 0 ≤ a n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
+      "lean_statement_sha256": "3a67c8665622c2af2b68665278f9041f5335adc3a35d5d4b87e5828960eeeb4f",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.nonneg_of_bdiff_cert_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C43",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `m` and `s` with `s ≤ m`, `pArr m s = (pcount s : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.pArr_eq",
+      "lean_statement_sha256": "93c561b4c2fe54c8f6bc3c2dd66ec76c16d04054de18d989eb1346ad476239f4",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.pArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C44",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `altArr s s = (pcount s : Int) - 2 * ((Tcount s : Int) - 2 * (Fcount s : Int))`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
+      "lean_statement_sha256": "9b53be3db427ea1264569b5918e3f3e1daafef3267776e6cae1866e46ecf5ae7",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.altArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C45",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `oArr s = (Tcount s : Int) - 2 * (Fcount s : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
+      "lean_statement_sha256": "b0deaa40d87a09b414f9bb726688bd7ef3198c152ff8adc137dad82bef4744ad",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.oArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C46",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `s`, `lArr s = (Tcount s : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.lArr_eq",
+      "lean_statement_sha256": "04417798d501aec7a277e6a4d0e663cf9367551817b2ea5ec4b3cf1acc614587",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.lArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C47",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `c`, `cArr c = (Ccount c : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.cArr_eq",
+      "lean_statement_sha256": "922b92bf64ecab6b1f9924881005c4b65c18eb14e31f030a68ce3dc2867b0243",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.cArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C48",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `ε` and `c` with `ε ≤ 1`, `rArr ε c = (Rrow ε c : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.rArr_eq",
+      "lean_statement_sha256": "d3c8584f96de171d4168ecdc788931a358aacb4c1eac53789457c5ff15ae9508",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.rArr_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C49",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `H` and `c` with `max c 1 ≤ H`, `img01 H c = (b H (H + c) : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.img01_eq",
+      "lean_statement_sha256": "e4a18737d132915fcc18114798babb4cf5b68484f4e7e7c9a36b3a9147f9bbb8",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.img01_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C50",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `c`, `endpointCheck c = true` holds if and only if `CompDEndpointAt c`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck_iff",
+      "lean_statement_sha256": "f9de4795aa839c4bcba7090769c2b6a6c58181bec45b5c9c8a365d8c11442092",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.endpointCheck_iff_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C51",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `c` with `c ≤ 19`, `CompDEndpointAt c`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint_le19",
+      "lean_statement_sha256": "a999f59781f80ff09ad6dea8a77b01424129e527aa04416a74501a0c6891060d",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_endpoint_le19_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C52",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `H` and `n` with `1 ≤ H`, `(b H n : Int) = conv (fun m => (qodd m : Int)) (ratio H) n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.b_eq_conv_ratio",
+      "lean_statement_sha256": "90c3f9e3f68295eb86f89cc94dbc67086cfb2a19736e242c1e7f5e41b23e7bc4",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.b_eq_conv_ratio_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C53",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `n`, `(qodd n : Int) = conv (fun m => (qBig m : Int)) tFive n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.qodd_eq_conv_qBig",
+      "lean_statement_sha256": "3f8b21db1beb33c3115e4d413f6b4bba4787c2e09bb2cb0235ef08e20a54b160",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.qodd_eq_conv_qBig_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C54",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `k, C, n` with `1 ≤ k`, `conv (fun m => (qBig m : Int)) (Gmaj k C) n = (C : Int) * (qodd n : Int) - (Qsum n : Int) - 2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int))`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
+      "lean_statement_sha256": "03a47b4fe39c48e2f6466147477abd519fa376100b86a928b4c98e144fcceed1",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.conv_qBig_Gmaj_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C55",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k, C, n` with `1 ≤ k` and `∀ m : Nat, m ≤ n → 0 ≤ Gmaj k C m`, we have `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
+      "lean_statement_sha256": "4e4482a782a22721c7e48bdee7f177bb37c95976245a68fd6d0226b224f71f77",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_maj_of_Gmaj_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C56",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `h` and `d`, `((List.range (d + 1)).map (fun r => (if r % 2 = 0 then (1 : Rat) else -1) * ((binom (h + d) d : Nat) : Rat) * ((binom d r : Nat) : Rat) / ((h + 1 + r : Nat) : Rat))).sum = 1 / ((h + d + 1 : Nat) : Rat)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
+      "lean_statement_sha256": "25cf7ce39da0c1ff33f392d2578141f452be02b9db020a1c6cfa73b0490be0bd",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.beta_sum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C57",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `d` and `j` with `j < d`, `((List.range (d + 1)).map (fun r => (if r % 2 = 0 then (1 : Int) else -1) * (binom d r : Int) * (r : Int) ^ j)).sum = 0`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
+      "lean_statement_sha256": "0f1b3d5be8eeb886b5dc21162e39ec5d0466dd93adc6d4a5ba239e5386b25b69",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.alt_binom_pow_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C58",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `l, d, n`, `gridArm l d n = gridRef l d n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.grid_collapse",
+      "lean_statement_sha256": "2686533376b158b4b60fc82245da1c725128d3beec37ce831b46b10187993498",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.grid_collapse_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C59",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentA k - laurentA (k + 1) = eqDa (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
+      "lean_statement_sha256": "39a7df5f30f9d1203e8ec273bd6f0d9ee06a625f49a6ce113e9d9b425762f98c",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_Da_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C60",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentE k - laurentE (k + 1) = eqDe (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
+      "lean_statement_sha256": "cb436ef8dbdad1bad09cc59a2d21ca9149fc286840088990403a1a8e13df528f",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_De_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C61",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For every natural number `k` with `1 ≤ k`, `laurentF k - laurentF (k + 1) = eqDf (if k % 2 = 0 then (1 : Rat) else -1) (k : Rat)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
+      "lean_statement_sha256": "a558acb6e7e05ae4b8162a04545537be19f34f7f185cfb3373fc53c7d36058a9",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.laurent_Df_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C62",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `0 < k` and `y ≠ 0`, `k * (k + 1) * y * Fk k c y = -(k * (k + 1) * y * y - (k * (k + 1) - c) * y + (k / 2 + 1 / 6))`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
+      "lean_statement_sha256": "86459e0f2196dd21f869beb20898efc0980dcd8d5f339b061e6d5a63c9d91f81",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_quadratic_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C63",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `3 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `0 < Fk k c (1 / 2)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
+      "lean_statement_sha256": "4fe0371b4c5c9ce97004472ad52ce380216a773c04231b47fa9d9c0c3d475438",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_half_pos_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C64",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y, y' : α` with `4 ≤ k`, `1 / 2 ≤ y`, and `y ≤ y'`, `(y' - y) / 2 ≤ Fk k c y - Fk k c y'`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
+      "lean_statement_sha256": "5a910747210676ddca938dc096e8fb75409a7393da29ad5653189ace6dcda86d",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_slope_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C65",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `2 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `144 * (k * k * k) * (k * (k + 1)) * y2 k c * Fk k c (y2 k c) = -((36 - 72 * c) * (k * k) + (132 * c - 11) * k + (144 * c * c - 24 * c + 1))`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2",
+      "lean_statement_sha256": "2757c2de9ccba26a2da12f3d07f5e2c105ef58b0f647dada29744c83bac58ca6",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_y2_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C66",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `5 ≤ k`, `0 ≤ c`, and `c ≤ 1`, `-1 / (k * k * k) ≤ Fk k c (y2 k c)` and `Fk k c (y2 k c) ≤ 1 / (k * k * k)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
+      "lean_statement_sha256": "bb6fbb38be2711ed1ff804814b05fd254bd7111f7f84a611357f7f41bc83e84a",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Fk_y2_small_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C67",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `5 ≤ k`, `0 ≤ c`, `c ≤ 1`, `1 / 2 ≤ y`, and `Fk k c y = 0`, `y2 k c - 2 / (k * k * k) ≤ y` and `y ≤ y2 k c + 2 / (k * k * k)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
+      "lean_statement_sha256": "89acfffbe8bcb20ba41bbd7e53d116fc78b874eaf1f9e5df1bff97cac954f9bd",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.root_near_y2_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C68",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c : α` with `0 < k`, `(k + 1) / k * (y2 k c * y2 k c) = 1 - (7 / 12 + 2 * c) / (k * k) + (1 / 3 - c) / (k * k * k) + (c * c + 5 * c / 6 - 11 / 144) / (k * k * k * k) + (c * c - c / 6 + 1 / 144) / (k * k * k * k * k)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
+      "lean_statement_sha256": "c5a633232eef3613f9950b5233d5677d92278c2fa6bc903d378dae39a3dfe485",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.nstar_coeff_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C69",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "Over any linearly ordered field `α` (`Lean.Grind.Field α`, `LE α`, `LT α`, `Std.IsLinearOrder α`, `Std.LawfulOrderLT α`, `Lean.Grind.OrderedRing α`) and `k, c, y : α` with `0 < k` and `y ≠ 0`, `2 * (eqDa (-1) k * (k * (k + 1) * y + 1 / 2 + c) + eqDe (-1) k + eqDf (-1) k / (k * (k + 1) * y)) = Fk k c y + 1 / (12 * (k * (k + 1)) * (k * (k + 1)) * y)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
+      "lean_statement_sha256": "1e6b64357349a3d23127a77148ab4d1f48e1ae2e1b89091b0ec4e6f9f0ab7052",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.crossing_main_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C70",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "`Gser 5 = Gmaj` as functions `Nat → Nat → Nat → Int`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_five",
+      "lean_statement_sha256": "32c74f4fabe68dbfc2751464ca895ece2acf5346ad35eeb490571ecf643d88c9",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C71",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `u, h, k, C, n` with `1 ≤ u`, `1 ≤ h`, and `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `bdiffIter h (u - 1) (Gser u k C) n = (C : Int) * divX h (tailPoly u h) n + tailCompSum u h k n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
+      "lean_statement_sha256": "3c7031097a4081b816c99f52c56c2f231ca18f78b0e456d8d8cf4dfcf53a1a7f",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_decomp_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C72",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `u, h, k, C, B, i, j` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, and `u * h + tailNumDeg k ≤ B`, `(tailScale h k : Int) * bdiffIter h (u - 1) (Gser u k C) (B + i + h * j) = (tailScale h k : Int) * (C : Int) * divX h (tailPoly u h) (B + i) + tailPhiSum u h k B i j + (j : Int) * tailSlope u h k B i`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
+      "lean_statement_sha256": "c116e0e452a6e7409f8d303928caf328714af599f83c3f0ce0e66453434559d9",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_residue_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C73",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `k, C, n`, `bdiffIter 315 4 (Gmaj k C) n = (C : Int) * divX 315 (tailPoly 5 315) n + tailCompSum 5 315 k n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp_Gmaj",
+      "lean_statement_sha256": "65ef695e81818affdd37a206a72b2333aaa970c643e18f9383c0d40bbcddc3c9",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_decomp_Gmaj_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C74",
+      "is_main": false,
+      "role": "supporting",
+      "informal_statement": "For all natural numbers `k, C, B, i, j` with `5 * 315 + tailNumDeg k ≤ B`, `(tailScale 315 k : Int) * bdiffIter 315 4 (Gmaj k C) (B + i + 315 * j) = (tailScale 315 k : Int) * (C : Int) * divX 315 (tailPoly 5 315) (B + i) + tailPhiSum 5 315 k B i j + (j : Int) * tailSlope 5 315 k B i`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.tail_residue_Gmaj",
+      "lean_statement_sha256": "62eb6a522fe266110d73a89389af5d7b0e0e2f5165202c63a71373b10a7c4ef9",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.tail_residue_Gmaj_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C75",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `u, h, k, C, B` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, and `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, we have `∀ n : Nat, B ≤ n → 0 ≤ bdiffIter h (u - 1) (Gser u k C) n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
+      "lean_statement_sha256": "7aba72ecc9a87186a05412bf8b56d75caab62e7299aa5def36c8885bd67c860c",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.htail_of_tail_checks_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C76",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `u, h, k, C, B` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, `∀ t : Nat, 1 ≤ t → t < u - 1 → ∀ m : Nat, B - h ≤ m → m < B → 0 ≤ bdiffIter h t (Gser u k C) m`, and `∀ m : Nat, m < B → 0 ≤ Gser u k C m`, we have `∀ n : Nat, 0 ≤ Gser u k C n`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
+      "lean_statement_sha256": "0d00013c3d3fbaa77469a852e7c7734f103d99ebb89f1f8fa29a79bee1d24834",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.Gser_nonneg_of_tail_checks_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C77",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `u, h, k, C, B, n` with `1 ≤ u`, `1 ≤ h`, `∀ t : Nat, t < u → h % (2 * t + 1) = 0`, `1 ≤ k`, `u * h + tailNumDeg k ≤ B`, `∀ i : Nat, i < h → tailSlope u h k B i = 0`, `∀ i : Nat, i < h → 0 ≤ tailMin u h k C B i`, `∀ t : Nat, 1 ≤ t → t < u - 1 → ∀ m : Nat, B - h ≤ m → m < B → 0 ≤ bdiffIter h t (Gser u k C) m`, and `∀ m : Nat, m < B → 0 ≤ Gser u k C m`, we have `2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤ (C : Int) * (qodd n : Int) - (Qsum n : Int)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
+      "lean_statement_sha256": "7759ad7e85a49fe35ddbca2e88d6bee86724b9cdb61aad126d512597eaa65ba3",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compC_maj_of_tail_checks_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C78",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `c`, `CompDEndpointAt c` holds unconditionally in the Lean 4 kernel (discharging all `644` finite complements `20 ≤ c ≤ 663` as well as `c ≤ 19` and `c ≥ 664`).",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_endpoint",
+      "lean_statement_sha256": "8b795d201aca8a6cf954174e0257b51e2f50bce86e6941157cddb148c40899e9",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_endpoint_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C79",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `20 ≤ k`, `1 ≤ c`, and `c ≤ k`, `b k (k + c) < b (k + 1) (k + c)` holds if and only if `c % 2 = 1`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD",
+      "lean_statement_sha256": "9239e9cf1490634a2869fe14b005363899eea82bd0201d1982e87fc3029aa908",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C80",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For all natural numbers `k` and `c` with `k % 2 = 0`, `c % 2 = 0`, `2 ≤ c`, and `c ≤ k`, `b (k + 1) (k + c) ≤ b k (k + c)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+      "lean_statement_sha256": "6128ceb921e3bf373d963243a87e532425bb92e8ae508e4e978bd75ee2f7b631",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_even_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C81",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `m` with `9 ≤ m`, `b (2 * m + 2) (4 * m + 3) < b (2 * m + 3) (4 * m + 3)`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compD_diag",
+      "lean_statement_sha256": "554cd1a048f4e2bc4049a939946a3de0ec8eded74b8028764410f2425bca0dd1",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.compD_diag_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C82",
+      "is_main": false,
+      "role": "compound_core",
+      "informal_statement": "For every natural number `k` with `5 ≤ k`, there exists `y0 : ℝ` such that `1 / 2 ≤ y0`, `y0 ≤ 1`, `FkReal k y0 = 0`, and every `y : ℝ` with `1 / 2 ≤ y` and `FkReal k y = 0` satisfies `y = y0`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+      "lean_statement_sha256": "4196a541ebf3b48df04e6cffcd426d5aa9cf5ed3d9da63e997962b96c4c4cd10",
+      "nonvacuous_witness": "OddPartHooksQuZangConjectureFails.Sanity.FkReal_unique_root_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C83",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "There exist `k0 : Nat` and `C_W, C_N : ℝ` with `5 ≤ k0`, `0 < C_W`, and `0 < C_N` such that for every `k : Nat` with `k % 2 = 1` and `k0 ≤ k`, there exists `y0 : ℝ` with `1 / 2 ≤ y0`, `y0 ≤ 1`, `FkReal k y0 = 0`, and uniqueness `∀ y : ℝ, 1 / 2 ≤ y → FkReal k y = 0 → y = y0`; for every `n : Nat`, `1 / 2 ≤ crossingY k n` and `crossingY k n < y0 - C_W / (k : ℝ) ^ 3` imply `b (k + 1) n < b k n`, and `y0 + C_W / (k : ℝ) ^ 3 < crossingY k n` implies `b k n < b (k + 1) n`; and there exists `Nstar : Nat` with `1 ≤ Nstar`, `b (k + 1) (Nstar - 1) ≤ b k (Nstar - 1)`, `∀ n : Nat, Nstar ≤ n → b k n < b (k + 1) n`, `crossingY k (Nstar - 1) ≤ y0 + C_W / (k : ℝ) ^ 3`, `y0 - C_W / (k : ℝ) ^ 3 ≤ crossingY k Nstar`, and `|(Nstar : ℝ) / ((Real.pi ^ 2 / 12) * (k : ℝ) ^ 3 * ((k : ℝ) + 1)) - (1 - (7 / 12 + 6 / Real.pi ^ 2) / (k : ℝ) ^ 2)| ≤ C_N / (k : ℝ) ^ 3`.",
+      "lean_theorem": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "lean_statement_sha256": "42e0ec16de884d674c6f7b30692e929c39d2dbd96824180b826309c332314686",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "U01",
+      "is_main": true,
+      "role": "outside_lean_barrier",
+      "informal_statement": "For each fixed odd `k ∈ {3, 5, 7, 9, 11, 13}`, the negative set `{n ≥ 0 : b(k, n) < b(k + 1, n)}` equals the union of the finite odd-complement band `{k + c : c odd, 1 ≤ c ≤ c^0(k)}` and the infinite tail `{n ≥ N^*(k)}` where `(N^*(3), N^*(5), N^*(7), N^*(9), N^*(11), N^*(13)) = (82, 587, 2202, 5908, 13009, 25122)`.",
+      "lean_theorem": "",
+      "fidelity": "unformalized",
+      "counts_as_lean": false,
+      "outside_lean_class": "external_literature_not_in_mathlib",
+      "outside_lean_barrier": "The six concrete odd-k negative-set evaluations of thm:compC-finite (k in {3, 5, 7, 9, 11, 13}, N*(k) = 82, 587, 2202, 5908, 13009, 25122) are not kernel-proved. (1) external_literature_not_in_mathlib: they need log-concavity q(r - 1) q(r + 1) <= q(r)^2 for all r >= 33, proved by Dong and Ji (J. Number Theory 260, 2024, Section 5, doi:10.1016/j.jnt.2024.01.002, arXiv:2303.05243) via Hua's Rademacher-Bessel series for q(n), which is not in Mathlib; in Lean it enters only as the explicit hypothesis hLC of Spec.qodd_ratio_mono, Spec.compC_tail_neg and Spec.compC_neg_set (the range r >= 33 is sharp: it fails at r = 32). (2) external_compute_scale: they need exact multi-precision integer evaluation (q(30,000) has 440 bits / 133 decimal digits) of the certificate cutoff prefix 0 <= n < M = 30,000 (Spec.compC_neg_set requires M >= N*(13) = 25,122; computing q(0..30,000) takes over 5.6e6 pentagonal-recurrence terms plus marked-row convolutions), the M = 30,000 ratio floors, and the step-315 periodic-residue checks (tailSlope 5 315 k B i = 0, tailMin >= 0 for 0 <= i < 315, boundary blocks of orders 1 <= t <= 3, prefix 0 <= m < B with B in {1890, 2205}, tailScale 315 13 = 2288), evaluated outside the kernel in exact C+GMP/Python arithmetic. All 17 deductions from these inputs (C38-C42, C52-C55, C70-C77) are kernel-proved."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fcount",
+      "justification": "Nat floor division nu.length / 2 by the positive literal 2 is the intended floor(len/2) in F(s)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk",
+      "justification": "Grind-field divisions by k (k + 1) y and k (k + 1); the theorems that use Fk assume 0 < k or k >= 3, 4, 5 and y != 0 or y >= 1/2 (or evaluate at y = 1/2 or y = y2 > 0), so no x/0 = 0 junk value enters."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
+      "justification": "Divides by k (k + 1) y and pi^2 k (k + 1); every use (FkReal_unique_root, compC_asymp) has k >= 5 and y >= 1/2 > 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root",
+      "justification": "Only the literal 1/2 appears, and FkReal is evaluated at k >= 5, y >= 1/2, so its denominators are positive."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_half_pos",
+      "justification": "Evaluated at y = 1/2 with k >= 3, so k (k + 1) (1/2) > 0; 1/2 is a literal division by 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_quadratic",
+      "justification": "Hypotheses 0 < k and y != 0 make k (k + 1) y nonzero in an ordered field, so the identity concerns genuine division."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_slope",
+      "justification": "k >= 4 and y, y' >= 1/2 make every denominator k (k + 1) y positive; (y' - y)/2 is division by the literal 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Fk_y2_small",
+      "justification": "k >= 5 makes k^3 > 0 and y2 > 0, so the +/- 1/(k k k) bounds and Fk(y2) use nonzero denominators."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin",
+      "justification": "Int.ediv by the positive literal 2 is the intended floor((H + 1 - len - 2 nu_1)/2), also for negative numerators; c / 2 is the intended Nat floor s = floor(c/2)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
+      "justification": "Nat floors c / 2 and H / 2 by the literal 2; H / 2 is exact under H % 2 = 0, and c / 2 is the intended floor for arbitrary c (the seat checked odd c too)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
+      "justification": "Nat floors c / 2 and (H + 1) / 2 by the literal 2; (H + 1) / 2 is exact under H % 2 = 1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
+      "justification": "Rat denominators h + 1 + r >= 1 and h + d + 1 >= 1, so no Rat division by zero."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.cArr",
+      "justification": "Nat floor (c + 1) / 2 by the literal 2 bounds the range 2s < c, which is the intended index set of C(c) = sum_{2s<c} p(s) d_odd(c - 2s)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
+      "justification": "c / 2 by the literal 2 is exact under the hypothesis c % 2 = 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "justification": "Divisions 1/2, C_W/k^3, C_N/k^3, pi^2/12, 7/12, 6/pi^2, /k^2 all have positive denominators because k >= k0 >= 5 and pi > 0; the Nstar normalization divides by (pi^2/12) k^3 (k + 1) > 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
+      "justification": "c / 2 by the literal 2 is exact under c % 2 = 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
+      "justification": "c / 2 by the literal 2 under c % 2 = 1 is the intended floor (c - 1)/2, as the docstring states p((c - 1)/2)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+      "justification": "Divides by Real.pi ^ 2 > 0 and by k (k + 1), which is positive for every k used in compC_asymp (k >= k0 >= 5)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossing_main",
+      "justification": "Hypotheses 0 < k and y != 0 make k (k + 1) y and 12 (k (k + 1))^2 y nonzero."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.divX",
+      "justification": "n / a sets the range bound; every theorem-level caller passes a >= 1 (m + 1, 2u + 1, 2(l + 1), 2(H - 1 - A + 1 + r) >= 2, h >= 1, s in tailDenoms k with s >= 1), so the n / 0 = 0 branch is never used."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
+      "justification": "n / a with a = m + 1 >= 1 in every use (altArr), so the n / 0 branch is unreachable."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDa",
+      "justification": "Grind-field division by 2 k (k + 1); every theorem using eqDa assumes 0 < k (crossing_main) or uses k >= 1 cast to Rat (laurent_Da), so the denominator is nonzero."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDe",
+      "justification": "Divisions by the literal 2 and through eqDa, whose denominator is nonzero under the users 0 < k / k >= 1 hypotheses."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.eqDf",
+      "justification": "Divisions by the literals 4, 24, 12 and through eqDa; the denominators are nonzero in every theorem that uses it."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
+      "justification": "c / 2 by the literal 2 is exact inside the c % 2 = 0 branch; Int.ediv by 2 of the corner numerators is exact (img01_eq pins img01 H c = b H (H + c), and the seat confirmed this for H <= 12, c <= 6)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
+      "justification": "The Rat denominator 2 (H - ceil(A/2)) is at least 2 for A < H, so there is no division by zero; (A + 1) / 2 is the intended Nat ceil(A/2)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentE",
+      "justification": "Rat division by the literal 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
+      "justification": "Rat divisions by the literals 6 and 12; H * H / 4 is the intended Nat floor floor(H^2/4)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.line",
+      "justification": "(k + 3) / 2 is the intended Nat floor, stated explicitly as floor((k + 3)/2) in the informal claim ledger; the seat checked it exactly for 3 <= k <= 61."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.nstar_coeff",
+      "justification": "Hypothesis 0 < k makes k, k^2, ..., k^5 nonzero; the remaining divisions are by literals 12, 3, 6, 144."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr",
+      "justification": "Int.ediv by 2 of pArr s s - altArr s s = 2 O(s) is exact (oArr_eq)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratio",
+      "justification": "A / 2 by the literal 2 is the intended floor d = floor(A/2); the divX stride 2(H - 1 - A + 1 + r) is at least 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
+      "justification": "A / 2 is the intended floor d; (n - shift) / 2 is exact under the explicit guard (n - shift) % 2 = 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.root_near_y2",
+      "justification": "k >= 5 and y >= 1/2 make all denominators of Fk positive; 2/(k k k) has denominator k^3 > 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
+      "justification": "A / 2 by the literal 2 is the intended floor floor(A/2) bounding r."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumDeg",
+      "justification": "A / 2 by the literal 2 is the intended floor bounding r in the degree maximum."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPer",
+      "justification": "s / Nat.gcd s h is exact because gcd(s, h) divides s, and gcd(s, h) >= 1 for every s >= 1 in tailDenoms k."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
+      "justification": "tailScale h k / tailPer h s is exact: tailScale is the lcm of the tailPer values, each tailPer h s >= 1 and divides it (the seat checked h in {1, 3, 15, 315}, k <= 17)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailSlope",
+      "justification": "tailScale h k / tailPer h s is exact for every s in tailDenoms k (the lcm is divisible by each factor, and each factor is >= 1)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
+      "justification": "A / 2 by the literal 2 is the intended floor d = floor(A/2) in the degree bound 2d + r(r-1) + m0 E + 2(hd + r(d - r))."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.y2",
+      "justification": "Divisions by 2 k and k * k, nonzero under the 0 < k / k >= 2, 5 hypotheses of Fk_y2, Fk_y2_small, root_near_y2, nstar_coeff."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.crossingY",
+      "justification": "Real.sqrt (12 * (n : R) / Real.pi ^ 2): n : Nat gives 12 n / pi^2 >= 0, so the negative-argument junk branch (x < 0 maps to 0) is never reached; the value is the genuine square root."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
+      "justification": "a % 2 == 0 selects even a, and x % 2 tests part parity: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.CompDEndpointAt",
+      "justification": "c % 2 = 1 is a parity test by the literal 2 that selects the odd or even endpoint branch."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Conjecture17",
+      "justification": "k % 2 = 0 encodes \"k even\" exactly as in Qu-Zang Conjecture 1.7."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
+      "justification": "h % (2t + 1) = 0 encodes (2t + 1) | h; the modulus 2t + 1 >= 1, so % 0 never occurs."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
+      "justification": "H % 2 = 0 is the evenness hypothesis (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
+      "justification": "H % 2 = 1 is the oddness hypothesis (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
+      "justification": "x % 2 tests part parity, and (e.length + eps + j) % 2 == 0 is the parity constraint: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
+      "justification": "r % 2 = 0 selects the sign (-1)^r: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+      "justification": "k % 2 = 0 (even k) and (n - k) % 2 = 1 (odd complement, evaluated under k + 3 <= n): literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
+      "justification": "r % 2 = 0 selects the sign (-1)^r: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB",
+      "justification": "c % 2 = 0 selects the Plin term, and H % 2 selects R_eps: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_even_affine",
+      "justification": "c % 2 = 0 is the even-complement hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_odd_parity",
+      "justification": "c % 2 = 1 is the odd-complement hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
+      "justification": "c % 2 selects the +1/-1 correction and (c - 1) % 2 selects R_eps: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "justification": "k % 2 = 1 restricts to odd k, matching the odd-k crossing claim."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
+      "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
+      "justification": "(m - k) % 2 = 1 and (n - k) % 2 = 1 encode odd complements, evaluated only together with k + 1 <= m or n."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD",
+      "justification": "k % 2 = 0 and c % 2 = 1: parity by the literal 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even",
+      "justification": "k % 2 = 0 and c % 2 = 0: parity hypotheses."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_of_endpoints",
+      "justification": "k % 2 = 0 and c % 2 = 0: parity hypotheses."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
+      "justification": "c % 2 = 0 is the even-complement hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
+      "justification": "c % 2 = 1 is the odd-complement hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_of_endpoints",
+      "justification": "k % 2 = 0 hypothesis and c % 2 = 1 in the biconditional: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
+      "justification": "j % 2 = 0 selects the alternating sign (-1)^j."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.doddL",
+      "justification": "d % 2 == 1 (odd divisor) and N % d == 0 with d in List.range' 1 N, so d >= 1 and there is no % 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
+      "justification": "c % 2 = 1 selects the odd or even endpoint branch (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.fails_at_line",
+      "justification": "k % 2 = 0 is the evenness hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.gridRef",
+      "justification": "n % (l + d + 1) = 0 has modulus l + d + 1 >= 1, so it is a genuine divisibility test."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
+      "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
+      "justification": "H % 2 and c % 2 select parity branches (literal modulus 2)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
+      "justification": "k % 2 = 0 selects the sign s = (-1)^k."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
+      "justification": "k % 2 = 0 selects the sign s = (-1)^k."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
+      "justification": "k % 2 = 0 selects the sign s = (-1)^k."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure",
+      "justification": "k % 2 = 0 is the evenness hypothesis of the conjecture."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.least_failure_unique",
+      "justification": "k % 2 = 0 is the evenness hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.oneOddSize",
+      "justification": "a % 2 == 1 filters odd parts (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
+      "justification": "(n - hook l 1 1) % 2 = 0 states that the corner complement is even (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.qBig",
+      "justification": "x % 2 == 1 tests for odd parts (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
+      "justification": "A % 2 selects m0 in {1, 3}, (n - shift) % 2 = 0 guards the exact /2, and r % 2 selects the sign: literal modulus 2."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.sArr",
+      "justification": "l % 2 = e selects the parity class of l (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.sigmaL",
+      "justification": "j % d == 0 with d in List.range' 1 j, so d >= 1 and there is no % 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailGeo",
+      "justification": "n % s = 0 is a divisibility test; every caller (tailPoly) uses s = 2t + 1 >= 1."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhiSum",
+      "justification": "j % tailPer h s with tailPer h s = s / gcd(s, h) >= 1 for s >= 1 in tailDenoms k, so there is no % 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
+      "justification": "A % 2 = 0 selects m0 in {1, 3} (literal modulus)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
+      "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
+      "justification": "h % (2t + 1) = 0 encodes divisibility with modulus 2t + 1 >= 1."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauL",
+      "justification": "j % d == 0 with d in List.range' 1 j, so d >= 1 and there is no % 0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Ccol",
+      "justification": "c - a with a < c (List.range c) and c - u with u <= c (List.range' (a + 1) (c - a)), both exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.FkReal",
+      "justification": "Static-only: every subtraction and negation is in R (1 - y - ... - 3/(pi^2 K)); the kernel finds no Nat subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Gser_nonneg_of_tail_checks",
+      "justification": "u - 1 is exact under 1 <= u; B - h is exact since u h + tailNumDeg k <= B with u >= 1 gives h <= B."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin",
+      "justification": "Static-only: H + 1 - len - 2 nu_1 is computed in Int after casts; no Nat subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_even",
+      "justification": "Static-only: the subtractions -Tcount and -Fcount are in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Plin_odd",
+      "justification": "Static-only: -2 Tcount is in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Rrow",
+      "justification": "c + 2 - j and c + 1 - j - m with j <= c + 1 and m <= c + 1 - j, both exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.Vmaj",
+      "justification": "Static-only: (if n = 0 then C else 0) - 1 - 2k(k+1)(ratio k n - ratio (k+1) n) is all in Int."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.altArr_eq",
+      "justification": "Static-only: p(s) - 2(T(s) - 2F(s)) is in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.alt_binom_pow",
+      "justification": "Static-only: the sign -1 is an Int literal; no Nat subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.bands",
+      "justification": "n - k sits under the conjunct k + 3 <= n in the right-hand side, where it is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.bdiff",
+      "justification": "n - h is evaluated only in the branch h <= n, so it is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.beta_sum",
+      "justification": "Static-only: the sign -1 is a Rat literal; no Nat subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.boxGen",
+      "justification": "Static-only: n - a with a filtered by decide (a <= n), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.cArr",
+      "justification": "c - 2s with 2s < c (s < (c + 1)/2), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.cells",
+      "justification": "i - 1 with i in List.range' 1 l.length (so i >= 1), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.colRest",
+      "justification": "i - 1 with i >= 2, and a - 1 over positive parts, both exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compB_sharp",
+      "justification": "c - 1 and 2c - 1 are exact under 2 <= c."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_asymp",
+      "justification": "Nstar - 1 is exact under the conjunct 1 <= Nstar."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_Gmaj",
+      "justification": "Static-only: b k n - b (k+1) n and C q(n) - Q_1(n) are cast to Int before subtracting."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_maj_of_tail_checks",
+      "justification": "u - 1 (u >= 1) and B - h (h <= u h <= B) are exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_neg_set",
+      "justification": "r - 1 (r >= 33); m - k and n - k occur only as conjuncts after k + 1 <= m (n), so they are exact where they matter."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compC_tail_neg",
+      "justification": "r - 1 is exact under 33 <= r; qWindow M J is evaluated with J + 32 <= M."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_even_step",
+      "justification": "Static-only: both differences of hook counts are in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.compD_odd_step",
+      "justification": "Static-only: both differences and the -pcount term are in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.conv",
+      "justification": "n - i with i in List.range (n + 1), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.conv_qBig_Gmaj",
+      "justification": "Static-only: the right-hand side subtractions are in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.cornerRest",
+      "justification": "a - 1 over parts of an odd-part partition (each a >= 1), so it is exact where used (outside_corner)."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.divX",
+      "justification": "n - j * a with j <= n / a, so j a <= n and the subtraction is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.divXNeg",
+      "justification": "n - j * a with j <= n / a, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.endpointCheck",
+      "justification": "c - 1 is evaluated only in branches with c odd (so c >= 1) or 2 <= c, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.gen",
+      "justification": "Static-only: n + 1 - a with a drawn from List.range' 1 (min (n + 1) m), so a <= n + 1 and the subtraction is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.gridArm",
+      "justification": "n - d - (v + 1)(l + 1) is evaluated only under the guard d + (v + 1)(l + 1) <= n."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.hook",
+      "justification": "l_i - j and conj l j - i are exact for (i, j) in cells l of a weakly decreasing list (j <= l_i, i <= conj l j); hook is only applied to cells in hooks, b and the outside_* theorems."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.htail_of_tail_checks",
+      "justification": "u - 1 is exact under 1 <= u."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.img01",
+      "justification": "Static-only: the corner numerators H p - 3L + O and (H+1) p - 3L - O are in Int."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.lArr",
+      "justification": "s - j with j in List.range' 1 s, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentA",
+      "justification": "H - (A + 1)/2 with A < H, so ceil(A/2) <= A < H (or A = 0) and the subtraction is exact and >= 1."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurentF",
+      "justification": "H * H - H * H / 4 is exact (the floor of H^2/4 is <= H^2)."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Da",
+      "justification": "Static-only: laurentA k - laurentA (k + 1) and the sign -1 are in Rat."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_De",
+      "justification": "Static-only: the laurentE difference and the sign -1 are in Rat."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.laurent_Df",
+      "justification": "Static-only: the laurentF difference and the sign -1 are in Rat."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.mulOneMinus",
+      "justification": "n - a is evaluated only under the guard a <= n."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.nonneg_of_bdiff_cert",
+      "justification": "B - h is exact under the hypothesis h <= B."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr",
+      "justification": "Static-only: pArr s s - altArr s s is an Int subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.oArr_eq",
+      "justification": "Static-only: T(s) - 2F(s) is in Int after casts."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_corner",
+      "justification": "n - hook l 1 1: a hook length never exceeds n = |l|, so this is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_first_col",
+      "justification": "n - hook l i 1 is exact, and i - 1 >= 1 under 2 <= i."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_first_row",
+      "justification": "n - hook l 1 j is exact; a - [j <= a] is proved >= 1 in the second conjunct."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.outside_interior",
+      "justification": "n - hook l i j is exact; conj l j - i, i - 1 and j - 1 are exact on cells with i, j >= 2."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.partsGen",
+      "justification": "Static-only: n + 1 - a with a <= min (n + 1) m <= n + 1, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.qWindow",
+      "justification": "M - j with j <= J; every theorem using qWindow assumes J + 32 <= M, so it is exact there."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.qodd_ratio_mono",
+      "justification": "m - j and n - j are exact since j + 32 <= m <= n; r - 1 is exact under 33 <= r."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.rArr",
+      "justification": "2u - 1 with u >= 1 is exact; c - (2u - 1) and c - 2u are guarded by explicit ifs; 1 - eps is exact under eps <= 1 (rArr_eq)."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratio",
+      "justification": "H - 1 - A with A in List.range H (A <= H - 1), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.ratioNum",
+      "justification": "H - 1 - A is exact for A < H (the range used by ratio and tailNumAt); r - 1 at r = 0 gives r(r - 1) = 0 as intended; A/2 - r is exact for r <= A/2; n - shift is guarded by shift <= n."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.rowRest",
+      "justification": "j - 1 with j >= 2, and a - [j <= a] with a >= 1, both exact (outside_first_row proves 1 <= a - [j <= a])."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.sArr",
+      "justification": "n - 2ul is evaluated only under the guard 2ul <= n."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.sigmaConv",
+      "justification": "s - j with j <= s, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailDelta",
+      "justification": "Static-only: the difference of two tailComp values is in Int."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNum",
+      "justification": "Static-only: -unitSer n and the tailNumAt difference are in Int."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailNumAt",
+      "justification": "H - 1 - A with A < H, which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailPhi",
+      "justification": "Static-only: the outer subtraction is in Int (tailScale * tailComp - j * scale * tailDelta)."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tailTermDeg",
+      "justification": "H - 1 - A, r - 1 and A/2 - r: exact on the ranges A < H, r <= A/2 used by tailNumDeg; r - 1 = 0 at r = 0 makes r(r - 1) = 0 as intended."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_decomp",
+      "justification": "u - 1 is exact under 1 <= u."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tail_residue",
+      "justification": "u - 1 is exact under 1 <= u."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauConv",
+      "justification": "s - j with j in List.range' 1 s (j <= s), which is exact."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OddPartHooksQuZangConjectureFails.Spec.tauSigmaExcess",
+      "justification": "Intentional truncation: 8 tauL j - sigmaL j in Nat computes max(8 tau(j) - sigma(j), 0), the positive part stated in the docstring and in the informal claim ledger; the seat recomputed the sum 199 at J = 63."
+    }
+  ],
+  "shipped_source_files": 67
 }

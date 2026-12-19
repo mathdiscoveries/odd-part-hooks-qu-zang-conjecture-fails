@@ -22,7 +22,7 @@ With `D(k, n) = b(k, n) − b(k + 1, n)`:
 - the slopes `D(k + 2, k + 2 + c) = D(k, k + c) ∓ p(⌊c/2⌋)` for odd / even `c ≤ k`
   (`compD_odd_step`, `compD_even_step`);
 - the lifting of the endpoint sign `EndpointAt c` at one complement `c` (a condition only for
-  `1 ≤ c ≤ 663`, checked by exact computation outside the kernel) to every even `k ≥ 20`
+  `1 ≤ c ≤ 663`, discharged unconditionally inside the Lean 4 kernel by `CompDEndpoints.lean`) to every even `k ≥ 20`
   (`compD_of_endpointAt`, `compD_even_of_endpointAt`, `compD_diag_of_endpointAt`), and the
   global statements from the full input `Endpoints` as corollaries.
 

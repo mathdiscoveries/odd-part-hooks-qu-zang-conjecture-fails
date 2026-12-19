@@ -39,7 +39,7 @@ theorem qodd_eq_conv_qBig (n : Nat) :
     (qodd n : Int) = conv (fun m => (qBig m : Int)) tFive n := by
   exact OddPartHooksQuZangConjectureFails.CompCConv.qodd_eq_conv_qBig n
 
-/-- The convolution `(P/T) G = P V_k`, coefficient by coefficient:
+/-- The convolution `(P/T) G = P V_k` for `k ≥ 1`, coefficient by coefficient:
 `Σ_{i ≤ n} q_{≥11}(i) G(n − i) = C q(n) − Q_1(n) − 2k(k + 1) D(k, n)`. -/
 theorem conv_qBig_Gmaj (k C n : Nat) (hk : 1 ≤ k) :
     conv (fun m => (qBig m : Int)) (Gmaj k C) n =
@@ -47,8 +47,8 @@ theorem conv_qBig_Gmaj (k C n : Nat) (hk : 1 ≤ k) :
         2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) := by
   exact OddPartHooksQuZangConjectureFails.CompCConv.conv_qBig_Gmaj k C n hk
 
-/-- The majorant `2k(k + 1) D(k, n) ≤ C q(n) − Q_1(n)` from nonnegativity of the certified
-series `G = T V_k` at every `m ≤ n`. -/
+/-- The majorant `2k(k + 1) D(k, n) ≤ C q(n) − Q_1(n)` for `k ≥ 1`, from nonnegativity of the
+certified series `G = T V_k` at every `m ≤ n`. -/
 theorem compC_maj_of_Gmaj (k C n : Nat) (hk : 1 ≤ k) (hG : ∀ m : Nat, m ≤ n → 0 ≤ Gmaj k C m) :
     2 * (k : Int) * ((k : Int) + 1) * ((b k n : Int) - (b (k + 1) n : Int)) ≤
       (C : Int) * (qodd n : Int) - (Qsum n : Int) := by

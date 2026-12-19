@@ -44,7 +44,8 @@ theorem tail_decomp (u h k C n : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
       (C : Int) * divX h (tailPoly u h) n + tailCompSum u h k n := by
   exact OddPartHooksQuZangConjectureFails.CompCTail.tail_decomp u h k C n hu hh hdiv
 
-/-- The residue form of the tail: for `B ≥ u h + deg ρ` and all `i`, `j`,
+/-- The residue form of the tail: for `u ≥ 1`, `h ≥ 1` divisible by `1, 3, …, 2u − 1`,
+`B ≥ u h + deg ρ`, and all `i`, `j`,
 `P_h Δ_h^{u−1} G_u(B + i + jh) = P_h C [x^{B+i}] B_{u,h}/(1 − x^h) + Σ_s φ_{s,i}(j mod p_s) + j σ_i`;
 the first term does not depend on `j`, and each `φ_{s,i}` enters only through `j mod p_s`. -/
 theorem tail_residue (u h k C B i j : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
@@ -69,8 +70,9 @@ theorem tail_residue_Gmaj (k C B i j : Nat) (hB : 5 * 315 + tailNumDeg k ≤ B) 
         tailPhiSum 5 315 k B i j + (j : Int) * tailSlope 5 315 k B i := by
   exact OddPartHooksQuZangConjectureFails.CompCTail.tail_residue_Gmaj k C B i j hB
 
-/-- **Periodic-residue tail (`htail`).** If every residue `0 ≤ i < h` has zero total slope and a
-nonnegative certified lower bound, then `Δ_h^{u−1} G_u(n) ≥ 0` for every `n ≥ B`. -/
+/-- **Periodic-residue tail (`htail`).** For `u ≥ 1`, `h ≥ 1` divisible by `1, 3, …, 2u − 1`, and
+`B ≥ u h + deg ρ`, if every residue `0 ≤ i < h` has zero total slope and a nonnegative certified
+lower bound, then `Δ_h^{u−1} G_u(n) ≥ 0` for every `n ≥ B`. -/
 theorem htail_of_tail_checks (u h k C B : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
     (hdiv : ∀ t : Nat, t < u → h % (2 * t + 1) = 0) (hB : u * h + tailNumDeg k ≤ B)
     (hslope : ∀ i : Nat, i < h → tailSlope u h k B i = 0)
@@ -79,8 +81,9 @@ theorem htail_of_tail_checks (u h k C B : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
   exact OddPartHooksQuZangConjectureFails.CompCTail.htail_of_tail_checks u h k C B hu hh hdiv hB hslope
     hmin
 
-/-- The finite residue checks, the boundary block `B − h ≤ m < B` of the differences of orders
-`1 ≤ t < u − 1` and the prefix `m < B` give `[x^n] G_u ≥ 0` for every `n`. -/
+/-- For `u ≥ 1`, `h ≥ 1` divisible by `1, 3, …, 2u − 1`, and `B ≥ u h + deg ρ`, the finite
+residue checks, the boundary block `B − h ≤ m < B` of the differences of orders `1 ≤ t < u − 1`,
+and the prefix `m < B` give `[x^n] G_u ≥ 0` for every `n`. -/
 theorem Gser_nonneg_of_tail_checks (u h k C B : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
     (hdiv : ∀ t : Nat, t < u → h % (2 * t + 1) = 0) (hB : u * h + tailNumDeg k ≤ B)
     (hslope : ∀ i : Nat, i < h → tailSlope u h k B i = 0)
@@ -92,8 +95,9 @@ theorem Gser_nonneg_of_tail_checks (u h k C B : Nat) (hu : 1 ≤ u) (hh : 1 ≤ 
   exact OddPartHooksQuZangConjectureFails.CompCTail.Gser_nonneg_of_tail_checks u h k C B hu hh hdiv hB hslope hmin hbdry
     hpre
 
-/-- **The majorant from the finite checks.** For `k ≥ 1`, the finite residue checks, the boundary
-block and the prefix of `G_u` give `2k(k + 1) D(k, n) ≤ C q(n) − Q_1(n)` at every `n`. -/
+/-- **The majorant from the finite checks.** For `u ≥ 1`, `h ≥ 1` divisible by `1, 3, …, 2u − 1`,
+`k ≥ 1`, and `B ≥ u h + deg ρ`, the finite residue checks, the boundary block, and the prefix of
+`G_u` give `2k(k + 1) D(k, n) ≤ C q(n) − Q_1(n)` at every `n`. -/
 theorem compC_maj_of_tail_checks (u h k C B n : Nat) (hu : 1 ≤ u) (hh : 1 ≤ h)
     (hdiv : ∀ t : Nat, t < u → h % (2 * t + 1) = 0) (hk : 1 ≤ k) (hB : u * h + tailNumDeg k ≤ B)
     (hslope : ∀ i : Nat, i < h → tailSlope u h k B i = 0)

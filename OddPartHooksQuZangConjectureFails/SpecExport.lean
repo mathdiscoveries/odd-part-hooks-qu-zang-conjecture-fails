@@ -81,7 +81,7 @@ theorem conjecture17_false : ¬ Conjecture17 := by
   rw [Conjecture17_eq]
   exact OddPartHooksQuZangConjectureFails.conjecture17_false
 
-/-- **(iii)** `n = 13` is the least failure over all even `k ≥ 8`. -/
+/-- **(iii)** `n = 13` is the least failure over all even `k ≥ 8` with `n ≠ k + 1`. -/
 theorem least_failure (k n : Nat) (he : k % 2 = 0) (hk : 8 ≤ k) (hn : n ≠ k + 1)
     (hfail : b k n < b (k + 1) n) : 13 ≤ n := by
   rw [b_eq, b_eq] at hfail

@@ -24,12 +24,13 @@ import Mathlib.Tactic.Ring
 
 Proves the four uniform saddle-point estimates at the saddle point `t = √(π² / (12 n))`
 (parametrized by the eighth root `s := √(√(√t))`, so `t = s^8`, avoiding `Real.rpow` completely):
-1. `qodd_asymp`: `|(Spec.qodd n : ℝ) - (1 / (2 * π * √2)) * √(π / A_0) * t^(3/2) * exp (2 * A_0 / t)| ≤ 1000 * t^(5/2) * exp (2 * A_0 / t)`
+1. `qodd_asymp`: `|(Spec.qodd n : ℝ) - (1 / (2 * π * √2)) * √(π / A_0) * t^(3/2) * exp (2 * A_0 / t)| ≤ 200 * t^(5/2) * exp (2 * A_0 / t)`
    for `t ≤ 10^{-56}`, hence `(Spec.qodd n : ℝ) ≥ (1 / 32) * t^(3/2) * exp (2 * A_0 / t)`.
 2. `Qsum_ratio_asymp`: `|(Spec.Qsum n : ℝ) / (Spec.qodd n : ℝ) - (1 / t + 1 / 2 + 3 / π²)| ≤ 10^6 * t^(1/2)`.
 3. `qdiff_ratio_asymp`: `|((Spec.qodd n : ℝ) - (Spec.qodd (n - 1) : ℝ)) / (Spec.qodd n : ℝ) - t| ≤ 10^6 * t^2`.
 4. `errK_div_qodd_bound`: for odd `k ≥ 10^{30}` and every `n` with `t = √(A_0 / n) ≤ 2 / k^2`
-   (i.e. `crossingY k n ≥ 1/2`), using the two-scale cutoff `θ_0 = max (300 * √k * s^12) (s^10)`:
+   (implied by `crossingY k n ≥ 1/2`, which is equivalent to `t ≤ 2 / (k * (k + 1))`),
+   using the two-scale cutoff `θ_0 = max (300 * √k * s^12) (s^10)`:
    `‖Err_k(n)‖ / (Spec.qodd n : ℝ) ≤ 10^{22} / k^3`.
 
 Generated and checked by AI systems.
@@ -2068,8 +2069,8 @@ theorem qdiff_ratio_asymp {s : ℝ} (hs0 : 0 < s) (hs : s ≤ 1 / 10000000) {n :
 
 set_option maxHeartbeats 800000 in
 /-- **Uniform Laurent remainder bound**: for every odd `k ≥ 10^30` and every `n` with saddle
-parameter `t = s^8 = √(A_0 / n) ≤ 2 / k^2` (equivalently `crossingY k n ≥ 1/2`),
-`‖Err_k(n)‖ / (Spec.qodd n : ℝ) ≤ 10^22 / k^3`. -/
+parameter `t = s^8 = √(A_0 / n) ≤ 2 / k^2` (implied by `crossingY k n ≥ 1/2`, which is equivalent
+to `t ≤ 2 / (k * (k + 1))`), `‖Err_k(n)‖ / (Spec.qodd n : ℝ) ≤ 10^22 / k^3`. -/
 theorem errK_div_qodd_bound {k n : Nat} (hodd : k % 2 = 1) (hk : 10 ^ 30 ≤ k)
     {s : ℝ} (hs0 : 0 < s) (hn : (n : ℝ) = A0 / (s ^ 8) ^ 2)
     (ht_le : s ^ 8 ≤ 2 / (k : ℝ) ^ 2)

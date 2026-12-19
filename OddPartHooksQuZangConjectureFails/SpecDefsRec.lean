@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefs
 
 /-!
-# Zero-import frozen `Spec` definitions, round 3: the endpoint recurrences (`SpecDefsRec`)
+# Zero-import frozen `Spec` definitions, Part 3: the endpoint recurrences (`SpecDefsRec`)
 
-Pure-`Init` mirror of the round 3 definitions in `Challenge.lean` for Theorem `thm:compD`:
+Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for Theorem `thm:compD`:
 the coefficient recurrences of `compute_img01_gmp` and the evaluation `img01_eval` in the
 archived checker `verify_marked_positive.c`, written loop for loop as power-series operations.
 Each in-place pass `f[n] += f[n − a]` (ascending `n`) is `divX a`, each pass `f[n] −= f[n − a]`
@@ -23,7 +23,7 @@ Generated and checked by AI systems.
 
 namespace OddPartHooksQuZangConjectureFails.Spec
 
-/-! ## Round 3 companion definitions: the recurrences of `compute_img01_gmp` -/
+/-! ## Part 3 companion definitions: the recurrences of `compute_img01_gmp` -/
 
 /-- The coefficient `[x^n] f(x) g(x)` of a product of two power series. -/
 def conv (f g : Nat → Int) (n : Nat) : Int :=
@@ -115,7 +115,7 @@ def endpointCheck (c : Nat) : Bool :=
     else decide (img01 (c + 1) (c - 1) ≤ img01 c c)
   else true
 
-/-! ## Round 3 companion definitions: the finite `q`-Pochhammer symbol of the even grid
+/-! ## Part 3 companion definitions: the finite `q`-Pochhammer symbol of the even grid
 
 Placed with the checker recurrences so that `qpoch` shares the equation compiler's matcher with
 `pArr` exactly as it does in the single-module `Challenge.lean`. -/

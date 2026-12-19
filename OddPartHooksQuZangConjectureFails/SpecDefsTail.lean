@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefsAsymp
 
 /-!
-# Zero-import frozen `Spec` definitions, round 4: the periodic-residue tail (`SpecDefsTail`)
+# Zero-import frozen `Spec` definitions, Part 4: the periodic-residue tail (`SpecDefsTail`)
 
-Pure-`Init` mirror of the round 4 definitions in `Challenge.lean` for the step-`h` majorant
+Pure-`Init` mirror of the Part 4 definitions in `Challenge.lean` for the step-`h` majorant
 certificate of Theorem `thm:compC-finite`. For `G_u = T_u V_k` with
 `T_u = Π_{t < u} (1 − x^{2t+1})^{-1}` and a period `h` divisible by `1, 3, …, 2u − 1`, the
 fourfold (in general `(u − 1)`-fold) backward difference is
@@ -31,7 +31,7 @@ Generated and checked by AI systems.
 
 namespace OddPartHooksQuZangConjectureFails.Spec
 
-/-! ## Round 4 companion definitions: the periodic-residue tail of the majorant certificate -/
+/-! ## Part 4 companion definitions: the periodic-residue tail of the majorant certificate -/
 
 /-- The certified series `G_u = T_u V_k` with `T_u = Π_{t < u} (1 − x^{2t+1})^{-1}` (`wArr u`);
 `Gser 5 = Gmaj`, the series of the step-`315` certificate. -/

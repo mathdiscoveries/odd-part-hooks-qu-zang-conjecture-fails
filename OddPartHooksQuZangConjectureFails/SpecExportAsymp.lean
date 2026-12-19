@@ -11,7 +11,7 @@ public import OddPartHooksQuZangConjectureFails.CompCAsymp
 /-!
 # Frozen `Spec` exports for Theorem `thm:compC-asymp` (`SpecExportAsymp`)
 
-Exports the frozen round 3 statements of `Challenge.lean` for the exact Laurent-coefficient
+Exports the frozen Part 3 statements of `Challenge.lean` for the exact Laurent-coefficient
 subtraction (Equation `eq:laurent`) and the crossing-coefficient algebra of `F_k`, statement for
 statement, delegating to the pure-kernel, Mathlib-free proofs in `CompCAsymp.lean`. The field
 statements are generic over a core ordered field, so they instantiate at Mathlib's `ℝ`.
@@ -45,7 +45,8 @@ theorem laurent_Df (k : Nat) (hk : 1 ≤ k) :
 
 /-! ## The crossing algebra of `F_k` (Theorem `thm:compC-asymp`) -/
 
-/-- `K y F_k(y) = −(K y² − (K − c) y + k/2 + 1/6)` with `K = k(k + 1)`. -/
+/-- `K y F_k(y) = −(K y² − (K − c) y + k/2 + 1/6)` with `K = k(k + 1)`, for `k > 0` and
+`y ≠ 0`. -/
 theorem Fk_quadratic {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
     (k c y : α) (hk : 0 < k) (hy : y ≠ 0) :
@@ -65,7 +66,7 @@ theorem Fk_slope {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinear
     (y' - y) / 2 ≤ Fk k c y - Fk k c y' :=
   CompCAsymp.Fk_slope k c y y' hk hy hyy
 
-/-- The exact residual of the second-order approximation:
+/-- The exact residual of the second-order approximation for `k ≥ 2` and `0 ≤ c ≤ 1`:
 `144 k³ K y₂ F_k(y₂) = −((36 − 72c)k² + (132c − 11)k + 144c² − 24c + 1)`. -/
 theorem Fk_y2 {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
@@ -81,7 +82,7 @@ theorem Fk_y2_small {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLin
     -1 / (k * k * k) ≤ Fk k c (y2 k c) ∧ Fk k c (y2 k c) ≤ 1 / (k * k * k) :=
   CompCAsymp.Fk_y2_small k c hk hc0 hc1
 
-/-- Every root `y ≥ 1/2` of `F_k` lies within `2/k³` of `y₂(k)` for `k ≥ 5`. -/
+/-- Every root `y ≥ 1/2` of `F_k` lies within `2/k³` of `y₂(k)` for `k ≥ 5` and `0 ≤ c ≤ 1`. -/
 theorem root_near_y2 {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
     (k c y : α) (hk : 5 ≤ k) (hc0 : 0 ≤ c) (hc1 : c ≤ 1) (hy : 1 / 2 ≤ y)
@@ -89,8 +90,8 @@ theorem root_near_y2 {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLi
     y2 k c - 2 / (k * k * k) ≤ y ∧ y ≤ y2 k c + 2 / (k * k * k) :=
   CompCAsymp.root_near_y2 k c y hk hc0 hc1 hy h0
 
-/-- `((k + 1)/k) y₂²` expanded in powers of `1/k`; its `1/k²` coefficient is `−(7/12 + 2c)`
-(with `c = 3/π²`, `7/12 + 6/π²`). -/
+/-- For `k > 0`, `((k + 1)/k) y₂²` expanded in powers of `1/k`; its `1/k²` coefficient is
+`−(7/12 + 2c)` (with `c = 3/π²`, `7/12 + 6/π²`). -/
 theorem nstar_coeff {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
     (k c : α) (hk : 0 < k) :
@@ -98,8 +99,8 @@ theorem nstar_coeff {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLin
       (c * c + 5 * c / 6 - 11 / 144) / (k * k * k * k) + (c * c - c / 6 + 1 / 144) / (k * k * k * k * k) :=
   CompCAsymp.nstar_coeff k c hk
 
-/-- The crossing identity: with `s = −1`, `2(D_a (K y + 1/2 + c) + D_e + D_f/(K y))` equals
-`F_k(y) + 1/(12 K² y)`. -/
+/-- The crossing identity for `k > 0` and `y ≠ 0`: with `s = −1`,
+`2(D_a (K y + 1/2 + c) + D_e + D_f/(K y))` equals `F_k(y) + 1/(12 K² y)`. -/
 theorem crossing_main {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
     (k c y : α) (hk : 0 < k) (hy : y ≠ 0) :

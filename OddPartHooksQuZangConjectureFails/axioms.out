@@ -91,3 +91,1554 @@
 'OddPartHooksQuZangConjectureFails.Spec.compD_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OddPartHooksQuZangConjectureFails.Spec.compC_asymp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert30.band_30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert30.cert30_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert32.band_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert34.band_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert36.band_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert38.band_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert40.band_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert42.band_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert44.band_44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert46.band_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert48.band_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert50.band_50' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert52.band_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert54.band_54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert56.band_56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert58.band_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Cert60.band_60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.bands_of_checkBandCert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.bands_of_shardedCert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.diff1Iter_comm' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CertEngine.diff1Iter_eq_diffKIter' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffKIter_comm_diffK' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffKIter_finset_sum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffKIter_foldr_mul1Minus_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffKIter_shift_right' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffKIter_succ_of_mul1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.diffK_eq_sum_mul1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.div1Minus_ge_of_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.div1Minus_polyFPS_eq_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.evalWSlice_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.foldr_mul1Minus_div1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.foldr_mul1Minus_finset_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.foldr_mul1Minus_periodicFPS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.foldr_mul1Minus_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.foldr_mul1Minus_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.mem_oddLtList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.mem_oddRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.mul1Minus_periodicFPS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.mulFPS_oddGe_eq_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.newton_ge_zero_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.nodup_oddLtList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.nodup_oddRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.partFPS_oddGe_peel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.periodicFPS_eq' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CertEngine.periodic_of_checkPeriodicK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CertEngine.transfer_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.band_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert10_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert12_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert14_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert16_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert18_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert20_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs1.cert8_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.band_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.band_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.band_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.band_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.cert22_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.cert24_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.cert26_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Certs2.cert28_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Ccol_eq_Ccount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Ccol_eq_Ccount_of_bij' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Fcount_int' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.Plin_add_two' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Plin_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Plin_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.Tcount_int' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.b_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.cast_sum_map' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.colOK_of_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_bad' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_filter_of_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_filter_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_from_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.col_to_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB_Ccol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB_even_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB_odd_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.compB_sharp_Ccol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conjP_conjP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conjP_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conj_anti' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conj_conjP' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.conj_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conj_ge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.conj_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.corner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.corner_eq_Plin' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.corner_from_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.corner_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.corner_to_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.eq_filter_append_replicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.eq_singleton_of_sum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.euler_from_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.euler_to_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.filter_append_replicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.filter_even_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.filter_odd_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.filter_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.getElem_conjP' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.headD_add_length_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.headD_eq_zero_or_mem' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.headD_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.headD_replicate' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.interior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.jOf_eq_one' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.jOf_spec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.le_headD_of_mem' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_colList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_conjP' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.length_cornerList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_eq_of_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_filter_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_filter_length_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_filter_range' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_pad' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.length_rowList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mOf_eq_one' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.mem_allParts' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_colList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_cornerList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_cornerLs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_filter_filter' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.mem_filter_ge_three' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.mem_markedDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_pad' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mem_rowList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.mul_length_le_sum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_allParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_colList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_cornerList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_cornerLs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_flatMap_of_tag' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.nodup_rowList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.odd_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.odd_split_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.oneOddSize_eq_true' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pad_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pad_ge_headD_drop' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pairwise_append_replicate' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pairwise_conjP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pairwise_map_mono' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pairwise_pad' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.partsGen_eq_partsList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.pos_conjP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.rowOK_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.row_filter_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.row_from_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.row_to_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_conjP' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_filter_add_sum_filter_not' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_filter_pos' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_headD_eq_Tcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_headD_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_add_const' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_const_int' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_ite_eq_length_filter' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_sub_const' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_sub_int' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompB.sum_map_two_mul_add_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_pad' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_range_conj' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_range_ite' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompB.sum_take_add_sum_drop' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompC.Spre_succ' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompC.bdiffIter_succ' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompC.compC_neg_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.compC_neg_set_of_dongJi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.compC_tail_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.compC_tail_neg_of_dongJi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.nonneg_of_bdiff_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.nonneg_of_bdiff_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qWindow_add_Spre' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qWindow_le_Qsum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qWindow_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qWindow_succ' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompC.qWindow_zero' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompC.qodd_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qodd_ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.qodd_ratio_mono_of_dongJi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.ratio_mono_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.replicate_mem_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompC.shift_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.Fk_half_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.Fk_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.Fk_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.Fk_y2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.Fk_y2_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.crossing_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.cube_pos' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCAsymp.half_split' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.inv_pos'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.laurentA_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.laurentA_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.laurent_Da' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.laurent_De' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.laurent_Df' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.mulne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.nonneg_of_mul_nonneg'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.nstar_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.nval_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.nval_even'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.nval_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.pos_of_mul_pos'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.root_near_y2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.sum_append'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.sum_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.sum_shift2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.tA_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.tA_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.tA_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsymp.y2_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.P_cplx_real_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.Qsum_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.continuous_P_cplx_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.continuous_RH_cplx_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.continuous_deltaK_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.conv_qodd_ratio_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.errK_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.exp_logP_eq_P_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.fourier_extract_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.hasSum_P_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.hasSum_Qsum_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.hasSum_alt_zeta_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.hasSum_clog_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.hasSum_partFPS_oddLt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.norm_P_cplx_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.norm_clog_one_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.norm_logP_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.one_add_exp_neg_mem_slitPlane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.one_add_exp_neg_re_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.qdiff_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.qodd_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.qodd_eq_oddPartsFPS' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.qodd_pos' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.summable_logP_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.summable_qodd_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.summable_qodd_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.summable_ratio_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.tendsto_euler_prod_P_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGF.tendsto_integral_log_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.RH_cplx_eq_ref_add_corr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.S_cplx_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.S_cplx_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxCount_eq_zero_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxCount_nonneg' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_eq_sum_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_pascal1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_pascal2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_ratio_d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_ratio_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.boxPoly_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.choose_le_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.grid_collapse_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.hasSum_divX_of_finSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.hasSum_ratio_cplx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.norm_RH_cplx_exp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.norm_RH_cplx_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.norm_boxPoly_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.norm_exp_neg_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.one_sub_exp_neg_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.qbinom_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.ratioNum_eq_zero_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.sum_mul1Minus_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.sum_ratioNum_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.sum_shiftFPS_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.summable_S_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.summable_alt_arm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.summable_alt_arm_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.tsum_alt_eq_corrOp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympGrid.tsum_even_odd_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympMain.compC_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympMain.compC_transfer_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.boxPoly_one_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.choose_mul_choose_mul_fact_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.deriv2_fC_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.deriv_fC_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.deriv_fwdDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.deriv_fwdDiff_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.differentiableAt_fC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.differentiableAt_fwdDiff_iter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.differentiableAt_iteratedDeriv_fC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.exp_add_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.exp_add_one_re_ge_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.exp_six_lt_500' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.fwdDiff_shift_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_Q2_boxPoly_2_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_Q_boxPoly_1_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_corrArm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_corrH_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_corrOp_fC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_corrTail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_deltaK_major' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_deltaK_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_deriv2_fC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_deriv_fC_add_quarter_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_div_one_sub_exp_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_sub_cubic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_sub_linear_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_sub_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_sub_quad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_exp_sub_quartic_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fC_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fC_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fwdDiff1_fC_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fwdDiff2_fC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fwdDiff_iter_fC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_fwdDiff_iter_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_iteratedDeriv_fC_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.norm_one_div_one_sub_exp_taylor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.refH_diff_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRatio.sum_div_factorial_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.FkReal_eq_Fk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.FkReal_one_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.FkReal_unique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.cConst_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.cConst_lt_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.cConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.compC_asymp_of_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.crossingY_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.crossingY_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.disc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.nat_eq_of_crossingY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.pi_sq_gt_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.pi_sq_lt_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.y0Root_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.y0Root_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympRoot.y0Root_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.A0_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.A0_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.A0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.Qsum_ratio_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.abs_integral_gaussian_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.errK_div_qodd_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.exp_A0_tail_le_s40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.exp_minor_half_le_s20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.exp_minor_le_s40' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.inner_phase_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.inner_phase_coarse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_even_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_abs_odd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_pow4_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_pow6_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_pow_even_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_symm_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_gaussian_tail_Ioi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.integral_odd_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.qdiff_ratio_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.qodd_asymp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.qodd_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCAsympSaddle.saddle_phase_ident' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.Gmaj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.Qsum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.allParts_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.b_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.b_eq_conv_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.boxCount_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.boxGen_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.compC_maj_of_Gmaj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.conv_eq_mulFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.conv_qBig_Gmaj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.divX_eq_div1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.divX_rec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.divX_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.gen_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.isOdd_remove_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.neg_one_pow_eq_ite' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.oddPartsFPS_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.oddParts_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.partsGen_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.qBig_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.qBig_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.qodd_eq_FPS' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.qodd_eq_conv_qBig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.qodd_fun' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.ratioNum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.ratio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCConv.tFive_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.S_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.S_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.T_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.alt_binom_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.beta_fact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.beta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.binom_eq' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCGrid.boxCount_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.boxGen_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.conv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.gridArm_eq_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.grid_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.lsum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.lsum_mul1Minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.lsum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.lsum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.lsum_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_mul1Minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_mulFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_oneFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_shiftFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mk_subFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.mul1Minus_eq_sub' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCGrid.pascal_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.qpoch_succ' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCGrid.qpoch_zero' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCGrid.shiftFPS_sub' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.sign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.term_succ' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.vanish_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.vanish_shift' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.vanish_shift_family' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCGrid.vanish_term' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.F_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.Gser_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.Gser_five' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCTail.Gser_nonneg_of_tail_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.Vmaj_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.bdiffIter_div1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.bdiffIter_mulFPS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.bdiffIter_succ' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.bdiffIter_wArr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.bdiff_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.boxCount_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.compC_maj_of_Gmaj_tail_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.compC_maj_of_Gser' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.compC_maj_of_tail_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.comp_incr_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.comp_incr_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.comp_quasi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.conv_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.conv_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.div1Minus_shift_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.div1Minus_shift_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.divX_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.divX_finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.divX_ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.divX_one_neg_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.foldl_le_of' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.hdiv_315' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompCTail.htail_Gmaj_of_tail_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.htail_of_tail_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.le_foldr_of' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCTail.list_sum_add' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCTail.list_sum_congr' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.list_sum_le' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCTail.list_sum_mul_left' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompCTail.list_sum_sub_mul' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.minUpTo_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.mul1Minus_geomFPS_tailGeo' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.mulFPS_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.mulFPS_list_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.mulFPS_oddParts_Vmaj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.oddGe_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.oddGe_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.oddPartsFPS_eq_mul_wArr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.ratioNum_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.ratio_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.sum_divX_tailNumAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.sum_tailDenoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailComp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailComp_quasi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailComp_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailDenoms_pos' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailGeo_support' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailNumAt_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailNumAt_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailNum_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPer_dvd_scale' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPer_mul_mod' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPer_pos' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPoly_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPoly_succ' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailPoly_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tailTermDeg_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tail_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tail_decomp_Gmaj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tail_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.tail_residue_Gmaj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompCTail.wArr_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.Fcount_le_Tcount' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.Rrow_odd_excess_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.Rrow_one_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.Tcount_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.card_codeSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compCode_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compCode_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_diag_of_endpointAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_diag_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_even_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_even_of_endpointAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_even_of_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_even_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_odd_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_odd_of_endpointAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_odd_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_of_endpointAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.compD_of_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.downRow_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.downRow_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.endpointAt_even' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.endpointAt_odd_mid' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompD.endpointAt_odd_small' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompD.endpointAt_of_endpoints' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.eq_of_perm' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.even_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.even_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.isUp_iff' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.length_filter_isUp_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.length_halfOdd' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.length_le_of_injOn' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.length_of_two' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.map_half_even' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.odd_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.odd_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.perm_erase_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.perm_halfOdd' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.sum_halfOdd' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.sum_half_even' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.sum_half_length_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.sum_pcount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.tauL_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.upRow_inj' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompD.upRow_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.CB_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.CB_row_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.CB_row_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Ccount_le_CB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Ccount_odd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Tcount_eq_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Tcount_eq_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Tcount_eq_sum_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.Tcount_eq_sum_tau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.card_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.card_filter_rep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.coe_injOn' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.count_le_of_mem_PS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.divFilter_toFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.eight_T_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.eq_of_coe_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.filter_rep_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.five_T_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.head_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.le_sum_of_mem'' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.mem_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.mem_allParts' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.mem_le_of_mem_PS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.mul_pcount_eq_sum_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.nodup_allParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.nodup_divFilter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.nodup_map_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.oneOdd_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.partsGen_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.pcount_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.pcount_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sigmaL_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sixteen_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sum_Icc_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sum_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sum_map_eq_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sum_range'_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.sum_weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.tauL_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDArith.tau_sigma_head' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDArith.tau_sigma_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpoints.compD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpoints.compD_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpoints.compD_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpoints.compD_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.altArr_eq_diag' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.altList127_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.altList127_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.altList24_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.altList24_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.buildInvTable_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cArr_eq_conv' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList255Fast_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList255Fast_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList255_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList255_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList49_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.cList49_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.checkCutoffs_valid' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.checkOdd49_valid' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.checkRFree_valid' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.check_4T_70_331' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.check_5T_128_331' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.check_even_Rfree_10_69' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.check_odd_Rfree_25_127' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.check_odd_img01_21_49' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.conv_rev_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.div1Minus_eq_divX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.divXNeg_lt' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.divXNeg_rec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.divX_lt' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.divX_rec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.dotStrict_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.interleaveZero_getD' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.interleaveZero_length' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.lArr_eq_conv' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pArr_eq_diag' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList127_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList127_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList24_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList24_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList331_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.pList331_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_addListStrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_altArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_convList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_div1PlusList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_divXList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_doddList' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_interleaveZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_invArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_pArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_rArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_sArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_shiftList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_tauList' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_unitList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.prefixEq_wArrList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.r0List49_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.r0List49_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.r1List49_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.r1List49_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.strictList2_eq' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.strictList_eq' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList127_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList127_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList24_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList24_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList331_get' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDEndpointsCore.tList331_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Ec_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Ec_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Ecnt_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Mbox_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Mbox_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Ncnt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Rcol_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Rcol_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Rrow_cast' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.Wcount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.altArr_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.altArr_eq_wsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.boxGen_length_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.cArr_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.divX_rec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.endpointCheck_iff_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.endpointCheck_le19' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.endpoint_le19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.eq_replicate_count_append' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.img01_eq_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.invArr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.lArr_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.leB_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.length_cTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.length_filter_all_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.length_filter_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.mem_cTriples' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.mem_oddDivs' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.nodup_cTriples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.nodup_oddDivs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.oArr_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.ofTriple_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.ofTriple_toTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.pArr_eq_pcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.pArr_eq_wsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.partsList_perm_of_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.partsList_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rArr_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_Ccount_lib' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_allParts_lib' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_allParts_parts' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_all_even_ge' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_length_filter_cons' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_length_le' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_list_sum_range'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_map_double_half' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_map_half_double' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_max_le' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_not_even' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_partsGen_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_pcount_lib' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_eq_affine' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_affine' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_double' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_flatMap' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_half' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_neg' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_map_one' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_range_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_sgnL' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.rec_sum_split' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.sArr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.sgnL_replicate_append' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.sum_range'_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.toTriple_mem' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.toTriple_ofTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.wArr_eq_wsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.wsum_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.wsum_of_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.wsum_one' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.CompDRec.wsum_sgn_shift' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.CompDRec.wsum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.b_c2_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.b_c3_eq_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.b_eq_zero_of_lt' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.conj_cons' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.conj_eq_add_legCount' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.conj_replicate_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.conjecture17_false_proof' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.eq_replicate_one_of_forall' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.Core.fails_at_line_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.getD_eq_getElem' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.Core.hook_le_sum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.interior_outside_ge_four' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.isOddPart_cons_replicate' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.isOddPart_replicate_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.isOddPart_two_replicate' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.least_failure_proof' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.length_explicitC2' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.length_explicitC3' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.Core.length_marked' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.line_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.list_sum_eq_zero' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.Core.mem_cells' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_explicitC2_of_mem_marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_explicitC3_of_mem_marked' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_gen' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_marked' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_marked_of_mem_explicitC2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_marked_of_mem_explicitC3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.mem_oddParts' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_explicitC2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_explicitC3' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_length_eq_of_mem_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.nodup_oddParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.outside_cell_identity' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.pairwise_ge_cons' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.sum_eq_take_getD_drop' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.sum_ge_mem' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.sum_replicate_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.tailOutside_ge_length' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.tailOutside_one_eq_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.tailOutside_one_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.tailOutside_one_even' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.tail_sum_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Core.witness_proof' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.accByDChunk_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.addBucket_length' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.addList_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.blockDiffStep_length' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.boxFPS_ratio_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.boxFPS_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.bucketFPS_addBucket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.cycMul1Minus_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.findWindow_spec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_blockDiffStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_cycMul1Minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_eq_getElem'' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_eq_getElem_int' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_eq_zero_of_ge' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_periodFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_repeatToLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_rotateLeft' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.getD_takeBlocks' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.lastNegPlusOne_spec' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.listMin_le_getD' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.listMin_le_mem' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.marginNumsList_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.marginNumsList_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.marginRatio_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.periodFoldGo_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.periodFold_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_addHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_addList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_addScaledZip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_append_zero' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_eq_of_prefixEq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_interleaveEvenOdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_marginNumsList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_scaleList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_subList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.polyFPS_trimZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_addList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_div1MinusList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_evalMarginRatio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_foldr_div1MinusList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_foldr_mul1MinusList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_mul1MinusList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_padZero' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_stepDownH' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_stepUpD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.prefixEq_take' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.qToList_popQ' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.qToList_pushQ' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.repeatToLenGo_length' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.repeatToLen_length' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.rotateLeft_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.scaleList_length' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.ListOps.strictInt_eq' does not depend on any axioms
+'OddPartHooksQuZangConjectureFails.ListOps.subList_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.sum_dStepBucketFPS_eq_marginNumFPS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.ListOps.takeBlocks_length' depends on axioms: [propext]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.fails_at_line_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.getD_le_take_sum' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.least_failure_unique' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.legCount_mul_le_tailOutside' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.outside_corner' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.outside_first_col' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.outside_first_row' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.outside_interior' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.OutsideLemma.tailOutside_one_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.bFPS_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.b_eq_markedDecomp_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_eq_zero_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_pascal1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_pascal2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_ratio_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_ratio_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_zero_left' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.boxFPS_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_eq_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_mul1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_mulFPS_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_mulFPS_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.div1Minus_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.filter_mergeDesc_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.filter_mergeDesc_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.length_markedAtAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.list_sum_map_const' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.list_sum_replicate_nat' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_boxGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_markedAtAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_mergeDesc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_midList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_partsList' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mem_partsList_top' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mergeDesc_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mergeDesc_nil_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mergeDesc_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.midFPS_eq' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_div1Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_eq_mulFPS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_geomFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_mulFPS_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_mulFPS_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mul1Minus_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_finset_sum_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_finset_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_one_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_one_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_scale_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_scale_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_shift_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_shift_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.mulFPS_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_boxGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_markedAtAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_markedDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_midList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_missingOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.nodup_partsList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.oddGe_mul_oddLt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.oddPartsFPS_eq' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.pairwise_mergeDesc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_congr' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_or_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_remove_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_remove_list_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_remove_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partFPS_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.partsList_isOddB' depends on axioms: [Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.prod_mul1Minus_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.shiftFPS_add' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.shiftFPS_scale' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.shiftFPS_shiftFPS' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.shiftFPS_zero' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.subQ2_add' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.subQ2_mul1Minus' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.subQ2_mulFPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.subQ2_one' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.subQ2_shift' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.Series.sum_range_eq_list_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddPartHooksQuZangConjectureFails.SpecAux.b_eq_zero_of_lt' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.conjecture17_false' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.fails_at_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.k_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.least_failure' depends on axioms: [propext, Quot.sound]
+'OddPartHooksQuZangConjectureFails.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPartHooksQuZangConjectureFails.witness' depends on axioms: [propext]

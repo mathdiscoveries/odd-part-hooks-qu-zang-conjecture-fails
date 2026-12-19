@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "odd_part_hooks_qu_zang_conjecture_fails",
+  "name": "OddPartHooksQuZangConjectureFails",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

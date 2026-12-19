@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefsRec
 
 /-!
-# Zero-import frozen `Spec` definitions, round 3: the majorant convolution and the grid (`SpecDefsConv`)
+# Zero-import frozen `Spec` definitions, Part 3: the majorant convolution and the grid (`SpecDefsConv`)
 
-Pure-`Init` mirror of the round 3 definitions in `Challenge.lean` for Theorems
+Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for Theorems
 `thm:compC-finite` and `thm:compC-asymp`: the marked-row ratio `R_H = B_H/P` of Equation
 `eq:marked-row` as an explicit coefficient function, the majorant series `V_k` and `G = T V_k`
 of the step-`315` certificate, and the two sides of the even-grid collapse identity.
@@ -22,7 +22,7 @@ Generated and checked by AI systems.
 
 namespace OddPartHooksQuZangConjectureFails.Spec
 
-/-! ## Round 3 companion definitions: the marked-row ratio and the majorant convolution -/
+/-! ## Part 3 companion definitions: the marked-row ratio and the majorant convolution -/
 
 /-- `boxGen h d n`: the weakly decreasing lists of length `h` with entries in `{0, …, d}` and
 sum `n` (partitions of `n` in an `h × d` box). -/
@@ -69,7 +69,7 @@ def Vmaj (k C n : Nat) : Int :=
 /-- `[x^n] G(x)` for the certified series `G = T V_k` of the majorant certificate. -/
 def Gmaj (k C n : Nat) : Int := conv tFive (Vmaj k C) n
 
-/-! ## Round 3 companion definitions: the even-grid collapse (Theorem `thm:compC-asymp`) -/
+/-! ## Part 3 companion definitions: the even-grid collapse (Theorem `thm:compC-asymp`) -/
 
 /-- The even-grid arm sum `[Q^n] Q^d G_{l,d}(Q) Σ_{v ≥ 0} Q^{(v+1)(l+1)} (Q^{v+1}; Q)_d`. -/
 def gridArm (l d n : Nat) : Int :=

@@ -29,7 +29,7 @@ public import OddPartHooksQuZangConjectureFails.Cert60
 /-!
 # Qu–Zang Conjecture 1.7 fails (`OddPartHooksQuZangConjectureFails`)
 
-Pure-kernel Lean 4 proofs of all seven frozen statements in `Spec.lean`
+Pure-kernel Lean 4 proofs of all seven frozen statements in `Challenge.lean`
 (parts (i)–(iv) of `theoretician/note-d1.md`), with zero `sorry`, zero
 `native_decide`, zero external hypotheses, and standard axioms only.
 
@@ -81,7 +81,7 @@ theorem fails_at_line (k : Nat) (he : k % 2 = 0) (hk : 10 ≤ k) :
 theorem conjecture17_false : ¬ Conjecture17 :=
   conjecture17_false_proof
 
-/-- **(iii)** `n = 13` is the least failure over all even `k ≥ 8`. -/
+/-- **(iii)** `n = 13` is the least failure over all even `k ≥ 8` with `n ≠ k + 1`. -/
 theorem least_failure (k n : Nat) (he : k % 2 = 0) (hk : 8 ≤ k) (hn : n ≠ k + 1)
     (hfail : b k n < b (k + 1) n) : 13 ≤ n :=
   least_failure_proof k n he hk hn hfail

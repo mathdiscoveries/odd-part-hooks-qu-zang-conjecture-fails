@@ -11,7 +11,7 @@ public import OddPartHooksQuZangConjectureFails.CompDRec
 /-!
 # Frozen `Spec` exports for the endpoint recurrences (`SpecExportRec`)
 
-Exports, statement for statement, the round 3 theorems of `Challenge.lean` for Theorem
+Exports, statement for statement, the Part 3 theorems of `Challenge.lean` for Theorem
 `thm:compD`: the coefficient recurrences of `compute_img01_gmp` and `img01_eval` in the archived
 checker `verify_marked_positive.c` (frozen in `SpecDefsRec`) compute the enumerative definitions
 of `SpecDefs`, the Boolean endpoint check is equivalent to `CompDEndpointAt`, and the twenty

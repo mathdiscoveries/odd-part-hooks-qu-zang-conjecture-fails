@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
-  description: "Let b(k,n) count cells of hook length k over all partitions of n into odd parts. Qu and Zang conjectured b(k,n) >= b(k+1,n) for every even k >= 8 and n != k+1 (Conjecture 1.7). This fails for every even k >= 10: b(k,k+3) = 5 and b(k+1,k+3) = ⌊(k+3)/2⌋ for every k >= 3, with least failure b(10,13) = 5 < 6 = b(11,13). The conjecture holds at k = 8, and for even 10 <= k <= 60 the failures are exactly n = k+c with c odd and 3 <= c <= c_{max}(k). Companions prove a fixed-complement decomposition of b(H,H+c) through OEIS A090868, the near-band parity law for k < n <= 2k at every even k >= 20, exact negative sets for odd 3 <= k <= 13, and the uniform odd-k crossing asymptotic N^*(k) = (π^2/12)k^3(k+1)(1 - (7/12 + 6/π^2)/k^2 + O(1/k^3)). In Lean 4, 12 of 13 main results (83 compared theorems) are kernel-checked unconditionally; only the six odd-k finite negative sets use external certificates and Dong-Ji log-concavity. Companion page and archive: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
+  description: "Let b(k,n) count hook-length-k cells across odd-part partitions of n. Qu and Zang conjectured b(k,n) >= b(k+1,n) for even k >= 8 and n != k+1 (Conjecture 1.7). This fails for even k >= 10: b(k,k+3) = 5 and b(k+1,k+3) = ⌊(k+3)/2⌋ for k >= 3; least counterexample (even k >= 8, n != k+1): b(10,13) = 5 < 6 = b(11,13). For n != k+1, it holds at k = 8, and even 10 <= k <= 60 fail exactly when n = k+c (c odd, 3 <= c <= c_{max}(k)). Companions prove a fixed-complement decomposition of b(H,H+c) via OEIS A090868, the near-band parity law for even k >= 20 and 1 <= c <= k (including c = 1, n = k+1), exact negative sets for odd 3 <= k <= 13, and the uniform odd-k crossing asymptotic N^*(k) = (π^2/12)k^3(k+1)(1 - (7/12 + 6/π^2)/k^2 + O(1/k^3)). In Lean 4, 12 of 13 main results (83 compared theorems) are kernel-checked unconditionally; the six odd-k finite negative sets use external certificates and Dong-Ji log-concavity. https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24745020"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper states and proves in writing all main results, companion theorems, and the full ordered-field crossing root approximation lemma (Lemma 16, covering Fk_quadratic, crossing_main, Fk_half_pos, Fk_slope, Fk_y2, Fk_y2_small, root_near_y2, and nstar_coeff at their exact compared domains). Paywalled He-Liu (J. Number Theory 278, 2026, doi:10.1016/j.jnt.2025.04.020) is [to check] full text unread, publisher abstract checked (confirming non-strict b_{2,4}(n) >= b_{2,3}(n) for n >= 82), distinct from the companion strict-inequality and exact negative-set result with external checks. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails."
+    note: "The companion paper states and proves in writing all main results, companion theorems, and the full ordered-field crossing root approximation lemma (Lemma 16, covering Fk_quadratic, crossing_main, Fk_half_pos, Fk_slope, Fk_y2, Fk_y2_small, root_near_y2, and nstar_coeff at their exact compared domains). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails."
   - title: "Inequalities and asymptotics for hook numbers in restricted partitions"
     authors:
       - "W. Craig"
@@ -59,7 +59,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/2501.10916"
     relationship: independently-proves
-    note: "Section 1 unnumbered remark notes eventual nonnegativity b(k, n) >= b(k+1, n) for each fixed even k; Spec.bands independently proves this eventual nonnegativity (with exact finite exception sets) strictly for the finite range even 8 <= k <= 60 (no proof is supplied here for arbitrary even k > 60)."
+    note: "Section 1 unnumbered remark notes eventual nonnegativity b(k, n) >= b(k+1, n) for each fixed even k; Spec.bands independently proves this eventual nonnegativity for n != k+1 (with exact finite exception sets n = k+c, c odd, 3 <= c <= cmax(k), excluding the n = k+1 diagonal) strictly for the finite range even 8 <= k <= 60 (no proof is supplied here for arbitrary even k > 60)."
   - title: "Higher order Turan inequalities for the distinct partition function"
     authors:
       - "J. J. W. Dong"
@@ -110,7 +110,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Pure-kernel Lean 4 + Mathlib formalization of 83 compared theorems (12 of 13 main results and 10 of 11 abstract claims unconditional in the kernel, including the full near-band parity law Theorem 11 with all 644 finite endpoints 20 <= c <= 663 and the full uniform odd-k crossing asymptotic Theorem 13 without Dong-Ji; only Theorem 12's six odd-k negative-set evaluations remain conditional on external C+GMP/Python certificates and Dong-Ji log-concavity; zero sorry, zero native_decide, standard axioms only)."
+  scope: "Pure-kernel Lean 4 + Mathlib formalization of 83 compared theorems (12 of 13 main results and 10 of 11 abstract claims unconditional in the kernel, including the full near-band parity law Theorem 11 with all 644 finite endpoints 20 <= c <= 663 and the full uniform odd-k crossing asymptotic Theorem 13 without Dong-Ji; only Theorem 12's six odd-k negative-set evaluations remain conditional on external C+GMP/Python certificates and Dong-Ji log-concavity; Solution.lean and the audited library contain zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 83 intentional Palomar Comparator sorry placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -120,23 +120,22 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "AI systems for mathematical discovery and Lean 4 formalization."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: "Spec.laurent_De and Spec.laurent_Df are proved as algebraic differences of laurentE and laurentF for all k >= 1, while the companion paper identifies laurentE and laurentF with the Laurent coefficients of R_H for H >= 3 (not at H = 1). All ordered-field crossing lemmas (Spec.Fk_quadratic through Spec.crossing_main) match Lemma 16 of the companion paper at their exact stated domains."
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI systems (automated review)"
-  notes: "Checked via OddPartHooksQuZangConjectureFails/Verify.lean (83 compared declarations, zero sorry, zero native_decide, standard axioms only). No human mathematician has yet refereed the proof."
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked locally via OddPartHooksQuZangConjectureFails/Verify.lean, which executes 1,014 distinct #print axioms queries across the library (corroborated by OddPartHooksQuZangConjectureFails/receipt.json), covering all 83 Palomar-compared theorems plus supporting lemmas (Solution.lean and the audited library contain zero sorry, zero native_decide, and standard axioms only; Challenge.lean holds the 83 intentional Palomar Comparator sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment mapped the 83 formal Lean theorem statements against their informal mathematical statements; the pinned OddPartHooksQuZangConjectureFails/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and domain/quantifier signoffs. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "OddPartHooksQuZangConjectureFails.Spec"

@@ -39,8 +39,8 @@ theorem qodd_ratio_mono (j m n : Nat) (hjm : j + 32 ≤ m) (hmn : m ≤ n)
     qodd (m - j) * qodd n ≤ qodd (n - j) * qodd m := by
   exact OddPartHooksQuZangConjectureFails.CompC.qodd_ratio_mono j m n hjm hmn hLC
 
-/-- Strict tail sign at `n ≥ M`: the ratio floor `C q(M) < Σ_{j ≤ J} q(M − j)`,
-log-concavity of `q` at every `33 ≤ r < n` and the majorant
+/-- Strict tail sign at `n ≥ M` for `k ≥ 1` and `J + 32 ≤ M`: the ratio floor
+`C q(M) < Σ_{j ≤ J} q(M − j)`, log-concavity of `q` at every `33 ≤ r < n`, and the majorant
 `2k(k + 1) D(k, n) ≤ C q(n) − Q_1(n)` at `n` give `D(k, n) < 0`. -/
 theorem compC_tail_neg (k C M J n : Nat) (hk : 1 ≤ k) (hJM : J + 32 ≤ M) (hMn : M ≤ n)
     (hfloor : C * qodd M < qWindow M J)
@@ -51,8 +51,9 @@ theorem compC_tail_neg (k C M J n : Nat) (hk : 1 ≤ k) (hJM : J + 32 ≤ M) (hM
   exact OddPartHooksQuZangConjectureFails.CompC.compC_tail_neg k C M J n hk hJM hMn hfloor hLC
     hmaj
 
-/-- The negative set at `n`: an exact classification on the prefix `m < M`, the ratio floor,
-log-concavity of `q` at every `33 ≤ r < n` and the majorant at `n` (when `n ≥ M`) place `n` in
+/-- The negative set at `n` for `k ≥ 1`, `J + 32 ≤ M`, and `N* ≤ M`: an exact classification on
+the prefix `m < M`, the ratio floor `C q(M) < Σ_{j ≤ J} q(M − j)`, log-concavity of `q` at every
+`33 ≤ r < n`, and the majorant at `n` (when `n ≥ M`) place `n` in
 `Neg(k) = {k + c : c odd, 1 ≤ c ≤ c°} ∪ {n ≥ N*}` exactly when `D(k, n) < 0`. -/
 theorem compC_neg_set (k C M J c0 Nstar n : Nat) (hk : 1 ≤ k) (hJM : J + 32 ≤ M)
     (hNM : Nstar ≤ M) (hfloor : C * qodd M < qWindow M J)
@@ -66,9 +67,9 @@ theorem compC_neg_set (k C M J c0 Nstar n : Nat) (hk : 1 ≤ k) (hJM : J + 32 �
   exact OddPartHooksQuZangConjectureFails.CompC.compC_neg_set k C M J c0 Nstar n hk hJM hNM hfloor
     hLC hmaj hprefix
 
-/-- Soundness of the step-`h` tail certificate: nonnegativity of `Δ_h^r a` on `n ≥ B`, of
-`Δ_h^t a` for `1 ≤ t < r` on the boundary block `B − h ≤ n < B`, and of `a` on `n < B` give
-`a(n) ≥ 0` for every `n`. -/
+/-- Soundness of the step-`h` tail certificate for `1 ≤ h ≤ B`: nonnegativity of `Δ_h^r a` on
+`n ≥ B`, of `Δ_h^t a` for `1 ≤ t < r` on the boundary block `B − h ≤ n < B`, and of `a` on
+`n < B` give `a(n) ≥ 0` for every `n`. -/
 theorem nonneg_of_bdiff_cert (a : Nat → Int) (h r B : Nat) (hh : 1 ≤ h) (hB : h ≤ B)
     (htail : ∀ n : Nat, B ≤ n → 0 ≤ bdiffIter h r a n)
     (hbdry : ∀ t : Nat, 1 ≤ t → t < r → ∀ n : Nat, B - h ≤ n → n < B → 0 ≤ bdiffIter h t a n)
