@@ -1,0 +1,84 @@
+== Method A: verify_diagrams.py ==
+[PASS] Methods A1 (Young diagram) & A2 (beta-set) agree on all 4310 odd-part partitions for 0 <= n <= 35.
+[PASS] All 100 entries of Singh-Barman Table 2 (1 <= k, n <= 10) match exactly.
+[PASS] Claim (i): b(10, 13) = 5 < 6 = b(11, 13), exact cell lists verified (5 and 6 cells).
+[PASS] Claim (ii): b(k, k+3) = 5 and b(k+1, k+3) = floor((k+3)/2) for all 3 <= k <= 32; below-domain k=1,2 fail law (3, 4 != 5); ties at k=7,8; first odd failure k=9.
+[PASS] Claim (iii): n = 13 is the unique least permitted failure over all even k >= 8 and 0 <= n <= 13; excluded diagonal n=k+1 fails at k=8,10,12.
+[INFO] Wrote cross-check table to replay-out/diagrams_n35.json
+== Method B: verify_marked_positive.c ==
+[PASS] Method B (zero-cancellation positive marked-cell product) computed for 1 <= k <= 181, 0 <= n <= 365.
+[PASS] Method B matches Methods A1/A2 on all 1260 entries (1 <= k <= 35, 0 <= n <= 35).
+[PASS] Claim (ii) verified via Method B for all 3 <= k <= 180.
+[PASS] IMG01 triangle identity verified on all 16470 pairs (1 <= H <= 180, 0 <= c <= H, n <= 360).
+[PASS] IMG01 sharpness verified on H = c - 1 for all 2 <= c <= 180 (+1 even c, -1 odd c).
+[PASS] IMG01 even-offset companion verified: v(m) >= 0 (3 <= m <= 35), D(k,k+2s) >= 0 on triangle with unique ties at (3,2) and (4,4).
+[PASS] TGC01 divisor bound verified: sum_{j=1}^{63} max(8*tau(j)-sigma(j), 0) = 199; 5(s+199) < 8s iff s >= 332 (c >= 664).
+[PASS] TGC01 finite join verified for all 1 <= c <= 663 (both parities + k=c even endpoints).
+[PASS] TGC01 half-band wedge verified on all 9810 pairs (even 20 <= k <= 198, 1 <= c <= k; + 90 pairs for even 2 <= k <= 18 = 9900 total).
+[PASS] Small even rows k = 10, 12, 14, 16, 18 verified within 1 <= c <= k.
+[PASS] TGC01 boundary breakdown at c = k+1, k+2: D(20,41)=16 > 0, D(22,45)=0 (tie), D(24,49)=-40 < 0; across even 20<=k<=180: c=k+1 negative count=79, c=k+2 negative count=0.
+[PASS] OEIS A090868: all 14572 entries of b090868.txt match C(c) exactly.
+== Method C: verify_thm31_certs.c --side-15-17 ==
+[PASS] Pentagonal (-q; q)_inf matches direct odd-part Euler product for all 0 <= n <= 2000.
+[PASS] Method C (Qu-Zang Thm 3.1) matches Method B on all 29646 entries (1 <= k <= 81, 0 <= n <= 365).
+[PASS] Full rectangle 1 <= k <= 81, 0 <= n <= 10000: Claim (ii) holds for 3 <= k <= 80; Qu-Zang range has exactly 31 permitted (38 total) violations; all 27 even k = 8..60 match c_max table.
+[PASS] Claim (iv) k = 8 single-period certificate (L=5040, degH=24, m0=5): sole negative [q^9]F_8 = -3, [q^n]F_8 >= 3 for all n >= 16, all 5040 residue lines exact degree <= 3 with Delta^0 >= 3, Delta^1..3 >= 0, Delta^4 = 0.
+  [AUDIT k=18] step-by-step odd-part absorption check:
+    after a= 1 (u= 3): e=19, e+u=22, last_neg=5999, neg_mass=9686260, min(F[e+u..])=-3841 (at n=75) [needs more parts]
+    after a= 3 (u= 5): e=19, e+u=24, last_neg=2279, neg_mass=1124401, min(F[e+u..])=-1911 (at n=73) [needs more parts]
+    after a= 5 (u= 7): e=19, e+u=26, last_neg=203, neg_mass=41086, min(F[e+u..])=-893 (at n=67) [needs more parts]
+    after a= 7 (u= 9): e=19, e+u=28, last_neg= 81, neg_mass=5021, min(F[e+u..])=-313 (at n=59) [needs more parts]
+    after a= 9 (u=11): e=19, e+u=30, last_neg= 55, neg_mass=820, min(F[e+u..])=-83 (at n=43) [needs more parts]
+    after a=11 (u=13): e=19, e+u=32, last_neg= 43, neg_mass=228, min(F[e+u..])=-31 (at n=37) [needs more parts]
+[INFO] Running all-n period-absorption certificates for all 27 even k = 8..60...
+  [CERT k= 8] c_max=  0 | T_base=  104 | max_a= 7 (u= 9) | e= 9 | last_neg=   9 | neg_mass=3 <= min_tail=8
+  [CERT k=10] c_max=  5 | T_base=  104 | max_a= 9 (u=11) | e=11 | last_neg=  15 | neg_mass=6 <= min_tail=13
+  [CERT k=12] c_max=  7 | T_base=  119 | max_a=11 (u=13) | e=13 | last_neg=  19 | neg_mass=12 <= min_tail=23
+  [CERT k=14] c_max=  9 | T_base=  149 | max_a=13 (u=15) | e=15 | last_neg=  23 | neg_mass=22 <= min_tail=28
+  [CERT k=16] c_max= 13 | T_base=  164 | max_a=17 (u=19) | e=17 | last_neg=  29 | neg_mass=44 <= min_tail=69
+  [CERT k=18] c_max= 15 | T_base=  220 | max_a=19 (u=21) | e=19 | last_neg=  33 | neg_mass=79 <= min_tail=79
+  [CERT k=20] c_max= 19 | T_base=  389 | max_a=23 (u=25) | e=21 | last_neg=  39 | neg_mass=150 <= min_tail=158
+  [CERT k=22] c_max= 21 | T_base=  690 | max_a=27 (u=29) | e=23 | last_neg=  43 | neg_mass=272 <= min_tail=276
+  [CERT k=24] c_max= 25 | T_base= 1219 | max_a=33 (u=35) | e=25 | last_neg=  49 | neg_mass=506 <= min_tail=714
+  [CERT k=26] c_max= 29 | T_base= 2130 | max_a=37 (u=39) | e=27 | last_neg=  55 | neg_mass=922 <= min_tail=1127
+  [CERT k=28] c_max= 33 | T_base= 3673 | max_a=41 (u=43) | e=29 | last_neg=  61 | neg_mass=1680 <= min_tail=1707
+  [CERT k=30] c_max= 39 | T_base= 6245 | max_a=47 (u=49) | e=31 | last_neg=  69 | neg_mass=3054 <= min_tail=3596
+  [CERT k=32] c_max= 43 | T_base=10490 | max_a=53 (u=55) | e=33 | last_neg=  75 | neg_mass=5554 <= min_tail=7092
+  [CERT k=34] c_max= 47 | T_base=17440 | max_a=59 (u=61) | e=35 | last_neg=  81 | neg_mass=9967 <= min_tail=13375
+  [CERT k=36] c_max= 53 | T_base=28759 | max_a=63 (u=65) | e=37 | last_neg=  89 | neg_mass=17971 <= min_tail=18016
+  [CERT k=38] c_max= 57 | T_base=47121 | max_a=71 (u=73) | e=39 | last_neg=  95 | neg_mass=32051 <= min_tail=42497
+  [CERT k=40] c_max= 63 | T_base=76833 | max_a=77 (u=79) | e=41 | last_neg= 103 | neg_mass=57440 <= min_tail=72405
+  [CERT k=42] c_max= 69 | T_base=124820 | max_a=83 (u=85) | e=43 | last_neg= 111 | neg_mass=102364 <= min_tail=120388
+  [CERT k=44] c_max= 75 | T_base=202214 | max_a=89 (u=91) | e=45 | last_neg= 119 | neg_mass=181728 <= min_tail=195361
+  [CERT k=46] c_max= 81 | T_base=326902 | max_a=97 (u=99) | e=47 | last_neg= 127 | neg_mass=322007 <= min_tail=395631
+  [CERT k=48] c_max= 87 | T_base=527613 | max_a=103 (u=105) | e=49 | last_neg= 135 | neg_mass=569226 <= min_tail=614251
+  [CERT k=50] c_max= 93 | T_base=850469 | max_a=111 (u=113) | e=51 | last_neg= 143 | neg_mass=1003626 <= min_tail=1175426
+  [CERT k=52] c_max= 99 | T_base=1369491 | max_a=119 (u=121) | e=53 | last_neg= 151 | neg_mass=1762405 <= min_tail=2185443
+  [CERT k=54] c_max=107 | T_base=2203436 | max_a=125 (u=127) | e=55 | last_neg= 161 | neg_mass=3101929 <= min_tail=3211161
+  [CERT k=56] c_max=113 | T_base=3542763 | max_a=133 (u=135) | e=57 | last_neg= 169 | neg_mass=5434515 <= min_tail=5731716
+  [CERT k=58] c_max=121 | T_base=5692840 | max_a=141 (u=143) | e=59 | last_neg= 179 | neg_mass=9516593 <= min_tail=10012890
+  [CERT k=60] c_max=129 | T_base=9143129 | max_a=149 (u=151) | e=61 | last_neg= 189 | neg_mass=16584409 <= min_tail=17152166
+[PASS] All 27 even k = 8..60 certified for ALL n >= 0 with exact c_max match.
+[PASS] IMG02 Laurent coefficients D_a, D_e, D_f verified in exact rational arithmetic for all 3 <= k <= 30.
+[PASS] Dong-Ji log-concavity q(s)^2 >= q(s-1)q(s+1) verified directly for 33 <= s <= 81999 (sharp: s=32 fails).
+[PASS] Truncated ratio floor(sum_{j=0}^{4000} q(30000-j)/q(30000)) = 191 > 190.
+  [IMG02 SCAN k= 3] exhaustive 0..30000: last D>=0 at 81 => N*(3) = 82 (low negatives: 4; count=1)
+  [IMG02 TAIL CERT k= 3] C=190, h=315, b=1890, P_lcm=8 | slopes=0, min_scaled_diff=14794446792 >= 0, prefix & orders 1..3 >= 0
+  [IMG02 SCAN k= 5] exhaustive 0..30000: last D>=0 at 586 => N*(5) = 587 (low negatives: 6; count=1)
+  [IMG02 TAIL CERT k= 5] C=190, h=315, b=1890, P_lcm=8 | slopes=0, min_scaled_diff=13294162560 >= 0, prefix & orders 1..3 >= 0
+  [IMG02 SCAN k= 7] exhaustive 0..30000: last D>=0 at 2201 => N*(7) = 2202 (low negatives: 8; count=1)
+  [IMG02 TAIL CERT k= 7] C=190, h=315, b=1890, P_lcm=16 | slopes=0, min_scaled_diff=22254165584 >= 0, prefix & orders 1..3 >= 0
+  [IMG02 SCAN k= 9] exhaustive 0..30000: last D>=0 at 5907 => N*(9) = 5908 (low negatives: 10 12 14; count=3)
+  [IMG02 TAIL CERT k= 9] C=190, h=315, b=2205, P_lcm=16 | slopes=0, min_scaled_diff=16586385120 >= 0, prefix & orders 1..3 >= 0
+  [IMG02 SCAN k=11] exhaustive 0..30000: last D>=0 at 13008 => N*(11) = 13009 (low negatives: 12 14 16 18; count=4)
+  [IMG02 TAIL CERT k=11] C=190, h=315, b=2205, P_lcm=176 | slopes=0, min_scaled_diff=105434187936 >= 0, prefix & orders 1..3 >= 0
+  [IMG02 SCAN k=13] exhaustive 0..30000: last D>=0 at 25121 => N*(13) = 25122 (low negatives: 14 16 18 20 22; count=5)
+  [IMG02 TAIL CERT k=13] C=190, h=315, b=2205, P_lcm=2288 | slopes=0, min_scaled_diff=178662612128 >= 0, prefix & orders 1..3 >= 0
+[PASS] IMG02 D1 scope (odd k = 3, 5, 7, 9, 11, 13): all 6 exact thresholds N*(k) and all-n tail certificates verified.
+[SIDE CHECK — OUTSIDE D1 CORE] Checking odd k = 15 (n <= 50000) and k = 17 (n <= 82000)...
+  [SIDE CHECK k=15] exhaustive 0..50000: N*(15) = 44182, floor_ratio=247 > 246
+  [IMG02 TAIL CERT k=15] C=246, h=315, b=2205, P_lcm=4576 | slopes=0, min_scaled_diff=261108207360 >= 0, prefix & orders 1..3 >= 0
+  [SIDE CHECK k=17] exhaustive 0..82000: N*(17) = 72440, floor_ratio=316 > 315
+  [IMG02 TAIL CERT k=17] C=315, h=315, b=2205, P_lcm=77792 | slopes=0, min_scaled_diff=6806264246496 >= 0, prefix & orders 1..3 >= 0
+[PASS] Labelled side check (k = 15, 17) verified.
+REPLAY PASS: Methods A, B and C exited 0

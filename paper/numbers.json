@@ -1,0 +1,862 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "witness_box_asserts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_b10_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "least_pairs_count",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "least_unique_fail",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "qz_b3_82_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kcert_keys",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kcert_base_ok",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kcert_K_two_groups",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "kcert_K_split",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_42",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_44",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_46",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_52",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_54",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_56",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_58",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cert_ok_60",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k18_equality",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k18_parity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k18_two_pairs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k18_restore",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "compD_tail_sample",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "compD_even_small",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "compD_odd_small",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q13_pentagonal",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dj_floor_exceeds_C",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "logconcave_prefix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "logconcave_sharp_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "majorant_prefix_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "odd_negset_13",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "compD_j0",
+      "note": "input_param: 8 squared, the threshold of the divisor-pairing bound",
+      "raw": "64"
+    },
+    {
+      "key": "compD_kc",
+      "note": "input_param: largest complement whose endpoint sign is evaluated in the kernel (compD_endpoint_le19)",
+      "raw": "19"
+    },
+    {
+      "key": "dj_jmax",
+      "note": "input_param: truncation of the ratio sum",
+      "raw": "4000"
+    },
+    {
+      "key": "enum_nmax",
+      "note": "input_param: enumeration ceiling of the C audit",
+      "raw": "35"
+    },
+    {
+      "key": "k18_thru",
+      "note": "input_param: Method C adds the small odd parts through 19 at k = 18",
+      "raw": "19"
+    },
+    {
+      "key": "k18_u",
+      "note": "input_param: Method C u = through + 2 at k = 18",
+      "raw": "21"
+    },
+    {
+      "key": "odd_C",
+      "note": "input_param: constant C of the 315-period majorant",
+      "raw": "190"
+    },
+    {
+      "key": "odd_prefix",
+      "note": "input_param: exact prefix of the odd-k theorem",
+      "raw": "30000"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "cert_rows": "8 & 0 & 0 & 11 & 3 & 20 & 9 & 36 & 53 & 26 & 61 & 17971 & 98 & 22395 \\\\\n10 & 5 & 2 & 11 & 6 & 22 & 13 & 38 & 57 & 28 & 65 & 32051 & 104 & 36015 \\\\\n12 & 7 & 3 & 11 & 12 & 24 & 22 & 40 & 63 & 31 & 71 & 57440 & 112 & 64952 \\\\\n14 & 9 & 4 & 13 & 22 & 28 & 37 & 42 & 69 & 34 & 79 & 102364 & 122 & 130656 \\\\\n16 & 13 & 6 & 15 & 44 & 32 & 57 & 44 & 75 & 37 & 85 & 181728 & 130 & 228561 \\\\\n18 & 15 & 7 & 17 & 85 & 36 & 97 & 46 & 81 & 40 & 91 & 322007 & 138 & 394584 \\\\\n20 & 19 & 9 & 21 & 150 & 42 & 171 & 48 & 87 & 43 & 97 & 569226 & 146 & 672769 \\\\\n22 & 21 & 10 & 25 & 272 & 48 & 311 & 50 & 93 & 46 & 105 & 1003626 & 156 & 1272790 \\\\\n24 & 25 & 12 & 29 & 506 & 54 & 558 & 52 & 99 & 49 & 111 & 1762405 & 164 & 2117518 \\\\\n26 & 29 & 14 & 35 & 922 & 62 & 1123 & 54 & 107 & 53 & 119 & 3101929 & 174 & 3898833 \\\\\n28 & 33 & 16 & 39 & 1680 & 68 & 1937 & 56 & 113 & 56 & 127 & 5434515 & 184 & 7081733 \\\\\n30 & 39 & 19 & 45 & 3054 & 76 & 3793 & 58 & 121 & 60 & 135 & 9516593 & 194 & 12699935 \\\\\n32 & 43 & 21 & 49 & 5554 & 82 & 6377 & 60 & 129 & 64 & 145 & 16584409 & 206 & 25004408 \\\\\n34 & 47 & 23 & 53 & 9967 & 88 & 10551 &  &  &  &  &  &  &  \\\\",
+    "least_rows": "$(8,10)$ & $2$ & $5$ & $1$ & $+4$ (holds) \\\\\n$(8,11)$ & $3$ & $5$ & $5$ & $0$ (tie) \\\\\n$(8,12)$ & $4$ & $9$ & $5$ & $+4$ (holds) \\\\\n$(8,13)$ & $5$ & $11$ & $10$ & $+1$ (holds) \\\\\n$(10,12)$ & $2$ & $6$ & $1$ & $+5$ (holds) \\\\\n$(10,13)$ & $3$ & $5$ & $6$ & $-1$ (\\textbf{least failure}) \\\\",
+    "odd_rows": "$3$ & $1$ & $82$ & $88.83$ & $77.07$ & $0.92315$ \\\\\n$5$ & $1$ & $587$ & $616.85$ & $587.46$ & $0.95161$ \\\\\n$7$ & $1$ & $2202$ & $2256.85$ & $2201.98$ & $0.97570$ \\\\\n$9$ & $5$ & $5908$ & $5995.78$ & $5907.61$ & $0.98536$ \\\\\n$11$ & $7$ & $13009$ & $13136.44$ & $13007.11$ & $0.99030$ \\\\\n$13$ & $9$ & $25122$ & $25297.44$ & $25119.12$ & $0.99306$ \\\\"
+  },
+  "values": {
+    "a090868_n": {
+      "auxiliary": false,
+      "key": "a090868_n",
+      "note": "number of A090868 terms printed",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "a090868_terms": {
+      "auxiliary": false,
+      "key": "a090868_terms",
+      "note": "C(1), ..., C(15)",
+      "ratio": null,
+      "raw": "1, 1, 3, 2, 6, 5, 11, 8, 20, 15, 32, 24, 51, 39, 80",
+      "tex": "1, 1, 3, 2, 6, 5, 11, 8, 20, 15, 32, 24, 51, 39, 80",
+      "word": null
+    },
+    "cmax60": {
+      "auxiliary": true,
+      "key": "cmax60",
+      "note": "c_max(60)",
+      "ratio": null,
+      "raw": "129",
+      "tex": "129",
+      "word": "one hundred twenty-nine"
+    },
+    "compD_c0": {
+      "auxiliary": false,
+      "key": "compD_c0",
+      "note": "complement cutoff 2 s0",
+      "ratio": null,
+      "raw": "664",
+      "tex": "664",
+      "word": "six hundred sixty-four"
+    },
+    "compD_c1": {
+      "auxiliary": false,
+      "key": "compD_c1",
+      "note": "largest odd complement of the finite join",
+      "ratio": null,
+      "raw": "663",
+      "tex": "663",
+      "word": "six hundred sixty-three"
+    },
+    "compD_c2": {
+      "auxiliary": false,
+      "key": "compD_c2",
+      "note": "largest even complement of the finite join",
+      "ratio": null,
+      "raw": "662",
+      "tex": "662",
+      "word": "six hundred sixty-two"
+    },
+    "compD_even_small_margins": {
+      "auxiliary": false,
+      "key": "compD_even_small_margins",
+      "note": "D(c, 2c) for c = 2, 4, ..., 18, literal enumeration",
+      "ratio": null,
+      "raw": "1, 0, 3, 3, 9, 17, 31, 50, 89",
+      "tex": "1, 0, 3, 3, 9, 17, 31, 50, 89",
+      "word": null
+    },
+    "compD_even_small_max": {
+      "auxiliary": false,
+      "key": "compD_even_small_max",
+      "note": "largest small even endpoint re-checked",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "compD_ext_count": {
+      "auxiliary": false,
+      "key": "compD_ext_count",
+      "note": "endpoint signs 20 <= c <= 663 outside the kernel",
+      "ratio": null,
+      "raw": "644",
+      "tex": "644",
+      "word": "six hundred forty-four"
+    },
+    "compD_j0": {
+      "auxiliary": false,
+      "key": "compD_j0",
+      "note": "input_param: 8 squared, the threshold of the divisor-pairing bound",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "compD_jhead": {
+      "auxiliary": false,
+      "key": "compD_jhead",
+      "note": "last j of the finite divisor head",
+      "ratio": null,
+      "raw": "63",
+      "tex": "63",
+      "word": "sixty-three"
+    },
+    "compD_kc": {
+      "auxiliary": false,
+      "key": "compD_kc",
+      "note": "input_param: largest complement whose endpoint sign is evaluated in the kernel (compD_endpoint_le19)",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "compD_kc1": {
+      "auxiliary": false,
+      "key": "compD_kc1",
+      "note": "least complement left to the external endpoint check",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "compD_lhs": {
+      "auxiliary": false,
+      "key": "compD_lhs",
+      "note": "5 (s0 + 199)",
+      "ratio": null,
+      "raw": "2655",
+      "tex": "2655",
+      "word": "two thousand six hundred fifty-five"
+    },
+    "compD_rhs": {
+      "auxiliary": false,
+      "key": "compD_rhs",
+      "note": "8 s0",
+      "ratio": null,
+      "raw": "2656",
+      "tex": "2656",
+      "word": "two thousand six hundred fifty-six"
+    },
+    "compD_s0": {
+      "auxiliary": false,
+      "key": "compD_s0",
+      "note": "least s with 5(s + 199) < 8s",
+      "ratio": null,
+      "raw": "332",
+      "tex": "332",
+      "word": "three hundred thirty-two"
+    },
+    "compD_spb": {
+      "auxiliary": false,
+      "key": "compD_spb",
+      "note": "s0 + 199",
+      "ratio": null,
+      "raw": "531",
+      "tex": "531",
+      "word": "five hundred thirty-one"
+    },
+    "compD_sum": {
+      "auxiliary": false,
+      "key": "compD_sum",
+      "note": "sum of positive 8 tau(j) - sigma(j), j <= 63",
+      "ratio": null,
+      "raw": "199",
+      "tex": "199",
+      "word": "one hundred ninety-nine"
+    },
+    "dj_floor": {
+      "auxiliary": false,
+      "key": "dj_floor",
+      "note": "floor of sum_{j <= 4000} q(30000 - j)/q(30000)",
+      "ratio": null,
+      "raw": "191",
+      "tex": "191",
+      "word": "one hundred ninety-one"
+    },
+    "dj_jmax": {
+      "auxiliary": false,
+      "key": "dj_jmax",
+      "note": "input_param: truncation of the ratio sum",
+      "ratio": null,
+      "raw": "4000",
+      "tex": "4000",
+      "word": "four thousand"
+    },
+    "enum_nmax": {
+      "auxiliary": false,
+      "key": "enum_nmax",
+      "note": "input_param: enumeration ceiling of the C audit",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "enum_total": {
+      "auxiliary": false,
+      "key": "enum_total",
+      "note": "sum of q(n) over 0 <= n <= 35",
+      "ratio": null,
+      "raw": "4310",
+      "tex": "4310",
+      "word": "four thousand three hundred ten"
+    },
+    "k18_coeffs": {
+      "auxiliary": false,
+      "key": "k18_coeffs",
+      "note": "negative coefficients at k = 18",
+      "ratio": null,
+      "raw": "-8, -5, -9, -11, -13, -13, -15, -5",
+      "tex": "-8, -5, -9, -11, -13, -13, -15, -5",
+      "word": null
+    },
+    "k18_eu": {
+      "auxiliary": false,
+      "key": "k18_eu",
+      "note": "e + u at k = 18",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "k18_mass": {
+      "auxiliary": false,
+      "key": "k18_mass",
+      "note": "total negative mass A at k = 18",
+      "ratio": null,
+      "raw": "79",
+      "tex": "79",
+      "word": "seventy-nine"
+    },
+    "k18_negset": {
+      "auxiliary": false,
+      "key": "k18_negset",
+      "note": "negative index set at k = 18",
+      "ratio": null,
+      "raw": "19, 21, 23, 25, 27, 29, 31, 33",
+      "tex": "19, 21, 23, 25, 27, 29, 31, 33",
+      "word": null
+    },
+    "k18_pair_p1": {
+      "auxiliary": false,
+      "key": "k18_pair_p1",
+      "note": "first restored pair, omitted part",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "k18_pair_p2": {
+      "auxiliary": false,
+      "key": "k18_pair_p2",
+      "note": "second restored pair, omitted part",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "k18_pair_r1": {
+      "auxiliary": false,
+      "key": "k18_pair_r1",
+      "note": "first restored pair, residue",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "k18_pair_r2": {
+      "auxiliary": false,
+      "key": "k18_pair_r2",
+      "note": "second restored pair, residue",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "k18_pair_val": {
+      "auxiliary": false,
+      "key": "k18_pair_val",
+      "note": "F' value of each restored pair",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "k18_restore": {
+      "auxiliary": false,
+      "key": "k18_restore",
+      "note": "D(18, 41)",
+      "ratio": null,
+      "raw": "97",
+      "tex": "97",
+      "word": "ninety-seven"
+    },
+    "k18_s0": {
+      "auxiliary": false,
+      "key": "k18_s0",
+      "note": "argmin of F prime past e + u at k = 18",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "k18_thru": {
+      "auxiliary": false,
+      "key": "k18_thru",
+      "note": "input_param: Method C adds the small odd parts through 19 at k = 18",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "k18_u": {
+      "auxiliary": false,
+      "key": "k18_u",
+      "note": "input_param: Method C u = through + 2 at k = 18",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "kc18_A": {
+      "auxiliary": false,
+      "key": "kc18_A",
+      "note": "kernel A of cert18",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "kc18_eu": {
+      "auxiliary": false,
+      "key": "kc18_eu",
+      "note": "kernel e + u of cert18",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "kc18_min": {
+      "auxiliary": false,
+      "key": "kc18_min",
+      "note": "min F prime over even s, kernel cert18 prefix",
+      "ratio": null,
+      "raw": "97",
+      "tex": "97",
+      "word": "ninety-seven"
+    },
+    "kc_close_A": {
+      "auxiliary": false,
+      "key": "kc_close_A",
+      "note": "A at that row",
+      "ratio": null,
+      "raw": "9967",
+      "tex": "9967",
+      "word": "nine thousand nine hundred sixty-seven"
+    },
+    "kc_close_k": {
+      "auxiliary": false,
+      "key": "kc_close_k",
+      "note": "kernel row with the least min F prime / A",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "kc_close_min": {
+      "auxiliary": false,
+      "key": "kc_close_min",
+      "note": "min F prime over even s at that row",
+      "ratio": null,
+      "raw": "10551",
+      "tex": "10{,}551",
+      "word": "ten thousand five hundred fifty-one"
+    },
+    "kcert_K": {
+      "auxiliary": false,
+      "key": "kcert_K",
+      "note": "lcm K of the kernel base sets",
+      "ratio": null,
+      "raw": "K = 105 for k le 28 and 315 for k ge 30",
+      "tex": "$K = 105$ for $k \\le 28$ and $315$ for $k \\ge 30$",
+      "word": null
+    },
+    "kcert_bases": {
+      "auxiliary": false,
+      "key": "kcert_bases",
+      "note": "base sets S_0 of the kernel certificates",
+      "ratio": null,
+      "raw": "{1, 3, 5, 7} for k le 16, with 15 added for k ge 18, 21 for k ge 22, 35 for k ge 28, 9 for k ge 30, 45 for k ge 32, 63 for k ge 38 and 105 for k ge 52",
+      "tex": "$\\{1, 3, 5, 7\\}$ for $k \\le 16$, with $15$ added for $k \\ge 18$, $21$ for $k \\ge 22$, $35$ for $k \\ge 28$, $9$ for $k \\ge 30$, $45$ for $k \\ge 32$, $63$ for $k \\ge 38$ and $105$ for $k \\ge 52$",
+      "word": null
+    },
+    "lcm_odd9": {
+      "auxiliary": false,
+      "key": "lcm_odd9",
+      "note": "lcm(1, 3, 5, 7, 9)",
+      "ratio": null,
+      "raw": "315",
+      "tex": "315",
+      "word": "three hundred fifteen"
+    },
+    "n_bands": {
+      "auxiliary": false,
+      "key": "n_bands",
+      "note": "number of even k in [8, 60]",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "nstar13": {
+      "auxiliary": false,
+      "key": "nstar13",
+      "note": "N*(13)",
+      "ratio": null,
+      "raw": "25122",
+      "tex": "25{,}122",
+      "word": "twenty-five thousand one hundred twenty-two"
+    },
+    "odd_C": {
+      "auxiliary": false,
+      "key": "odd_C",
+      "note": "input_param: constant C of the 315-period majorant",
+      "ratio": null,
+      "raw": "190",
+      "tex": "190",
+      "word": "one hundred ninety"
+    },
+    "odd_pairs": {
+      "auxiliary": false,
+      "key": "odd_pairs",
+      "note": "(c_circ(k), N*(k)) for k = 3, ..., 13",
+      "ratio": null,
+      "raw": "$(1, 82)$, $(1, 587)$, $(1, 2202)$, $(5, 5908)$, $(7, 13009)$, and $(9, 25122)$",
+      "tex": "$(1, 82)$, $(1, 587)$, $(1, 2202)$, $(5, 5908)$, $(7, 13009)$, and $(9, 25122)$",
+      "word": null
+    },
+    "odd_prefix": {
+      "auxiliary": false,
+      "key": "odd_prefix",
+      "note": "input_param: exact prefix of the odd-k theorem",
+      "ratio": null,
+      "raw": "30000",
+      "tex": "30{,}000",
+      "word": "thirty thousand"
+    },
+    "q13": {
+      "auxiliary": false,
+      "key": "q13",
+      "note": "q(13), odd-part partitions of 13",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "qz_b3_82": {
+      "auxiliary": false,
+      "key": "qz_b3_82",
+      "note": "b(3,82), recomputed (Qu--Zang Theorem 1.4)",
+      "ratio": null,
+      "raw": "515393",
+      "tex": "515{,}393",
+      "word": "five hundred fifteen thousand three hundred ninety-three"
+    },
+    "qz_b4_82": {
+      "auxiliary": false,
+      "key": "qz_b4_82",
+      "note": "b(4,82), recomputed (Qu--Zang Theorem 1.4)",
+      "ratio": null,
+      "raw": "515487",
+      "tex": "515{,}487",
+      "word": "five hundred fifteen thousand four hundred eighty-seven"
+    },
+    "qz_counts": {
+      "auxiliary": false,
+      "key": "qz_counts",
+      "note": "per-k failure counts for k = 8, ..., 20",
+      "ratio": null,
+      "raw": "0 + 2 + 3 + 4 + 6 + 7 + 9",
+      "tex": "0 + 2 + 3 + 4 + 6 + 7 + 9",
+      "word": null
+    },
+    "qz_failures": {
+      "auxiliary": false,
+      "key": "qz_failures",
+      "note": "failures with 8 <= k <= 20",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "qz_ks": {
+      "auxiliary": false,
+      "key": "qz_ks",
+      "note": "k = 8, 10, ..., 20",
+      "ratio": null,
+      "raw": "8, 10, 12, 14, 16, 18, 20",
+      "tex": "8, 10, 12, 14, 16, 18, 20",
+      "word": null
+    },
+    "total_failures": {
+      "auxiliary": false,
+      "key": "total_failures",
+      "note": "failures over all 27 bands",
+      "ratio": null,
+      "raw": "713",
+      "tex": "713",
+      "word": "seven hundred thirteen"
+    },
+    "two13": {
+      "auxiliary": false,
+      "key": "two13",
+      "note": "two-term asymptotic at k = 13",
+      "ratio": null,
+      "raw": "25119.12",
+      "tex": "25119.12",
+      "word": null
+    }
+  }
+}
