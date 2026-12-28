@@ -9,7 +9,7 @@
     "specification_definitions": 90,
     "compared_theorems": 83,
     "supporting": 931,
-    "note": "Verify.lean queries 83 compared Spec theorems and 931 other declarations. Helpers without their own query are outside the standalone report count. For the 90 public packet definitions and their generated support, the local audit recorded 111 definition comparisons in receipt.json (spec_comparator_definitions_checked). The submitted comparator.json selects 83 theorems and no separate definitions. The 300 Sanity records are separate. The source ledger labels 49 compared claims supporting and 22 compound_core. Words of this record were corrected after the audit with AI systems of OpenAI. Each new passage was read in a fresh session that had not written it, the last by Google."
+    "note": "Verify.lean queries 83 compared Spec theorems and 931 other declarations. Helpers without their own query are outside the standalone report count. For the 90 public packet definitions and their generated support, the local audit recorded 111 definition comparisons in receipt.json (spec_comparator_definitions_checked). The submitted comparator.json selects 83 theorems and no separate definitions. The 300 Sanity records are separate. The source ledger labels 49 compared claims supporting and 22 compound_core. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
   },
   "claims": [
     {

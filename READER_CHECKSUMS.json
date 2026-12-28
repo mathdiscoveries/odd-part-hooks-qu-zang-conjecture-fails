@@ -5828,9 +5828,9 @@
       "path": "OddPartHooksQuZangConjectureFails/fidelity.json",
       "source_sha256": "ef7f0e6025b9cdae5347931803960463f95b21b0c7189b1a1ec6a7669234c203",
       "source_lines": 1903,
-      "reader_sha256": "3935d56e17420fb3431c6f8dce71df14deb67df87f46646bb0f2550f97fe8677",
+      "reader_sha256": "7d67fe20d355266647be4d8db6df007a1d659c19781169e64c39c07bbd5dda2f",
       "reader_lines": 1801,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/receipt.json",
