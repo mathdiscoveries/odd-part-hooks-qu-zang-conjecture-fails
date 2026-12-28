@@ -9,8 +9,9 @@ module
 # Shared definitions for `OddPartHooksQuZangConjectureFails`
 
 Computable definitions of `theoretician/note-d1.md` (Draft 2, 16eefde3), Section 1.
-Every definition is structurally recursive (pure Lean core, zero Mathlib imports),
-matching the frozen specification word-for-word.
+This module uses only Lean core (zero Mathlib imports). The generator `gen` recurses on its fuel,
+and no other definition here is recursive. The auxiliary predicate `IsOddPartition` has no
+counterpart in `Challenge.lean`.
 
 Generated and checked by AI systems.
 -/

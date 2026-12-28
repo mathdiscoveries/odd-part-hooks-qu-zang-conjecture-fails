@@ -17,9 +17,10 @@ public import OddPartHooksQuZangConjectureFails.CompD
 /-!
 # Exact frozen `Spec` namespace theorem exports (`OddPartHooksQuZangConjectureFails.SpecExport`)
 
-Exports every frozen theorem of `Challenge.lean` under `OddPartHooksQuZangConjectureFails.Spec`,
-statement for statement, delegating to the pure-kernel proofs in `Basic.lean`,
-`OutsideLemma.lean`, `CompDArith.lean`, `CompB.lean`, `CompDRow.lean` and `CompD.lean`.
+Exports the first 37 frozen theorems of `Challenge.lean` (`witness` through
+`compD_diag_of_endpoints`) under `OddPartHooksQuZangConjectureFails.Spec`, statement for statement,
+delegating to the pure-kernel proofs in `Basic.lean`, `OutsideLemma.lean`, `CompDArith.lean`,
+`CompB.lean`, `CompDRow.lean` and `CompD.lean`.
 
 Generated and checked by AI systems.
 -/
@@ -278,8 +279,8 @@ theorem Plin_odd (H c : Nat) (hH : H % 2 = 1) :
   rw [Plin_eq, pcount_eq, Tcount_eq, Fcount_eq]
   exact OddPartHooksQuZangConjectureFails.CompB.Plin_odd H c hH
 
-/-- The first-column generating-function count equals the number of partitions of `c` whose odd
-parts have one size (OEIS A090868). -/
+/-- The first-column generating-function count equals the number of partitions of `c` in which
+exactly one size of odd part occurs (OEIS A090868). -/
 theorem Ccol_eq_Ccount (c : Nat) : Ccol c = Ccount c := by
   rw [Ccol_eq, Ccount_eq]
   exact OddPartHooksQuZangConjectureFails.CompB.Ccol_eq_Ccount c

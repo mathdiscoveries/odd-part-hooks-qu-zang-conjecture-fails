@@ -26,9 +26,12 @@ Proves the four uniform saddle-point estimates at the saddle point `t = √(π²
 (parametrized by the eighth root `s := √(√(√t))`, so `t = s^8`, avoiding `Real.rpow` completely):
 1. `qodd_asymp`: `|(Spec.qodd n : ℝ) - (1 / (2 * π * √2)) * √(π / A_0) * t^(3/2) * exp (2 * A_0 / t)| ≤ 200 * t^(5/2) * exp (2 * A_0 / t)`
    for `t ≤ 10^{-56}`, hence `(Spec.qodd n : ℝ) ≥ (1 / 32) * t^(3/2) * exp (2 * A_0 / t)`.
-2. `Qsum_ratio_asymp`: `|(Spec.Qsum n : ℝ) / (Spec.qodd n : ℝ) - (1 / t + 1 / 2 + 3 / π²)| ≤ 10^6 * t^(1/2)`.
-3. `qdiff_ratio_asymp`: `|((Spec.qodd n : ℝ) - (Spec.qodd (n - 1) : ℝ)) / (Spec.qodd n : ℝ) - t| ≤ 10^6 * t^2`.
-4. `errK_div_qodd_bound`: for odd `k ≥ 10^{30}` and every `n` with `t = √(A_0 / n) ≤ 2 / k^2`
+2. `Qsum_ratio_asymp`: `|(Spec.Qsum n : ℝ) / (Spec.qodd n : ℝ) - (1 / t + 1 / 2 + 3 / π²)| ≤ 10^6 * t^(1/2)`
+   for `0 < t ≤ 10^{-56}`.
+3. `qdiff_ratio_asymp`: `|((Spec.qodd n : ℝ) - (Spec.qodd (n - 1) : ℝ)) / (Spec.qodd n : ℝ) - t| ≤ 10^6 * t^2`
+   for `0 < t ≤ 10^{-56}`.
+4. `errK_div_qodd_bound`: given the marked-row convolution identities for `b(k, n)` and
+   `b(k + 1, n)`, for odd `k ≥ 10^{30}` and every `n` with `0 < t = √(A_0 / n) ≤ 2 / k^2`
    (implied by `crossingY k n ≥ 1/2`, which is equivalent to `t ≤ 2 / (k * (k + 1))`),
    using the two-scale cutoff `θ_0 = max (300 * √k * s^12) (s^10)`:
    `‖Err_k(n)‖ / (Spec.qodd n : ℝ) ≤ 10^{22} / k^3`.
@@ -578,7 +581,7 @@ lemma inner_phase_approx {s θ : ℝ} (hs0 : 0 < s) (hs : s ≤ 1 / 10000000)
   linarith [show 0 ≤ t by positivity, show 0 ≤ θ ^ 4 / t ^ 5 by positivity, show 0 ≤ θ ^ 6 / t ^ 8 by positivity,
     show 20 * θ ^ 6 / t ^ 8 = 20 * (θ ^ 6 / t ^ 8) by ring]
 
-/-- Coarser inner-arc bound `‖P(e^{-t+iθ}) e^{nz} - G‖ ≤ G * (2 t + 2 |θ|^3 / t^4)` on `|θ| ≤ s^11`. -/
+/-- Coarser inner-arc bound `‖P(e^{-t+iθ}) e^{nz} - G‖ ≤ G * (40 t + 3 |θ|^3 / t^4)` on `|θ| ≤ s^11`. -/
 lemma inner_phase_coarse {s θ : ℝ} (hs0 : 0 < s) (hs : s ≤ 1 / 10000000)
     (hθ : |θ| ≤ s ^ 11) {n : Nat} (hn : (n : ℝ) = A0 / (s ^ 8) ^ 2) :
     let t := s ^ 8
@@ -2068,7 +2071,8 @@ theorem qdiff_ratio_asymp {s : ℝ} (hs0 : 0 < s) (hs : s ≤ 1 / 10000000) {n :
 /-! ## Section 5: Uniform Laurent remainder bound `‖Err_k(n)‖ / q(n) ≤ 10^22 / k^3` -/
 
 set_option maxHeartbeats 800000 in
-/-- **Uniform Laurent remainder bound**: for every odd `k ≥ 10^30` and every `n` with saddle
+/-- **Uniform Laurent remainder bound**, given the marked-row convolution identities for `b(k, n)`
+and `b(k + 1, n)`: for every odd `k ≥ 10^30` and every `n` with positive saddle
 parameter `t = s^8 = √(A_0 / n) ≤ 2 / k^2` (implied by `crossingY k n ≥ 1/2`, which is equivalent
 to `t ≤ 2 / (k * (k + 1))`), `‖Err_k(n)‖ / (Spec.qodd n : ℝ) ≤ 10^22 / k^3`. -/
 theorem errK_div_qodd_bound {k n : Nat} (hodd : k % 2 = 1) (hk : 10 ^ 30 ≤ k)

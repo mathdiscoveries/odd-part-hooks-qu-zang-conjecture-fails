@@ -19,11 +19,13 @@ With `D(k, n) = b(k, n) − b(k + 1, n)`:
   (`compD_odd_endpoint`, `compD_even_endpoint`), from the fixed-complement decomposition
   (`CompB.compB`), the first-row bounds of `CompDRow`, `C(2s + 1) ≤ p(s) + 2T(s)` and the
   cutoffs `5T(s) < s p(s)`, `8T(s) ≤ (s + 199) p(s)`;
-- the slopes `D(k + 2, k + 2 + c) = D(k, k + c) ∓ p(⌊c/2⌋)` for odd / even `c ≤ k`
+- the slopes `D(k + 2, k + 2 + c) = D(k, k + c) ∓ p(⌊c/2⌋)` for odd `c ≤ k` / even `2 ≤ c ≤ k`
   (`compD_odd_step`, `compD_even_step`);
 - the lifting of the endpoint sign `EndpointAt c` at one complement `c` (a condition only for
-  `1 ≤ c ≤ 663`, discharged unconditionally inside the Lean 4 kernel by `CompDEndpoints.lean`) to every even `k ≥ 20`
-  (`compD_of_endpointAt`, `compD_even_of_endpointAt`, `compD_diag_of_endpointAt`), and the
+  `1 ≤ c ≤ 663`, discharged unconditionally inside the Lean 4 kernel by `CompDEndpoints.lean`):
+  to the parity law for even `k ≥ 20` with `1 ≤ c ≤ k` (`compD_of_endpointAt`), to
+  `D(k, k + c) ≥ 0` for even `k` and even `2 ≤ c ≤ k` (`compD_even_of_endpointAt`), and to
+  `D(k, 2k − 1) < 0` for even `k ≥ 20` with `c = k − 1` (`compD_diag_of_endpointAt`); and the
   global statements from the full input `Endpoints` as corollaries.
 
 Generated and checked by AI systems.

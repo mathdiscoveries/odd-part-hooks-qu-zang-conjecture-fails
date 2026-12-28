@@ -19,8 +19,8 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 Pure-kernel proof of the step from the finite residue checks of the step-`h` majorant
 certificate of Theorem `thm:compC-finite` to the universal tail hypothesis `htail` of
-`Spec.nonneg_of_bdiff_cert`, for the certified series `G_u = T_u V_k` with
-`T_u = Π_{t < u} (1 − x^{2t+1})^{-1}` and a period `h` divisible by `1, 3, …, 2u − 1`
+`Spec.nonneg_of_bdiff_cert`, for `u ≥ 1`, the certified series `G_u = T_u V_k` with
+`T_u = Π_{t < u} (1 − x^{2t+1})^{-1}` and a period `h ≥ 1` divisible by `1, 3, …, 2u − 1`
 (the certificate is `u = 5`, `h = 315`):
 
 - backward differences are multiplications by `1 − x^h`, so
@@ -32,7 +32,8 @@ certificate of Theorem `thm:compC-finite` to the universal tail hypothesis `htai
   `h`-periodic and the increment of `g_s` over `p_s h` steps (`p_s = s/gcd(s, h)`) depends only on
   the residue modulo `h`: this is the residue form with periodic parts and slopes
   (`tail_residue`);
-- zero slopes and the nonnegative sum of one-period minima at every residue give
+- zero slopes and, at every residue, a nonnegative `tailMin` (the scaled `C` term plus the sum over
+  `s` of the one-period minima) give
   `Δ_h^{u−1} G_u ≥ 0` on the tail (`htail_of_tail_checks`), then `G_u ≥ 0` everywhere with the
   boundary and prefix checks (`Gser_nonneg_of_tail_checks`), and the majorant through
   `P V_k = (P/T_u) G_u`, where `P/T_u` counts partitions into odd parts at least `2u + 1`

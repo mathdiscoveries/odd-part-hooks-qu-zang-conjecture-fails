@@ -1396,10 +1396,10 @@ def bRatioFPS (H : Nat) : FPS := fun n =>
 /-- Odd integers `≥ w`. -/
 def oddGeB (w : Nat) (a : Nat) : Bool := a % 2 == 1 && decide (w ≤ a)
 
-/-- Odd integers `< m`. -/
+/-- Tests whether the natural number `a` is odd and `< m`. -/
 def oddLtB (m : Nat) (a : Nat) : Bool := a % 2 == 1 && decide (a < m)
 
-/-- The `d` missing odd integers `{m, m+2, ..., m + 2*(d-1)}`. -/
+/-- The `d` terms `m, m+2, ..., m + 2*(d-1)`; for odd `m`, the odd parts missing from the product. -/
 def missingOdds (m d : Nat) : List Nat := (List.range d).map (fun i => m + 2 * i)
 
 lemma nodup_missingOdds (m d : Nat) : (missingOdds m d).Nodup :=
@@ -1439,7 +1439,8 @@ lemma oddGe_mul_oddLt {m d : Nat} (hm_odd : m % 2 = 1) :
   · have hba : (a % 2 == 1) = false := beq_false_of_ne ha
     simp [hba]
 
-/-- Count of `M` = nonincreasing list of `h` odd integers in `[m, m + 2*d]` summing to `n`. -/
+/-- The nonincreasing lists of `h` parts from `m, m+2, ..., m + 2*d` with sum `n`; for odd `m` these
+are the odd parts in `[m, m + 2*d]`. -/
 def midList (h m d n : Nat) : List (List Nat) :=
   if m * h ≤ n ∧ (n - m * h) % 2 = 0 then
     (boxGen h d ((n - m * h) / 2)).map (List.map (fun x => m + 2 * x))

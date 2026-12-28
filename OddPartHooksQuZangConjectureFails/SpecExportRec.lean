@@ -14,8 +14,8 @@ public import OddPartHooksQuZangConjectureFails.CompDRec
 Exports, statement for statement, the Part 3 theorems of `Challenge.lean` for Theorem
 `thm:compD`: the coefficient recurrences of `compute_img01_gmp` and `img01_eval` in the archived
 checker `verify_marked_positive.c` (frozen in `SpecDefsRec`) compute the enumerative definitions
-of `SpecDefs`, the Boolean endpoint check is equivalent to `CompDEndpointAt`, and the twenty
-endpoint signs `c ≤ 19` hold. The proofs are in `CompDRec.lean`.
+of `SpecDefs`, the Boolean endpoint check is equivalent to `CompDEndpointAt`, and the nineteen
+endpoint signs `1 ≤ c ≤ 19` hold (`c = 0` is trivial). The proofs are in `CompDRec.lean`.
 
 Generated and checked by AI systems.
 -/

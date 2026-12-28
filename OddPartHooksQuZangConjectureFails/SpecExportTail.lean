@@ -12,10 +12,13 @@ public import OddPartHooksQuZangConjectureFails.CompCTail
 # Frozen `Spec` exports for the periodic-residue tail of Theorem `thm:compC-finite`
 (`SpecExportTail`)
 
-Exports under `OddPartHooksQuZangConjectureFails.Spec`, statement for statement, the step from
-the finite residue checks of the step-`h` majorant certificate to the tail hypothesis `htail` of
-`nonneg_of_bdiff_cert`, to `[x^n] G_u ≥ 0` for every `n`, and to the majorant hypothesis of
-`compC_tail_neg`, delegating to the pure-kernel proofs in `CompCTail.lean`. The certificate of the
+Exports under `OddPartHooksQuZangConjectureFails.Spec`, statement for statement, the theorems on
+the step-`h` majorant certificate, delegating to the pure-kernel proofs in `CompCTail.lean`. Let
+`u, h ≥ 1` with `h` divisible by `1, 3, …, 2u − 1`, and let `B ≥ u h + deg ρ`. The finite residue
+checks give the tail hypothesis `htail` of `nonneg_of_bdiff_cert`. Together with nonnegativity of
+the differences of orders `1 ≤ t < u − 1` on the boundary block `B − h ≤ m < B` and of `G_u` on the
+prefix `m < B`, they give `[x^n] G_u ≥ 0` for every `n` and, for `k ≥ 1`, the majorant hypothesis
+of `compC_tail_neg`. The certificate of the
 paper is the case `u = 5`, `h = 315`, where `Gser 5 = Gmaj`.
 
 Generated and checked by AI systems.

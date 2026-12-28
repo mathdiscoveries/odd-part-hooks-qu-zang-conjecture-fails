@@ -38,11 +38,12 @@ take an endpoint sign, log-concavity of `q` below `n` or the majorant at `n` inc
 kernel witness of its canonical non-vacuity proposition: the endpoint signs at `c = 1, 2`
 are decided outright, `c = 665` needs none, log-concavity is decided at `r = 33` (and shown to
 fail at `r = 32`), and the majorant and prefix are decided at `(k, n) = (30, 33)`.
-The Part 4 tail theorems are stated for every `u` and every period `h` divisible by
-`1, 3, …, 2u − 1`; the certificate is `(u, h) = (5, 315)` (where `Gser 5 = Gmaj`), whose
-structural hypotheses are decided here, while the residue checks themselves are large external
-evaluations. Their hypothesis-satisfiability witnesses take the toy instance `(u, h, k, C, B) = (1, 1, 1, 6, 4)`,
-where the slope vanishes and the lower bound is `0` (and `−4` at `C = 5`, where `[x^5] G_1 = −1`).
+The general Part 4 tail theorems are stated for every `u ≥ 1` and every period `h ≥ 1` divisible by
+`1, 3, …, 2u − 1`; the certificate is `(u, h) = (5, 315)` (where `Gser 5 = Gmaj`), whose structural
+hypotheses are decided here, while the residue checks themselves are large external evaluations.
+The three theorems that assume the residue checks have their hypothesis-satisfiability witnesses at
+the toy instance `(u, h, k, C, B) = (1, 1, 1, 6, 4)`, where the slope vanishes and the lower bound
+is `0` (and `−4` at `C = 5`, where `[x^5] G_1 = −1`).
 
 Generated and checked by AI systems.
 -/

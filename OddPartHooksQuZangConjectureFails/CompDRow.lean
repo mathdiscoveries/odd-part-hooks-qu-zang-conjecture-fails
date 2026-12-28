@@ -375,7 +375,7 @@ theorem compCode_inj {s : Nat} :
   have hlen' := sum_halfOdd hWodd'
   have hes := sum_half_even heven
   have hes' := sum_half_even heven'
-  -- a part `1` among the codes forces `j ≥ 4`
+  -- a nonempty block of ones coming from `V.length / 2` forces `j ≥ 4`
   have hW2 : ∀ {V : List Nat}, (∀ x ∈ V, 1 ≤ x ∧ x % 2 = 1 ∧ x < j) → ¬ 2 ≤ V.count 1 →
       V.length % 2 = 0 → V.length / 2 ≠ 0 → 4 ≤ j := by
     intro V hV hc hl hl0

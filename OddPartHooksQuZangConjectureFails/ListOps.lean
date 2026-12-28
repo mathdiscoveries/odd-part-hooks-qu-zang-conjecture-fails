@@ -574,7 +574,8 @@ lemma prefixEq_stepUpD (h d : Nat) {b_cur : List Int}
   rw [← boxFPS_ratio_d h d, div1Minus_mul1Minus (by omega : 1 ≤ d + 1)] at h3
   exact h3
 
-/-- Add `sign * x^{s2} * cur` into `acc` (half-index accumulator for `subQ2`). -/
+/-- Add `sign * cur` to `acc` coefficient by coefficient (half-index accumulator for `subQ2`); the
+shift is done by `addHalf`. -/
 def addScaledZip (sign : Int) : List Int → List Int → List Int
   | [], acc => acc
   | c :: cs, [] => (sign * c) :: addScaledZip sign cs []
@@ -872,7 +873,7 @@ def accByD (k : Nat) :
       else bs2
     else bs1
 
-/-- Strip trailing zeros from a polynomial coefficient list. -/
+/-- Strip leading zeros. `trimZeros` applies it to the reversed coefficient list. -/
 def trimZerosRev : List Int → List Int
   | [] => []
   | x :: xs => if x == 0 then trimZerosRev xs else x :: xs
@@ -912,7 +913,8 @@ def marginNumsList (k : Nat) : List (Nat × List Int) :=
   let bs := accByD k (k / 2 + 1) 0 [1] init
   (List.range (k + 1)).zipWith (fun idx p => (idx + 1, trimZeros (interleaveEvenOdd p.1 p.2))) bs
 
-/-- Exact `FPS` numerator for bucket `E` in `marginRatio k = bRatioFPS k - bRatioFPS (k + 1)`. -/
+/-- Numerator for bucket `E` of `bRatioFPS H`, at one hook length `H`. The difference of two of them,
+`marginNumFPS k E`, belongs to `marginRatio k = bRatioFPS k - bRatioFPS (k + 1)`. -/
 def bNumForE (H E : Nat) : FPS := fun n =>
   ∑ A ∈ Finset.range H, ∑ r ∈ Finset.range (A / 2 + 1),
     if H - 1 - A + 1 + r = E then bNumTerm H A r n else 0

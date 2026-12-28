@@ -99,8 +99,8 @@ def oneOddSize (ν : List Nat) : Bool :=
   | [] => false
   | a :: t => t.all (fun x => x == a)
 
-/-- The first-column term `C(c)`: the number of partitions of `c` whose odd parts all have a
-single size (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
+/-- The first-column term `C(c)`: the number of partitions of `c` in which exactly one size
+of odd part occurs (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
 def Ccount (c : Nat) : Nat := ((allParts c).filter oneOddSize).length
 
 /-- The first-column count `[x^c] Σ_{a ≥ 0 even} (O_{>a}(x) − 1) E_{≤a}(x)`: pairs `(U, V)` with

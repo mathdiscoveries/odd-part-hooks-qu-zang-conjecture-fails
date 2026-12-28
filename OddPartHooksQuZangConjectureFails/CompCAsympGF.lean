@@ -35,8 +35,12 @@ Establishes the four analytic ingredients for the generating function
    from `Series.partFPS_remove_list` and finite telescoping; hence
    `P_cplx (Complex.exp (-z)) = Complex.exp (logP z)` for `0 < z.re`, where
    `logP z := ∑' m, Complex.log (1 + Complex.exp (-(m + 1) * z))`.
-2. **Fourier coefficient extraction** on `[-π, π]` for `qodd n`, `Qsum n`, `qodd n - qodd (n - 1)`,
-   and the Laurent remainder `Err_k(n)` of `b(k, n) - b(k + 1, n)`.
+2. **Fourier coefficient extraction** on `[-π, π]`, at any `t > 0`, for `qodd n` and `Qsum n`; for
+   `n ≥ 1` also for `qodd n - qodd (n - 1)`; and for `k, n ≥ 1`, given the marked-row convolution
+   identities for `b(k, n)` and `b(k + 1, n)`, for the coefficient of `x^n` in
+   `P_cplx x * deltaK k x`. Here `deltaK k` subtracts the odd-index terms `DaC k`, `DeC k`, `DfC k`
+   at every `k`; for odd `k ≥ 3` they are the Laurent terms of `R_k - R_{k+1}` at `1`, and the
+   coefficient is the Laurent remainder `Err_k(n)` of `b(k, n) - b(k + 1, n)`.
 3. **First-order Euler–Maclaurin asymptotic** (trapezoid rule + `hasSum_zeta_two`):
    `‖logP z - (π^2 / (12 * z) - Real.log 2 / 2)‖ ≤ ‖z‖` on `0 < z.re`, `|z.im| ≤ z.re`.
 4. **Elementary minor-arc bound** (Dirichlet kernel + Jordan inequality):
@@ -426,7 +430,7 @@ private lemma euler_finite_telescope (N : Nat) (x : ℂ) :
       rw [hodd]
       linear_combination (∏ m ∈ Ico (M + 2) (2 * (M + 1)), (1 - x ^ (m + 1))) * (1 - x ^ (2 * M + 2 + 1)) * hsq
 
-/-- Product-of-(1 - a_k) perturbation bound: `‖∏_{k ∈ s} (1 + a_k) - 1‖ ≤ exp(∑ ‖a_k‖) - 1`. -/
+/-- Perturbation bound for a product of factors `1 + a_k`: `‖∏_{k ∈ s} (1 + a_k) - 1‖ ≤ exp(∑ ‖a_k‖) - 1`. -/
 private lemma norm_prod_one_add_sub_one_le {ι : Type*} (s : Finset ι) (a : ι → ℂ) :
     ‖(∏ k ∈ s, (1 + a k)) - 1‖ ≤ Real.exp (∑ k ∈ s, ‖a k‖) - 1 := by
   classical
@@ -1058,7 +1062,9 @@ lemma continuous_deltaK_circle (k : Nat) {t : ℝ} (ht : 0 < t) :
     (((continuous_const.div (continuous_const.sub hq) hne).add continuous_const).add
       (continuous_const.mul (continuous_const.sub hq)))
 
-/-- Cauchy integral for the Laurent remainder `Err_k(n)`. -/
+/-- Cauchy integral for the coefficient of `x^n` in `P_cplx x * deltaK k x`, where `deltaK k` uses the
+odd-index terms `DaC k`, `DeC k`, `DfC k` at every `k`. For odd `k ≥ 3` this coefficient is the
+Laurent remainder `Err_k(n)`. -/
 theorem errK_eq_integral (k n : Nat) (_hk : 1 ≤ k) (hn : 1 ≤ n) {t : ℝ} (ht : 0 < t)
     (hbk : (Spec.b k n : Int) = Spec.conv (fun m => (Spec.qodd m : Int)) (Spec.ratio k) n)
     (hbk1 : (Spec.b (k + 1) n : Int) = Spec.conv (fun m => (Spec.qodd m : Int)) (Spec.ratio (k + 1)) n) :

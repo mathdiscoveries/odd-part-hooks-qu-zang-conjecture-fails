@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefsRec
 
 /-!
-# Zero-import frozen `Spec` definitions, Part 3: the majorant convolution and the grid (`SpecDefsConv`)
+# Frozen `Spec` definitions, Part 3: the majorant convolution and the grid (`SpecDefsConv`)
 
-Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for Theorems
+Mirror of the Part 3 definitions in `Challenge.lean` for Theorems
 `thm:compC-finite` and `thm:compC-asymp`: the marked-row ratio `R_H = B_H/P` of Equation
 `eq:marked-row` as an explicit coefficient function, the majorant series `V_k` and `G = T V_k`
 of the step-`315` certificate, and the two sides of the even-grid collapse identity.

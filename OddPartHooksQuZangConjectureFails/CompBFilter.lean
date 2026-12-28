@@ -10,10 +10,11 @@ public import OddPartHooksQuZangConjectureFails.CompBDecomp
 /-!
 # Realizability of the corner, first-column and first-row configurations (Companion B)
 
-For `H ≥ c` every configuration counted by `Plin`, `Ccol` and `Rrow` is realizable, so the
-filters of `CompBDecomp.b_decomp` are trivial. At `H = c − 1` (`c ≥ 2`) the first row is still
-exact, the first column loses exactly the configuration `(c − 1, [c], [])` (odd `c`), and the
-corner count exceeds `Plin` by one (even `c`, from `ν = (c/2)`).
+For `H ≥ max(c, 1)` every configuration counted by `Ccol c` and `Rrow (H % 2) c` is realizable, and
+for even `c` the corner configurations are counted by `Plin H c`, so the filters of
+`CompBDecomp.b_decomp` are trivial. At `H = c − 1` (`c ≥ 2`) the first row is still exact, the
+first column loses exactly the configuration `(c − 1, [c], [])` (odd `c`), and the corner count
+exceeds `Plin` by one (even `c`, from `ν = (c/2)`).
 
 Generated and checked by AI systems.
 -/

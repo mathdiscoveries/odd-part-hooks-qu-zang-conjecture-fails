@@ -20,7 +20,8 @@ Proves:
 1. `FkReal_eq_Fk`: `Spec.FkReal k y = Spec.Fk (k : ℝ) (3 / Real.pi ^ 2) y`.
 2. `FkReal_unique_root`: for every `k ≥ 5`, `Spec.FkReal k y = 0` has a unique root `y₀(k)`
    in `[1/2, ∞)`, and `1/2 ≤ y₀(k) ≤ 1`.
-3. `compC_asymp_of_transfer`: given the uniform analytic transfer bound
+3. `compC_asymp_of_transfer`: given `qodd n > 0` for every `n`, and constants `k1 ≥ 5` and
+   `CE > 0` with the uniform analytic transfer bound
    `|2 (b k n - b (k + 1) n) / qodd n - FkReal k (crossingY k n)| ≤ CE / k^3`
    for odd `k ≥ k1` and `crossingY k n ≥ 1/2`, derives the full statement of
    Theorem `thm:compC-asymp` (`Spec.compC_asymp`), including exterior signs, existence
@@ -79,7 +80,7 @@ lemma FkReal_one_neg (k : Nat) (hk : 1 ≤ k) : FkReal k 1 < 0 := by
   have h2 : (0 : ℝ) < 3 / (Real.pi ^ 2 * ((k : ℝ) * ((k : ℝ) + 1))) := by positivity
   linarith
 
-/-- Explicit positive-branch quadratic root of `FkReal k y = 0`. -/
+/-- Positive-branch quadratic formula, which gives a root of `FkReal k y = 0` for `k ≥ 5`. -/
 noncomputable def y0Root (k : Nat) : ℝ :=
   let K : ℝ := (k : ℝ) * ((k : ℝ) + 1)
   ((K - cConst) + Real.sqrt ((K - cConst) ^ 2 - 4 * K * ((k : ℝ) / 2 + 1 / 6))) / (2 * K)
@@ -231,8 +232,9 @@ private lemma exists_in_pos_band (k : Nat) (CW : ℝ) (hk : 5 ≤ k)
     linarith
 
 set_option maxHeartbeats 600000 in
-/-- Main transfer theorem: uniform error bound `|2 D(k,n)/q(n) - F_k(y_n)| ≤ CE / k^3`
-for odd `k ≥ k1` and `y_n ≥ 1/2` implies the full statement of `Spec.compC_asymp`. -/
+/-- Main transfer theorem: if `q(n) > 0` for every `n`, and there are `k1 ≥ 5` and `CE > 0` with the
+uniform error bound `|2 D(k,n)/q(n) - F_k(y_n)| ≤ CE / k^3` for all odd `k ≥ k1` and all `n` with
+`y_n ≥ 1/2`, then the full statement of `Spec.compC_asymp` holds. -/
 theorem compC_asymp_of_transfer
     (hq_pos : ∀ n : Nat, 0 < qodd n)
     (htransfer :

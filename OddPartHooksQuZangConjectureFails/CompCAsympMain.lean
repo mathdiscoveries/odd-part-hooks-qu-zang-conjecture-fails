@@ -42,8 +42,9 @@ open OddPartHooksQuZangConjectureFails.CompCAsympGF
 open OddPartHooksQuZangConjectureFails.CompCAsympSaddle
 
 set_option maxHeartbeats 600000 in
-/-- Uniform transfer estimate `|2 (b(k, n) - b(k + 1, n)) / q(n) - F_k(y_n)| ≤ 10^23 / k^3`
-for every odd `k ≥ 10^30` and every `n` with `y_n = crossingY k n ≥ 1 / 2`. -/
+/-- Uniform transfer estimate: there are `k1 ≥ 5` and `CE > 0` with
+`|2 (b(k, n) - b(k + 1, n)) / q(n) - F_k(y_n)| ≤ CE / k^3` for every odd `k ≥ k1` and every `n`
+with `y_n = crossingY k n ≥ 1 / 2`. The proof takes `k1 = 10^30` and `CE = 10^23`. -/
 theorem compC_transfer_uniform :
     ∃ (k1 : Nat) (CE : ℝ), 5 ≤ k1 ∧ 0 < CE ∧
       ∀ (k : Nat), k % 2 = 1 → k1 ≤ k →
@@ -201,7 +202,8 @@ theorem compC_transfer_uniform :
       _ ≤ (k : ℝ) * (1000000 * (4 / (k : ℝ) ^ 4)) :=
           mul_le_mul_of_nonneg_left (by linarith) (le_of_lt hkpos)
       _ = 4000000 / (k : ℝ) ^ 3 := by field_simp <;> ring
-  -- 4. Exact algebraic identification of 2 * (Da * (1/t + 1/2 + 3/π²) + De + Df * t) with FkReal k y
+  -- 4. Exact algebraic identity: 2 * (Da * (1/t + 1/2 + 3/π²) + De + Df * t) is
+  -- FkReal k y + 1/(12 K² y), where K = k (k + 1)
   have hmain_ident :
       2 * (Da * (1 / t + 1 / 2 + 3 / Real.pi ^ 2) + De + Df * t) - Spec.FkReal k y =
         1 / (12 * ((k : ℝ) * ((k : ℝ) + 1)) ^ 2 * y) := by

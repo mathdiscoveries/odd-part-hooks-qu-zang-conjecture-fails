@@ -19,9 +19,11 @@ working directly over the frozen `Spec` definitions:
 - `q(n) > 0`, since `(1, 1, …, 1)` is an odd-part partition of `n`;
 - from log-concavity of `q` at every `33 ≤ r < n` (Dong and Ji prove it for every `r ≥ 33`),
   the ratio products satisfy `q(m − j) q(n) ≤ q(n − j) q(m)` for `j + 32 ≤ m ≤ n`;
-- the majorant at `n` and the ratio floor give the strict tail sign `D(k, n) < 0` at `n ≥ M`,
-  and with the finite prefix the classification of `n` in the negative set; the global forms
-  over all `n` from the full input `DongJiLogConcave` follow as corollaries;
+- for `k ≥ 1`, `J + 32 ≤ M` and log-concavity of `q` at every `33 ≤ r < n`, the strict ratio
+  floor `C q(M) < qWindow M J` and the majorant at `n ≥ M` give the strict tail sign
+  `D(k, n) < 0`; with `Nstar ≤ M` and the exact prefix below `M` they give the classification of
+  `n` in the negative set; the global forms over all `n`, from the full input `DongJiLogConcave`
+  and the majorant at every `n ≥ M`, follow as corollaries;
 - soundness of the step-`h` backward-difference certificate.
 
 Generated and checked by AI systems.
@@ -218,8 +220,8 @@ theorem compC_neg_set_of_dongJi (hLC : DongJiLogConcave) (k C M J c0 Nstar : Nat
 
 /-! ## Soundness of the step-`h` backward-difference certificate -/
 
-/-- One backward step: if `Δ_h f ≥ 0` on `n ≥ B` and `f ≥ 0` on the block `B − h ≤ n < B`,
-then `f ≥ 0` on `n ≥ B`. -/
+/-- One backward step, for `1 ≤ h ≤ B`: if `Δ_h f ≥ 0` on `n ≥ B` and `f ≥ 0` on the block
+`B − h ≤ n < B`, then `f ≥ 0` on `n ≥ B`. -/
 theorem nonneg_of_bdiff_step (f : Nat → Int) (h B : Nat) (hh : 1 ≤ h) (hB : h ≤ B)
     (hd : ∀ n : Nat, B ≤ n → 0 ≤ bdiff h f n)
     (hblk : ∀ n : Nat, B - h ≤ n → n < B → 0 ≤ f n) :

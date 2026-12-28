@@ -8,14 +8,14 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefsConv
 
 /-!
-# Zero-import frozen `Spec` definitions, Part 3: the Laurent and crossing algebra (`SpecDefsAsymp`)
+# Frozen `Spec` definitions, Part 3: the Laurent and crossing algebra (`SpecDefsAsymp`)
 
-Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for the exact finite identities
-in the proof of Theorem `thm:compC-asymp`: binomial coefficients, the Laurent coefficients
-`A_H`, `e_H`, `f_H` of `R_H` at `q = 1` and their differences `D_a`, `D_e`, `D_f` of Equation
-`eq:laurent`, the model function `F_k(y)` and its second-order root approximation. The crossing
-definitions are generic over any field (core `Lean.Grind.Field`), so they apply to `ℝ` with the
-parameter `c = 3/π²`.
+Mirror of the Part 3 definitions in `Challenge.lean` for the exact finite identities in the proof
+of Theorem `thm:compC-asymp`: binomial coefficients, the expressions `A_H`, `e_H`, `f_H` (for
+`H ≥ 3`, the Laurent coefficients of `R_H` at `q = 1`) and the differences `D_a`, `D_e`, `D_f` of
+Equation `eq:laurent`, the model function `F_k(y)` and its second-order root approximation. The
+crossing definitions are generic over any field (core `Lean.Grind.Field`), so they apply to `ℝ`
+with the parameter `c = 3/π²`.
 
 Generated and checked by AI systems.
 -/

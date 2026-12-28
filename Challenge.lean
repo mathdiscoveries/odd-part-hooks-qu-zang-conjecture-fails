@@ -32,8 +32,8 @@ companion definitions `partsGen`, `allParts`, `pcount`, `Tcount`, `Fcount`, `Pli
 
 Companion Stage-2 additions: the universal part of Theorem `thm:compD` (`U(c) ≥ 0`, the bound
 `U(2s + 1) ≤ p(s) + T(s)`, both endpoint inequalities for `c ≥ 664`, the slopes in `k`, and the
-lifting of the endpoint sign `CompDEndpointAt c` at each complement `c` to every even
-`k ≥ 20`), and the exact implications of Theorem `thm:compC-finite` from its atomic inputs at a
+lifting of the endpoint sign `CompDEndpointAt c` at each complement `c ≥ 1` to every even `k ≥ 20`
+with `k ≥ c`), and the exact implications of Theorem `thm:compC-finite` from its atomic inputs at a
 single `n` (log-concavity of `q` below `n`, the majorant at `n`, the ratio floor and the prefix),
 with the definitions `CompDEndpointAt`, `qodd`, `Qsum`, `qWindow`, `bdiff` and `bdiffIter`.
 
@@ -48,13 +48,14 @@ last generic over an ordered field), with the definitions of `SpecDefsRec`, `Spe
 and `SpecDefsAsymp`.
 
 Companion Stage-4 additions: the periodic-residue tail of the step-`h` majorant certificate of
-Theorem `thm:compC-finite`, for `G_u = T_u V_k` with `T_u = Π_{t < u} (1 − x^{2t+1})^{-1}` and any
-period `h` divisible by `1, 3, …, 2u − 1` (the certificate is `u = 5`, `h = 315`, where
-`Gser 5 = Gmaj`): the decomposition of `Δ_h^{u−1} G_u` into the components
-`B_{u,h} ρ_s/((1 − x^s)(1 − x^h))`, its residue form with periodic parts and slopes, the
-implication from the finite residue checks to the tail hypothesis `htail` of
-`nonneg_of_bdiff_cert`, and the chain from the finite checks to `G_u ≥ 0` and to the majorant,
-with the definitions of `SpecDefsTail`.
+Theorem `thm:compC-finite`, for `u ≥ 1`, `G_u = T_u V_k` with `T_u = Π_{t < u} (1 − x^{2t+1})^{-1}`
+and any period `h ≥ 1` divisible by `1, 3, …, 2u − 1` (the certificate is `u = 5`, `h = 315`, where
+`Gser 5 = Gmaj`): the decomposition of `Δ_h^{u−1} G_u` as `C B_{u,h}/(1 − x^h)` plus the components
+`B_{u,h} ρ_s/((1 − x^s)(1 − x^h))`, and, from any `B ≥ u h + deg ρ` on, its residue form with
+periodic parts and slopes, the implication from the finite residue checks to the tail hypothesis
+`htail` of `nonneg_of_bdiff_cert`, and the chain from these checks, the boundary block and the
+prefix below `B` to `G_u ≥ 0` and, for `k ≥ 1`, to the majorant, with the definitions of
+`SpecDefsTail`.
 
 Generated and checked by AI systems.
 -/
@@ -146,8 +147,8 @@ def oneOddSize (ν : List Nat) : Bool :=
   match ν.filter (fun a => a % 2 == 1) with
   | [] => false
   | a :: t => t.all (fun x => x == a)
-/-- The first-column term `C(c)`: the number of partitions of `c` whose odd parts all have a
-single size (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
+/-- The first-column term `C(c)`: the number of partitions of `c` in which exactly one size
+of odd part occurs (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
 def Ccount (c : Nat) : Nat := ((allParts c).filter oneOddSize).length
 /-- The first-column count `[x^c] Σ_{a ≥ 0 even} (O_{>a}(x) − 1) E_{≤a}(x)`: pairs `(U, V)` with
 `U` a nonempty partition into odd parts `≥ a + 1` and `V` a partition into even parts `≤ a`,
@@ -254,8 +255,8 @@ theorem Plin_odd (H c : Nat) (hH : H % 2 = 1) :
     Plin H c = (pcount (c / 2) : Int) * (((H + 1) / 2 : Nat) : Int) - 2 * (Tcount (c / 2) : Int)
       + (Fcount (c / 2) : Int) := by
   sorry
-/-- The first-column generating-function count equals the number of partitions of `c` whose odd
-parts have one size (OEIS A090868). -/
+/-- The first-column generating-function count equals the number of partitions of `c` in which
+exactly one size of odd part occurs (OEIS A090868). -/
 theorem Ccol_eq_Ccount (c : Nat) : Ccol c = Ccount c := by
   sorry
 /-- **Fixed-complement decomposition.** For `c ≤ H` and `1 ≤ H`,
@@ -645,7 +646,7 @@ theorem root_near_y2 {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLi
     y2 k c - 2 / (k * k * k) ≤ y ∧ y ≤ y2 k c + 2 / (k * k * k) := by
   sorry
 /-- For `k > 0`, `((k + 1)/k) y₂²` expanded in powers of `1/k`; its `1/k²` coefficient is
-`−(7/12 + 2c)` (with `c = 3/π²`, `7/12 + 6/π²`). -/
+`−(7/12 + 2c)` (with `c = 3/π²`, `−(7/12 + 6/π²)`). -/
 theorem nstar_coeff {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α] [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α] (k c : α) (hk : 0 < k) : (k + 1) / k * (y2 k c * y2 k c) = 1 - (7 / 12 + 2 * c) / (k * k) + (1 / 3 - c) / (k * k * k) +
       (c * c + 5 * c / 6 - 11 / 144) / (k * k * k * k) + (c * c - c / 6 + 1 / 144) / (k * k * k * k * k) := by
   sorry

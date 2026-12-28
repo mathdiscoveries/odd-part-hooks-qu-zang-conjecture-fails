@@ -11,14 +11,16 @@ public import OddPartHooksQuZangConjectureFails.Defs
 # Definitions for the fixed-complement decomposition (Companion B)
 
 Pure-`Init` (zero Mathlib imports) computable definitions of the quantities in the
-fixed-complement decomposition `b(H, H + c) = [c even] Plin(H, c) + R_{H mod 2}(c) + C(c)`:
+fixed-complement decomposition `b(H, H + c) = [c even] Plin(H, c) + R_{H mod 2}(c) + C(c)`
+for `H ≥ max(c, 1)`:
 
 - `partsGen`, `allParts`: all partitions of `s` (weakly decreasing lists of positive parts);
 - `pcount`, `Tcount`, `Fcount`: `p(s)`, the total number of parts `T(s)` and
   `F(s) = Σ_{ν ⊢ s} ⌊ℓ(ν)/2⌋`;
-- `Plin H c`: the corner count `Σ_{ν ⊢ c/2} ⌊(H + 1 − ℓ(ν) − 2ν_1)/2⌋` (integer floor);
-- `oneOddSize`, `Ccount`: partitions whose odd parts all have one size (OEIS A090868 for
-  `c ≥ 1`, and `Ccount 0 = 0`);
+- `Plin H c`: the signed sum `Σ_{ν ⊢ c/2} ⌊(H + 1 − ℓ(ν) − 2ν_1)/2⌋` (integer floor), which is the
+  corner count when `c` is even and `H ≥ c`;
+- `oneOddSize`, `Ccount`: partitions in which exactly one size of odd part occurs (OEIS A090868
+  for `c ≥ 1`, and `Ccount 0 = 0`);
 - `Rrow ε c`: the coefficient of `x^c` in
   `Σ_{j ≥ 2} x^{j−1} W_j(x) Σ_{h ≡ j − ε (mod 2)} x^{h(w_j − 1)} / ∏_{i ≤ h}(1 − x^{2i})`,
   read combinatorially: `W_j` enumerates the odd-part partitions `W` with parts `< j`, and the
@@ -68,8 +70,8 @@ def oneOddSize (ν : List Nat) : Bool :=
   | [] => false
   | a :: t => t.all (fun x => x == a)
 
-/-- The first-column term `C(c)`: the number of partitions of `c` whose odd parts all have a
-single size (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
+/-- The first-column term `C(c)`: the number of partitions of `c` in which exactly one size
+of odd part occurs (OEIS A090868 for `c ≥ 1`; `Ccount 0 = 0`). -/
 def Ccount (c : Nat) : Nat := ((allParts c).filter oneOddSize).length
 
 /-- The first-column count `[x^c] Σ_{a ≥ 0 even} (O_{>a}(x) − 1) E_{≤a}(x)`: pairs `(U, V)` with

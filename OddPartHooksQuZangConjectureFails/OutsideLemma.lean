@@ -15,12 +15,12 @@ Proves the four parts of the Outside-Cell Lemma (`lem:outside`) for a cell `(i, 
 odd-part partition `l` of `n`, with complement `c = n - hook l i j`:
 
 - `outside_corner` (a): `c = Σ_{r ≥ 2} (λ_r - 1)`, and `c` is even;
-- `outside_first_row` (b): `c = (j - 1) + Σ_{r ≥ 2} (λ_r - [λ_r ≥ j])`, each row `r ≥ 2`
-  contributing at least `1`;
+- `outside_first_row` (b), for `i = 1` and `j ≥ 2`: `c = (j - 1) + Σ_{r ≥ 2} (λ_r - [λ_r ≥ j])`,
+  each row `r ≥ 2` contributing at least `1`;
 - `outside_first_col` (c): `c = Σ_{r < i} λ_r + Σ_{r > i} (λ_r - 1)`;
 - `outside_interior` (d): `λ_i + (λ'_j - i + 1)(j - 1) ≤ c`, `hook + 2 ≤ c` and `4 ≤ c`;
 
-plus `fails_at_line_iff` (on the line `n = k + 3`, `b(k, n) < b(k + 1, n)` iff `k ≥ 9`) and
+plus `fails_at_line_iff` (for `k ≥ 3` on the line `n = k + 3`, `b(k, n) < b(k + 1, n)` iff `k ≥ 9`) and
 `least_failure_unique` (at `n = 13`, the only even `k ≥ 8`, `k + 1 ≠ 13`, that fails is
 `k = 10`). Everything reduces to the universal outside-cell identity of `Core`.
 

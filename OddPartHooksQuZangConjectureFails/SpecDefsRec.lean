@@ -8,9 +8,9 @@ module
 public import OddPartHooksQuZangConjectureFails.SpecDefs
 
 /-!
-# Zero-import frozen `Spec` definitions, Part 3: the endpoint recurrences (`SpecDefsRec`)
+# Frozen `Spec` definitions, Part 3: the endpoint recurrences (`SpecDefsRec`)
 
-Pure-`Init` mirror of the Part 3 definitions in `Challenge.lean` for Theorem `thm:compD`:
+Mirror of the Part 3 definitions in `Challenge.lean` for Theorem `thm:compD`:
 the coefficient recurrences of `compute_img01_gmp` and the evaluation `img01_eval` in the
 archived checker `verify_marked_positive.c`, written loop for loop as power-series operations.
 Each in-place pass `f[n] += f[n − a]` (ascending `n`) is `divX a`, each pass `f[n] −= f[n − a]`

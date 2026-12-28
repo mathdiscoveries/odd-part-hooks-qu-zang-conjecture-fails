@@ -30,8 +30,8 @@ This file proves, in the pure kernel, that every recurrence computes its enumera
   `ℓ` such parts are `2u + 2y_t` with `y` in the box `boxGen ℓ`, and `invArr ℓ` is the box count
   by the Pascal recurrence `boxFPS_pascal2`;
 - hence `img01 H c = b(H, H + c)` for `H ≥ max(c, 1)` (with Theorem `thm:compB`), the Boolean
-  `endpointCheck c` is equivalent to `CompDEndpointAt c`, and the twenty signs `c ≤ 19` follow by
-  kernel evaluation.
+  `endpointCheck c` is equivalent to `CompDEndpointAt c`, and the nineteen signs `1 ≤ c ≤ 19`
+  follow by kernel evaluation (`c = 0` is trivial).
 
 Generated and checked by AI systems.
 -/
@@ -1171,7 +1171,8 @@ theorem endpointCheck_iff_at (c : Nat) :
       simp
 
 set_option maxRecDepth 100000 in
-/-- The twenty endpoint signs `c ≤ 19`, by kernel evaluation of the recurrences. -/
+/-- The twenty endpoint checks for `c ≤ 19`, including the trivial case `c = 0`, by kernel
+evaluation of the recurrences. -/
 theorem endpointCheck_le19 (c : Nat) (hc : c ≤ 19) : Spec.endpointCheck c = true := by
   interval_cases c <;> decide +kernel
 

@@ -30,11 +30,13 @@ for odd `k ≥ 6`:
    `Complex.norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le`, combined with 1D MVT
    induction on `fwdDiff` to bound `corrOp d z fC ((l+1)*z)`.
 3. Uniform geometric tail bound for arms `a ≥ 6` (`‖∑_{a ∈ Ico 6 H} corrArm H a z‖ ≤ C * H^3 * ‖z‖^3`,
-   proved as `norm_corrTail_le`) on `‖z‖ ≤ 1 / (1000 * H)`.
+   proved as `norm_corrTail_le`) for `0 < z.re` and `‖z‖ ≤ 1 / (1000 * H)`.
 4. Exact order-2 expansion of arms `a = 0..5` (`norm_corrH_taylor`) giving
-   `‖corrH H z - (z + (2 * H - 11) * z^2)‖ ≤ C_corr * H^3 * ‖z‖^3` on `‖z‖ ≤ 1 / (1000 * H)`.
-5. Telescoping of `refH k z - refH (k + 1) z` to 3 terms combined with `CompCAsymp.laurent_Da`,
-   `laurent_De`, `laurent_Df`, yielding:
+   `‖corrH H z - (z + (2 * H - 11) * z^2)‖ ≤ C_corr * H^3 * ‖z‖^3` for `H ≥ 6`, `0 < z.re`
+   and `‖z‖ ≤ 1 / (1000 * H)`.
+5. On the major arc, telescoping of `refH k z - refH (k + 1) z` to 3 terms, whose coefficients are
+   matched directly in `ℂ` with `DaC`, `DeC`, `DfC`; on the minor arc, a separate direct estimate.
+   The two bounds are:
    - `norm_deltaK_major`: `‖deltaK k (exp (-z))‖ ≤ C_R * (k * ‖z‖^2 + k^3 * ‖z‖^3)` for
      odd `k ≥ 6`, `0 < z.re`, `‖z‖ ≤ 1 / (1000 * (k + 1))`.
    - `norm_deltaK_minor`: `‖deltaK k (exp (-t + I * θ))‖ ≤ C_4 * 4^k / t` for
@@ -448,7 +450,8 @@ private lemma corrOp_succ (d : Nat) (z : ℂ) (g : ℂ → ℂ) (s : ℂ) :
     corrOp (d + 1) z g s = corrOp d z g s - Complex.exp (-2 * (d : ℂ) * z) * corrOp d z g (s + z) := rfl
 
 /-- Direct recursive bound on `corrOp d z g` via splitting `I - e^{-2iz} S_z = fwdDiff z + (1 - e^{-2iz}) S_z`:
-by induction on `d`, `‖corrOp d z fC s‖ ≤ ∑_{j ≤ d} d.choose j * (6 * d)^j * (d - j)! * ‖z‖^d`! -/
+by induction on `d ≤ D` with `D` fixed, for `2 * D * ‖z‖ ≤ 1` and `‖s‖ + d * ‖z‖ ≤ 1 / 4`,
+`‖corrOp d z fC s‖ ≤ ∑_{j ≤ d} d.choose j * (6 * D)^j * (d - j)! * ‖z‖^d`. -/
 lemma norm_corrOp_fC_le (D : Nat) {z : ℂ} (hDz : 2 * (D : ℝ) * ‖z‖ ≤ 1) :
     ∀ (d : Nat), d ≤ D → ∀ (s : ℂ), ‖s‖ + (d : ℝ) * ‖z‖ ≤ 1 / 4 →
       ‖corrOp d z fC s‖ ≤
@@ -745,7 +748,8 @@ lemma norm_corrArm_le (H a : Nat) (ha : a < H) {z : ℂ} (hzre : 0 < z.re)
     _ ≤ (500 * (H : ℝ) * ‖z‖) ^ d + (500 * (H : ℝ) * ‖z‖) ^ d := add_le_add hpart1 hpart2
     _ = 2 * (500 * (H : ℝ) * ‖z‖) ^ d := by ring
 
-/-- Tail arms `a ≥ 6` (`d ≥ 3`) sum to at most `10^9 * H^3 * ‖z‖^3` on `‖z‖ ≤ 1 / (1000 * H)`. -/
+/-- For `0 < z.re` and `‖z‖ ≤ 1 / (1000 * H)`, the sum of the tail arms `6 ≤ a < H` (`d ≥ 3`) has norm
+at most `10^9 * H^3 * ‖z‖^3`. -/
 lemma norm_corrTail_le (H : Nat) {z : ℂ} (hzre : 0 < z.re)
     (hz : ‖z‖ ≤ 1 / (1000 * (H : ℝ))) :
     ‖∑ a ∈ Ico 6 H, corrArm H a z‖ ≤ 1000000000 * (H : ℝ) ^ 3 * ‖z‖ ^ 3 := by
@@ -1820,7 +1824,9 @@ theorem norm_corrH_taylor (H : Nat) (hH6 : 6 ≤ H) {z : ℂ} (hzre : 0 < z.re)
 @[expose] noncomputable def DeC (k : Nat) : ℂ := 1 / 2 - DaC k / 2
 @[expose] noncomputable def DfC (k : Nat) : ℂ := -(k : ℂ) / 4 - 1 / 12 - DaC k / 12
 
-/-- The Laurent remainder `Δ_k(q) = (R_k(q) - R_{k+1}(q)) - (D_a/(1 - q) + D_e + D_f (1 - q))`. -/
+/-- The function `Δ_k(q) = (R_k(q) - R_{k+1}(q)) - (D_a/(1 - q) + D_e + D_f (1 - q))`, with the odd-`k`
+formulas for `D_a, D_e, D_f` at every `k`. For odd `k ≥ 3` it is the Laurent remainder of
+`R_k - R_{k+1}` at `q = 1`. -/
 @[expose] noncomputable def deltaK (k : Nat) (q : ℂ) : ℂ :=
   (RH_cplx k q - RH_cplx (k + 1) q) - (DaC k / (1 - q) + DeC k + DfC k * (1 - q))
 

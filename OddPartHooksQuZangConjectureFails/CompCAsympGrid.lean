@@ -20,10 +20,11 @@ import Mathlib.Tactic.Ring
 Evaluates the formal marked-row ratio `Spec.ratio H` as a complex analytic function
 `RH_cplx H q` on the open unit disk `‖q‖ < 1`:
 1. Finite Gaussian binomial polynomial `boxPoly h d Q = ∑_{n ≤ hd} boxCount h d n · Q^n`,
-   its Pascal and ratio identities, `boxPoly h d 1 = (h + d).choose d`, `‖boxPoly h d Q‖ ≤ (h+d).choose d`,
-   and the `q`-binomial theorem `∏_{i < d} (1 - u Q^i) = ∑_{r ≤ d} (-1)^r Q^{r(r-1)/2} G_{r,d-r}(Q) u^r`.
+   its Pascal and ratio identities, `boxPoly h d 1 = (h + d).choose d`, `‖boxPoly h d Q‖ ≤ (h+d).choose d`
+   for `‖Q‖ ≤ 1`, and the `q`-binomial theorem `∏_{i < d} (1 - u Q^i) = ∑_{r ≤ d} (-1)^r Q^{r(r-1)/2} G_{r,d-r}(Q) u^r`.
 2. `HasSum (fun n => (Spec.ratio H n : ℂ) * q ^ n) (RH_cplx H q)` for `‖q‖ < 1`.
-3. Complex even-grid collapse `Q^d G_{l,d}(Q) ∑_{v ≥ 0} Q^{(v+1)(l+1)} (Q^{v+1}; Q)_d = Q^{l+d+1}/(1 - Q^{l+d+1})`.
+3. Complex even-grid collapse `Q^d G_{l,d}(Q) ∑_{v ≥ 0} Q^{(v+1)(l+1)} (Q^{v+1}; Q)_d = Q^{l+d+1}/(1 - Q^{l+d+1})`
+   for `‖Q‖ < 1`.
 4. Exact decomposition `RH_cplx H (exp (-z)) = refH H z + corrH H z` for `0 < z.re`,
    where `refH H z = ∑_{a < H} exp (-2 h'_a z) / (1 - exp (-2 h'_a z))` and `corrH H z` is the
    sum of the alternating difference arms `corrArm H a z`.

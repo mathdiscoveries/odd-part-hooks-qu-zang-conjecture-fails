@@ -10,7 +10,7 @@ public import OddPartHooksQuZangConjectureFails.SpecDefsAsymp
 /-!
 # Laurent-coefficient subtraction and crossing algebra (`CompCAsymp`)
 
-Pure-`Init` proofs (no Mathlib) of the exact finite identities in the proof of Theorem
+Pure-kernel proofs of the exact finite identities in the proof of Theorem
 `thm:compC-asymp`: the Laurent differences `D_a`, `D_e`, `D_f` of Equation `eq:laurent`
 (over `Rat`), and the algebra of the model function `F_k(y)` and its root approximation
 `y_2(k)` (over any core ordered field, so in particular over `ℝ`).
@@ -173,7 +173,7 @@ theorem Fk_half_pos (k c : α) (hk : 3 ≤ k) (_hc0 : 0 ≤ c) (hc1 : c ≤ 1) :
   · grind
   · grind
 
-/-- `y₂(k) ≥ 1/2` for `k ≥ 2` and `c ≤ 1`. -/
+/-- `y₂(k) ≥ 1/2` for `k ≥ 2` and `0 ≤ c ≤ 1`. -/
 theorem y2_half (k c : α) (hk : 2 ≤ k) (_hc0 : 0 ≤ c) (hc1 : c ≤ 1) : 1 / 2 ≤ y2 k c := by
   have hkk : 2 * k ≤ k * k := Lean.Grind.OrderedRing.mul_le_mul_of_nonneg_right hk (by grind)
   have h0 : k ≠ 0 := by grind

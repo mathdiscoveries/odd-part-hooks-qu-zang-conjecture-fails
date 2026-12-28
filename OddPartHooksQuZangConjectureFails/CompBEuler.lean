@@ -81,8 +81,9 @@ theorem sum_take_add_sum_drop (E : List Nat) (m : Nat) :
   rw [List.sum_append] at h
   exact h
 
-/-- Dropping the zeros of `X` and appending `V`: the first `m = ℓ(X)` entries, padded by zeros,
-give back `X`, and the rest is `V` (all entries of `X` are positive when `V ≠ []`). -/
+/-- Dropping the zeros of a weakly decreasing `X` and appending `V`: the first `m = ℓ(X)` entries,
+padded by zeros, give back `X`, and the rest is `V` (all entries of `X` are positive when
+`V ≠ []`). -/
 theorem pad_drop {X V : List Nat} {m : Nat} (hlen : X.length = m) (hpw : X.Pairwise (· ≥ ·))
     (hpos : V ≠ [] → ∀ x ∈ X, 1 ≤ x) :
     (X.filter (fun x => decide (1 ≤ x)) ++ V).drop m = V ∧

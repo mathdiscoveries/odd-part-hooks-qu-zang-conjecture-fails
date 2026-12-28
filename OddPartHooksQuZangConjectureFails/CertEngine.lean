@@ -548,7 +548,7 @@ lemma mem_oddRange {u Dlim a : Nat} (hu : u % 2 = 1) :
     · rintro ⟨i, hi, rfl⟩; omega
     · rintro ⟨ha, h1, h2⟩; exact ⟨(a - u) / 2, by omega, by omega⟩
 
-/-- Exact finite-prefix equality: for `n ≤ Dlim`, `mulFPS (partFPS (oddGeB u)) F n`
+/-- Exact finite-prefix equality: for odd `u` and `n ≤ Dlim`, `mulFPS (partFPS (oddGeB u)) F n`
 equals `(oddRange u Dlim).foldr div1Minus F n`. -/
 theorem mulFPS_oddGe_eq_prefix {u Dlim : Nat} (hu : u % 2 = 1) (F : FPS) {n : Nat} (hn : n ≤ Dlim) :
     mulFPS (partFPS (oddGeB u)) F n = (oddRange u Dlim).foldr div1Minus F n := by

@@ -13,7 +13,7 @@ public import OddPartHooksQuZangConjectureFails.CompCAsymp
 
 Exports the frozen Part 3 statements of `Challenge.lean` for the exact Laurent-coefficient
 subtraction (Equation `eq:laurent`) and the crossing-coefficient algebra of `F_k`, statement for
-statement, delegating to the pure-kernel, Mathlib-free proofs in `CompCAsymp.lean`. The field
+statement, delegating to the pure-kernel proofs in `CompCAsymp.lean`. The field
 statements are generic over a core ordered field, so they instantiate at Mathlib's `ℝ`.
 
 Generated and checked by AI systems.
@@ -91,7 +91,7 @@ theorem root_near_y2 {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLi
   CompCAsymp.root_near_y2 k c y hk hc0 hc1 hy h0
 
 /-- For `k > 0`, `((k + 1)/k) y₂²` expanded in powers of `1/k`; its `1/k²` coefficient is
-`−(7/12 + 2c)` (with `c = 3/π²`, `7/12 + 6/π²`). -/
+`−(7/12 + 2c)` (with `c = 3/π²`, `−(7/12 + 6/π²)`). -/
 theorem nstar_coeff {α : Type} [Lean.Grind.Field α] [LE α] [LT α] [Std.IsLinearOrder α]
     [Std.LawfulOrderLT α] [Lean.Grind.OrderedRing α]
     (k c : α) (hk : 0 < k) :

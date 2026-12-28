@@ -13,9 +13,9 @@ import Mathlib.Tactic.Ring
 /-!
 # Fast pure-kernel evaluation of the 644 endpoint signs of Theorem `thm:compD`
 
-Discharges every remaining finite endpoint `20 ≤ c ≤ 663` of `Spec.CompDEndpointAt c`
-in pure-kernel Lean 4 (`decide +kernel`, zero `sorry`, zero `native_decide`, standard
-axioms only) using three layers:
+Proves the numerical inequalities from which `CompDEndpoints.lean` derives `Spec.CompDEndpointAt c`
+at every remaining finite endpoint `20 ≤ c ≤ 663`, in pure-kernel Lean 4 (`decide +kernel`, zero
+`sorry`, zero `native_decide`, standard axioms only) using three layers:
 
 1. `O(N)` Okasaki-queue recurrence passes (`ListOps.div1MinusList`, `div1PlusList`) and
    strict convolution (`convList`) compute `p(0..331)`, `T(0..331)`, `alt(0..127)`,
