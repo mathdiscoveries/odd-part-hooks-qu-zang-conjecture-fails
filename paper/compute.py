@@ -577,7 +577,7 @@ def emit_compd(e):
     e.emit('compD_kc1', kc + 1, note='least complement left to the external endpoint check')
     e.emit('compD_ext_count', (2 * s0 - 1) - kc, note='endpoint signs 20 <= c <= 663 outside the kernel')
     # The small endpoints c <= 19 of the finite join, re-checked here independently of the
-    # program that first found them (whose even base is k = max(20, c)): D(c, 2c) >= 0 for even
+    # builder's img_tgc.py (whose even base is k = max(20, c)): D(c, 2c) >= 0 for even
     # 2 <= c <= 18 by literal hook enumeration (the witness-box b), and D(20, 20 + c) < 0 for
     # odd c <= 19 through the marked-row series.
     evens = list(range(2, 19, 2))

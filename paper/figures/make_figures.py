@@ -286,14 +286,14 @@ def make_architecture() -> None:
     box(56.6, 22.0, 20.4, 18.7, "Pure-Kernel Lean 4",
         f"12 of 13 main results,\nLemmas 14-16, and structural\nsteps of Theorem 12\n{LEAN_COMPARED} compared theorems\n0 sorry, 0 native_decide\nstandard 3 axioms",
         fc=green_fc, ec=green_ec, title_color=green_tc, lw=1.1)
-    box(56.6, 1.1, 20.4, 18.9, "Independent Checks",
-        "2 blind verifier runs\nreplayed C+GMP verifiers\nhermetic compute.py\nDong-Ji log-concavity\n(Thm 12 only)",
+    box(56.6, 1.1, 20.4, 18.9, "Checks Outside Lean",
+        "2 blind verifier runs\nC+GMP verifiers, rerun by\nthe authoring system\nhermetic compute.py\nDong-Ji log-concavity\n(Thm 12 only)",
         fc=TINT, ec=NAVY, title_color=NAVY, lw=1.0)
     box(80.6, 16.5, 18.6, 24.2, "Main Results",
         "Lean kernel (12):\nResults 1-11 and\nTheorem 13\n\nCertificates + Lean (1):\nTheorem 12\n(odd 3 <= k <= 13)",
         fc=AMBER_BG, ec=GOLD, title_color=DARK_NAVY, lw=1.1)
     box(80.6, 1.1, 18.6, 13.6, "Open Boundary",
-        "far band n > 2k\nfor even k > 60;\nodd 19 <= k < k_0\n(k_0 not explicit)",
+        "far band n > 2k\nfor even k > 60;\nodd 19 <= k < k_0",
         fc="#FDECEC", ec=CRIMSON, title_color=CRIMSON, lw=1.0)
 
     arrow(20.8, 25.5, 24.2, 34.0, green_ec)
