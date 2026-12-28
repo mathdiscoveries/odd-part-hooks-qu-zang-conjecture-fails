@@ -304,7 +304,7 @@
     },
     {
       "key": "compD_kc",
-      "note": "input_param: largest complement whose endpoint sign is evaluated in the kernel (compD_endpoint_le19)",
+      "note": "input_param: upper limit of the kernel theorem compD_endpoint_le19",
       "raw": "19"
     },
     {
@@ -314,7 +314,7 @@
     },
     {
       "key": "enum_nmax",
-      "note": "input_param: enumeration ceiling of the C audit",
+      "note": "input_param: largest n enumerated by replay/verify_diagrams.py",
       "raw": "35"
     },
     {
@@ -420,7 +420,7 @@
     "compD_ext_count": {
       "auxiliary": false,
       "key": "compD_ext_count",
-      "note": "endpoint signs 20 <= c <= 663 outside the kernel",
+      "note": "number of endpoint signs 20 <= c <= 663, proved in the kernel by compD_endpoint; verify_marked_positive.c checks 1 <= c <= 663 separately",
       "ratio": null,
       "raw": "644",
       "tex": "644",
@@ -447,7 +447,7 @@
     "compD_kc": {
       "auxiliary": false,
       "key": "compD_kc",
-      "note": "input_param: largest complement whose endpoint sign is evaluated in the kernel (compD_endpoint_le19)",
+      "note": "input_param: upper limit of the kernel theorem compD_endpoint_le19",
       "ratio": null,
       "raw": "19",
       "tex": "19",
@@ -456,7 +456,7 @@
     "compD_kc1": {
       "auxiliary": false,
       "key": "compD_kc1",
-      "note": "least complement left to the external endpoint check",
+      "note": "first complement of the remaining kernel block (compD_endpoint)",
       "ratio": null,
       "raw": "20",
       "tex": "20",
@@ -528,7 +528,7 @@
     "enum_nmax": {
       "auxiliary": false,
       "key": "enum_nmax",
-      "note": "input_param: enumeration ceiling of the C audit",
+      "note": "input_param: largest n enumerated by replay/verify_diagrams.py",
       "ratio": null,
       "raw": "35",
       "tex": "35",

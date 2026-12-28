@@ -6,12 +6,12 @@
  *   - Cross-checks Method B against Methods A1 & A2 (diagrams_n35.json) on 1 <= k <= 35, 0 <= n <= 35.
  *   - Verifies IMG01 on all 16,470 pairs (1 <= H <= 180, 0 <= c <= H, n <= 360) and
  *     exact sharpness defect on H = c - 1 (2 <= c <= 180): +1 for even c, -1 for odd c.
- *   - Verifies IMG01 even-offset finite checks: v(m) >= 0 (3 <= m <= 35), rational constant
- *     3825/10976, and base checks s = 1..7 (ties exclusively at (3,2) and (4,4)).
+ *   - Verifies IMG01 even-offset finite checks: v(m) >= 0 (3 <= m <= 35), and D(k,k+2s) >= 0 for
+ *     1 <= s <= 90, 2s <= k <= 180 (ties exclusively at (k,c) = (3,2) and (4,4)).
  *   - Verifies C(c) against ALL 14,572 positive entries of official OEIS b090868.txt (exact GMP).
  *   - Verifies TGC01: divisor sum = 199 (1 <= j <= 63) + 8*tau(j) <= sigma(j) (64 <= j <= 10000),
  *     exact finite join for c = 1..663 at both parities (exact GMP), full half-band wedge
- *     (20 <= k <= 198 even, 1 <= c <= k, 9,900 pairs) + small even rows k = 2..18,
+ *     (20 <= k <= 198 even, 1 <= c <= k, 9,810 pairs) + small even rows k = 10..18,
  *     and boundary breakdown at c = k+1, k+2 (including tie D(22,45)=0 and failure D(24,49)=-40).
  */
 
@@ -527,7 +527,7 @@ int main(int argc, char **argv) {
     }
     printf("[PASS] IMG01 sharpness verified on H = c - 1 for all 2 <= c <= %d (+1 even c, -1 odd c).\n", MAX_H);
 
-    /* IMG01 even-offset finite checks: v(m) >= 0 for 3 <= m <= 35, constant 3825/10976, s = 1..7 ties */
+    /* IMG01 even-offset finite checks: v(m) >= 0 for 3 <= m <= 35, then D(k, k+2s) >= 0 for s = 1..90 with its ties */
     for (int m = 3; m <= 35; m++) {
         int sig = 0, div = 0, d_o = 0, d_2m1 = 0;
         for (int d = 1; d <= m; d++) {
@@ -635,7 +635,7 @@ int main(int argc, char **argv) {
     }
     printf("[PASS] TGC01 finite join verified for all 1 <= c <= %d (both parities + k=c even endpoints).\n", TGC_MAX_C);
 
-    /* 5. TGC01 full half-band wedge (20 <= k <= 198 even, 1 <= c <= k, 9,900 pairs) */
+    /* 5. TGC01 full half-band wedge (20 <= k <= 198 even, 1 <= c <= k, 9,810 pairs) */
     int wedge_pairs = 0;
     for (int k = 20; k <= 198; k += 2) {
         for (int c = 1; c <= k; c++) {

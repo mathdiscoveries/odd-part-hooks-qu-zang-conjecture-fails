@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Generate all four 300-DPI figures for odd-part-hooks-qu-zang-conjecture-fails Draft 4.
+"""Generate the four 300-DPI figures of the paper on odd-part hook counts.
 
-All numerical curves and points are computed directly by exact integer arithmetic
-from the marked-row generating function (Eq. (2)) and direct Young-diagram
-enumeration of OddPart(n). Zero hardcoded approximations.
+The curves of the fixed-complement figure (b(H, H + c) and D(k, n)/q(n)) are computed here
+from the marked-row generating function (Eq. (2)) in exact integer arithmetic. The certificate
+rows and the odd-k thresholds are transcribed from Tables 2 and 3 and from Section 4 of the
+paper. The first panel of the page-one graphic plots the two formulas of Theorem 2.
 """
 
 from __future__ import annotations
@@ -101,7 +102,8 @@ def b_series(H: int, N: int) -> list[int]:
 
 
 # Kernel certificates cert8, ..., cert60: (k, c_max, cnt, u, prefix N = 3(e+u), A, e+u,
-# min of F'(s) over even s in [e+u, N]), as recomputed by compute.py (Table 2).
+# min of F'(s) over even s in [e+u, N]), transcribed from Table 2 of the paper. There u is given
+# by the Lean certificates and compute.py computes the other columns from it.
 CERT_ROWS = [
     (8, 0, 0, 11, 60, 3, 20, 9),
     (10, 5, 2, 11, 66, 6, 22, 13),
@@ -146,7 +148,7 @@ ODD_SIDE = [
 ]
 
 
-# Lean coverage of the Draft 4 main results (trust-boundary.json).
+# Lean coverage of the main results (trust-boundary.json).
 LEAN_MAIN = (12, 13)
 COMPB_LEAN = True
 # Theorems compared between Challenge.lean and Solution.lean (comparator.json).

@@ -22,9 +22,9 @@
  *        - Stepwise odd-part restoration & tail absorption (min_tail >= neg_mass from e + u onward)
  *        - Explicit audit of tight k = 18 absorption + exact match of restored failure sets
  *   5. Companion IMG02:
- *        - Exhaustive exact D(k, n) for odd k = 3, 5, 7, 9, 11, 13 through n = 30000
+ *        - Signs of the exact D(k, n) for odd k = 3, 5, 7, 9, 11, 13 at every 0 <= n <= 30000
  *        - Exact last-crossing starts N*(k) = 82, 587, 2202, 5908, 13009, 25122
- *        - Direct check of Dong-Ji log-concavity q(s)^2 >= q(s-1)q(s+1) for 33 <= s <= 30000 (and s=32 fails)
+ *        - Direct check of Dong-Ji log-concavity q(s)^2 >= q(s-1)q(s+1) for 33 <= s <= 29999 (81999 with --side-15-17; s=32 fails)
  *        - Exact all-n tail certificates via h = 315 periodic-slope + boundary induction for k = 3..13
  *        - Exact rational Laurent coefficients D_a, D_e, D_f (3 <= k <= 30) and quadratic -2 (6 <= k <= 30)
  *        - Optional labelled side check (--side-15-17): odd k = 15 (n <= 50000) and k = 17 (n <= 82000).

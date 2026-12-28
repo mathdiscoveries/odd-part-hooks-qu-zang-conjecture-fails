@@ -1,4 +1,4 @@
-"""Hermetic exact computation of every computed number in the Draft 4 manuscript.
+"""Hermetic exact computation of every computed number in the manuscript.
 
 Run standalone (`python3 compute.py`) in an isolated staging directory; it reads nothing and emits
 every computed value, number string and generated table row through `ouropen_emit`.
@@ -416,14 +416,16 @@ def emit_core(e):
     e.emit('qz_b3_82', b3, note='b(3,82), recomputed (Qu--Zang Theorem 1.4)')
     e.emit('qz_b4_82', b4, note='b(4,82), recomputed (Qu--Zang Theorem 1.4)')
     # Total number of odd-part partitions enumerated for 0 <= n <= 35.
-    nmax = e.emit('enum_nmax', 35, note='input_param: enumeration ceiling of the C audit')
+    nmax = e.emit('enum_nmax', 35, note='input_param: largest n enumerated by replay/verify_diagrams.py')
     e.emit('enum_total', sum(len(odd_parts_enum(n)) for n in range(nmax + 1)),
            note='sum of q(n) over 0 <= n <= 35')
 
 
 # Parameters (u, A, T_A) of the 27 kernel certificates cert8, ..., cert60 (BandCert fields
 # u, A, TA in Certs1.lean, Certs2.lean and Cert30.lean, ..., Cert60.lean), transcribed as given
-# witnesses; compute.py re-derives every printed column from u and replays the conditions.
+# witnesses. None of the three is derived here: compute.py takes u and T_A as inputs, compares A
+# with the negative mass it computes from u, and tests the inequalities on the finite prefix
+# s <= 3 (e + u). The other columns of Table 2 are computed from the given u.
 KCERT = {
     8: (11, 3, 14), 10: (11, 6, 18), 12: (11, 12, 26), 14: (13, 22, 32),
     16: (15, 44, 38), 18: (17, 85, 44), 20: (21, 150, 48), 22: (25, 272, 54),
@@ -573,9 +575,10 @@ def emit_compd(e):
     e.emit('compD_c0', 2 * s0, note='complement cutoff 2 s0')
     e.emit('compD_c1', 2 * s0 - 1, note='largest odd complement of the finite join')
     e.emit('compD_c2', 2 * s0 - 2, note='largest even complement of the finite join')
-    kc = e.emit('compD_kc', 19, note='input_param: largest complement whose endpoint sign is evaluated in the kernel (compD_endpoint_le19)')
-    e.emit('compD_kc1', kc + 1, note='least complement left to the external endpoint check')
-    e.emit('compD_ext_count', (2 * s0 - 1) - kc, note='endpoint signs 20 <= c <= 663 outside the kernel')
+    kc = e.emit('compD_kc', 19, note='input_param: upper limit of the kernel theorem compD_endpoint_le19')
+    e.emit('compD_kc1', kc + 1, note='first complement of the remaining kernel block (compD_endpoint)')
+    e.emit('compD_ext_count', (2 * s0 - 1) - kc, note='number of endpoint signs 20 <= c <= 663, proved in the kernel by compD_endpoint; '
+                'verify_marked_positive.c checks 1 <= c <= 663 separately')
     # The small endpoints c <= 19 of the finite join, re-checked here independently of the
     # builder's img_tgc.py (whose even base is k = max(20, c)): D(c, 2c) >= 0 for even
     # 2 <= c <= 18 by literal hook enumeration (the witness-box b), and D(20, 20 + c) < 0 for
@@ -594,7 +597,7 @@ def emit_compd(e):
 
 
 def emit_odd(e):
-    """Odd-k negative sets, the Dong--Ji ratio floor and Table 2."""
+    """Odd-k negative sets, the Dong--Ji ratio floor and Table 3."""
     n_hi = e.emit('odd_prefix', 30000, note='input_param: exact prefix of the odd-k theorem')
     jmax = e.emit('dj_jmax', 4000, note='input_param: truncation of the ratio sum')
     cconst = e.emit('odd_C', 190, note='input_param: constant C of the 315-period majorant')
