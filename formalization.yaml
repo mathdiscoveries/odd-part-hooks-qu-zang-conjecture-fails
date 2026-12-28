@@ -106,6 +106,175 @@ sources:
     location: "https://oeis.org/A090868"
     relationship: background
     note: "Sequence matching the first-column count C(c) (Spec.Ccount) for c >= 1."
+  - title: "Distribution properties for t-hooks in partitions"
+    authors:
+      - "William Craig"
+      - "Anna Pun"
+    id: "arXiv:2006.13446"
+    type: paper
+    location: "https://arxiv.org/abs/2006.13446"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Distributions of Hook lengths in integer partitions"
+    authors:
+      - "Michael Griffin"
+      - "Ken Ono"
+      - "Wei-Lun Tsai"
+    id: "arXiv:2201.06630"
+    type: paper
+    location: "https://arxiv.org/abs/2201.06630"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the coefficients of $q$-series and modular forms"
+    authors:
+      - "William Craig"
+    id: "arXiv:2211.05072"
+    type: paper
+    location: "https://arxiv.org/abs/2211.05072"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook lengths in self-conjugate partitions"
+    authors:
+      - "Tewodros Amdeberhan"
+      - "George E. Andrews"
+      - "Ken Ono"
+      - "Ajit Singh"
+    id: "arXiv:2312.02933"
+    type: paper
+    location: "https://arxiv.org/abs/2312.02933"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Distribution of hooks in self-conjugate partitions"
+    authors:
+      - "William Craig"
+      - "Ken Ono"
+      - "Ajit Singh"
+    id: "arXiv:2406.09059"
+    type: paper
+    location: "https://arxiv.org/abs/2406.09059"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook length biases for self-conjugate partitions and partitions with distinct odd parts"
+    authors:
+      - "Catherine Cossaboom"
+    id: "arXiv:2406.18480"
+    type: paper
+    location: "https://arxiv.org/abs/2406.18480"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook length inequalities for $t$-regular partitions in the $t$-aspect"
+    authors:
+      - "Gurinder Singh"
+      - "Rupam Barman"
+    id: "arXiv:2410.15088"
+    type: paper
+    location: "https://arxiv.org/abs/2410.15088"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On hook length biases in $t$-regular partitions"
+    authors:
+      - "Rupam Barman"
+      - "Pankaj Jyoti Mahanta"
+      - "Gurinder Singh"
+    id: "arXiv:2412.00973"
+    type: paper
+    location: "https://arxiv.org/abs/2412.00973"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The inequality on the number of $1$-hooks, $2$-hooks and $3$-hooks in $t$-regular partitions"
+    authors:
+      - "Hongshu Lin"
+      - "Wenston J. T. Zang"
+    id: "arXiv:2504.21655"
+    type: paper
+    location: "https://arxiv.org/abs/2504.21655"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Proof of Singh and Barman's conjecture on hook length biases"
+    authors:
+      - "Hongshu Lin"
+      - "Wenston J. T. Zang"
+    id: "arXiv:2510.19185"
+    type: paper
+    location: "https://arxiv.org/abs/2510.19185"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook-Length Biases in $t$-regular partitions"
+    authors:
+      - "Manjil P. Saikia"
+      - "Prabal Talukdar"
+    id: "arXiv:2601.05592"
+    type: paper
+    location: "https://arxiv.org/abs/2601.05592"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Inequalities for the number of $t$-hooks in two partition classes arising from sum-product identities"
+    authors:
+      - "Aritram Dhar"
+      - "Byungchan Kim"
+      - "Eunmi Kim"
+      - "Ae Ja Yee"
+    id: "arXiv:2603.01112"
+    type: paper
+    location: "https://arxiv.org/abs/2603.01112"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook Length Biases in $t$-Core Partitions"
+    authors:
+      - "Nayandeep Deka Baruah"
+      - "Hirakjyoti Das"
+      - "Pankaj Jyoti Mahanta"
+      - "Manjil P. Saikia"
+    id: "arXiv:2603.10140"
+    type: paper
+    location: "https://arxiv.org/abs/2603.10140"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference (2026) surfaced in bib, litsearch."
+  - title: "Inequalities and asymptotics for hook numbers in two partition functions of MacMahon and Andrews"
+    authors:
+      - "Rupam Barman"
+      - "Archit Deb"
+      - "Sayantan Ghorai"
+    id: "arXiv:2610.33791"
+    type: paper
+    location: "https://arxiv.org/abs/2610.33791"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Local Limit Theorems for Hook Lengths in Partitions"
+    authors:
+      - "Tapas Bhowmik"
+      - "Wei-Lun Tsai"
+    id: "doi:10.1007/s00026-024-00737-8"
+    type: paper
+    location: "https://doi.org/10.1007/s00026-024-00737-8"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Hook length inequalities for t-regular partitions in the t-aspects: Part II"
+    authors:
+      - "Rupam Barman"
+      - "Pankaj Jyoti Mahanta"
+      - "Gurinder Singh"
+    id: "doi:10.1007/s40993-025-00669-z"
+    type: paper
+    location: "https://doi.org/10.1007/s40993-025-00669-z"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

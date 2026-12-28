@@ -28,6 +28,22 @@ lake build
 - **A. Knopfmacher and N. Robbins**, *"Identities for the total number of parts in partitions of integers"* (`https://combinatorialpress.com/um/vol67/`) — Utilitas Mathematica 67 (2005), 9-18 (Introduction, p. 1 of preprint): derives the divisor-count convolution s(n) = sum_{i=1}^{n} d(i) p(n - i) for total parts in unrestricted partitions, matched by Spec.Tcount_eq_sum_tau (used in the divisor-cutoff lemma; no claims are made regarding other results of the paper or priority).
 - **P. Erdos**, *"On an elementary proof of some asymptotic formulas in the theory of partitions"* (`doi:10.2307/1968802`) — Annals of Mathematics 43 (1942), no. 3, 437-450 (p. 437, Eq. (2)): states and proves by multiplicity counting the divisor-sum convolution n p(n) = sum_{j=1}^{n} sigma(j) p(n - j), matched by Spec.mul_pcount_eq_sum_sigma (used in the divisor-cutoff lemma; no claims are made regarding other results of the paper or priority).
 - **V. Jovovic**, *"OEIS A090868: Number of partitions of n such that the set of odd parts has only one element"* (`https://oeis.org/A090868`) — Sequence matching the first-column count C(c) (Spec.Ccount) for c >= 1.
+- **William Craig and Anna Pun**, *"Distribution properties for t-hooks in partitions"* (`arXiv:2006.13446`) — Background prior-work reference surfaced in litsearch.
+- **Michael Griffin, Ken Ono, and Wei-Lun Tsai**, *"Distributions of Hook lengths in integer partitions"* (`arXiv:2201.06630`) — Background prior-work reference surfaced in litsearch.
+- **William Craig**, *"On the coefficients of $q$-series and modular forms"* (`arXiv:2211.05072`) — Background prior-work reference surfaced in litsearch.
+- **Tewodros Amdeberhan, George E. Andrews, Ken Ono, and Ajit Singh**, *"Hook lengths in self-conjugate partitions"* (`arXiv:2312.02933`) — Background prior-work reference surfaced in litsearch.
+- **William Craig, Ken Ono, and Ajit Singh**, *"Distribution of hooks in self-conjugate partitions"* (`arXiv:2406.09059`) — Background prior-work reference surfaced in litsearch.
+- **Catherine Cossaboom**, *"Hook length biases for self-conjugate partitions and partitions with distinct odd parts"* (`arXiv:2406.18480`) — Background prior-work reference surfaced in litsearch.
+- **Gurinder Singh and Rupam Barman**, *"Hook length inequalities for $t$-regular partitions in the $t$-aspect"* (`arXiv:2410.15088`) — Background prior-work reference surfaced in litsearch.
+- **Rupam Barman, Pankaj Jyoti Mahanta, and Gurinder Singh**, *"On hook length biases in $t$-regular partitions"* (`arXiv:2412.00973`) — Background prior-work reference surfaced in litsearch.
+- **Hongshu Lin and Wenston J. T. Zang**, *"The inequality on the number of $1$-hooks, $2$-hooks and $3$-hooks in $t$-regular partitions"* (`arXiv:2504.21655`) — Background prior-work reference surfaced in litsearch.
+- **Hongshu Lin and Wenston J. T. Zang**, *"Proof of Singh and Barman's conjecture on hook length biases"* (`arXiv:2510.19185`) — Background prior-work reference surfaced in litsearch.
+- **Manjil P. Saikia and Prabal Talukdar**, *"Hook-Length Biases in $t$-regular partitions"* (`arXiv:2601.05592`) — Background prior-work reference surfaced in litsearch.
+- **Aritram Dhar, Byungchan Kim, Eunmi Kim, and Ae Ja Yee**, *"Inequalities for the number of $t$-hooks in two partition classes arising from sum-product identities"* (`arXiv:2603.01112`) — Background prior-work reference surfaced in litsearch.
+- **Nayandeep Deka Baruah, Hirakjyoti Das, Pankaj Jyoti Mahanta, and Manjil P. Saikia** (2026), *"Hook Length Biases in $t$-Core Partitions"* (`arXiv:2603.10140`) — Background prior-work reference (2026) surfaced in bib, litsearch.
+- **Rupam Barman, Archit Deb, and Sayantan Ghorai**, *"Inequalities and asymptotics for hook numbers in two partition functions of MacMahon and Andrews"* (`arXiv:2610.33791`) — Background prior-work reference surfaced in litsearch.
+- **Tapas Bhowmik and Wei-Lun Tsai**, *"Local Limit Theorems for Hook Lengths in Partitions"* (`doi:10.1007/s00026-024-00737-8`) — Background prior-work reference surfaced in litsearch.
+- **Rupam Barman, Pankaj Jyoti Mahanta, and Gurinder Singh**, *"Hook length inequalities for t-regular partitions in the t-aspects: Part II"* (`doi:10.1007/s40993-025-00669-z`) — Background prior-work reference surfaced in litsearch.
 
 ## Provenance and Review Status
 
