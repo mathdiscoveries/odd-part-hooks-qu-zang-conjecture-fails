@@ -91,7 +91,7 @@ import OddPartHooksQuZangConjectureFails
 #print axioms OddPartHooksQuZangConjectureFails.Spec.FkReal_unique_root
 #print axioms OddPartHooksQuZangConjectureFails.Spec.compC_asymp
 
--- Full public-declaration coverage closure
+-- Supporting theorem and lemma queries
 #print axioms OddPartHooksQuZangConjectureFails.Cert30.band_30
 #print axioms OddPartHooksQuZangConjectureFails.Cert30.cert30_valid
 #print axioms OddPartHooksQuZangConjectureFails.Cert32.band_32

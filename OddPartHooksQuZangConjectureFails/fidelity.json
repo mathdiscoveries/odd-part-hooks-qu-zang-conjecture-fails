@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "c241ac010ee5658be3100acea5b8a2c159727455441c0aa45bfcb201489b84e5",
+  "sources_sha256": "a474642480672444d14a47eac73c792637a11aee63c684aa2b9bb919f00cd652",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -1797,5 +1797,6 @@
       "justification": "The ordered-field estimates use k > 0, giving nonzero 2k and k². The definition itself imposes no such bound."
     }
   ],
-  "external_hypotheses": []
+  "external_hypotheses": [],
+  "shipped_source_files": 67
 }
