@@ -1,9 +1,11 @@
-"""Hermetic exact computation of every computed number in the manuscript.
+"""Recompute the generated tables and values without manuscript data.
 
-Run standalone (`python3 compute.py`) in an isolated staging directory; it reads nothing and emits
-every computed value, number string and generated table row through `ouropen_emit`.
+Run python3 compute.py beside ouropen_emit.py in an isolated directory to
+write numbers.json for the generated macros. The certificate checks use
+exact integers. The asymptotic comparisons use floating point. Separate
+programs supply the side thresholds and verifier statistics.
 The helper functions reproduce the manuscript's exact hook-length tables; the
-first block reproduces the Section 1 witness box line for line and runs its asserts.
+Section 1 functions match the box, with assertions in run_witness_box().
 """
 
 # Standard Library
@@ -13,7 +15,7 @@ import math
 from ouropen_emit import Emitter
 
 
-# --- Section 1 witness box (verbatim copy of the manuscript's Python box) ---
+# --- Section 1 witness box ---
 def odd_parts(n, m=None):
   if n == 0: return [[]]
   m = n if m is None else min(n, m)
@@ -359,7 +361,12 @@ def D_diff_from_q(k: int, q_arr: list[int], N: int) -> list[int]:
 
 
 def odd_threshold(k_odd: int, q_arr: list[int]) -> tuple[int, int]:
-    """Compute exact (c_circ(k), N*(k)) from scratch for odd k <= 13."""
+    """Estimate the near endpoint and crossing for k in {3,5,7,9,11,13}.
+
+    The finite prefix must reach the crossing and contain a near failure.
+    The first component uses offsets below 30 and before the candidate
+    crossing. Certifying the tail requires a separate argument.
+    """
     nmax = min(len(q_arr) - 1, int(1.03 * (math.pi ** 2 / 12.0) * (k_odd ** 3) * (k_odd + 1)) + 120)
     D = D_diff_from_q(k_odd, q_arr, nmax)
     last_nonneg = max(n for n in range(nmax + 1) if D[n] >= 0)
@@ -371,7 +378,7 @@ def odd_threshold(k_odd: int, q_arr: list[int]) -> tuple[int, int]:
 
 # --- Manuscript value emission ---
 def even_ks(lo, hi):
-    """Even integers lo <= k <= hi."""
+    """Return lo, lo + 2, ... through hi. Callers here start at even lo."""
     return list(range(lo, hi + 1, 2))
 
 

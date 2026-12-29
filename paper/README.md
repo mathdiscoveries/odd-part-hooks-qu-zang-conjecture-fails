@@ -4,7 +4,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact computation of every computed number in the manuscript. | Sections 1, 3, 4, 7 | 3 s |
+| `paper/compute.py` | Recompute the generated tables and values without manuscript data. | Sections 1, 3, 4, 7 | 3 s |
 | `paper/figures/make_figures.py` | Generate the four 300-DPI figures of the paper on odd-part hook counts. | Section 7 | 4 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 | `paper/replay/replay.sh` | Deterministic replay of the exact verifiers (Methods A, B and C). | Section 4 | not run for this page |
@@ -26,7 +26,7 @@ Go to the folder of a program and start it there with `python3`. The programs wi
 They need Python 3 and matplotlib, numpy.
 The programs in C need a C compiler.
 
-These files belong to the edition 2026-12-28-v8 of the paper.
+These files belong to the edition 2026-12-28-v9 of the paper.
 
 ## Checksums
 

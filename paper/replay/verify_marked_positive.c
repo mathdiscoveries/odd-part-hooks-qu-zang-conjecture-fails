@@ -660,7 +660,7 @@ int main(int argc, char **argv) {
         }
     }
     assert(wedge_pairs == 9810);
-    printf("[PASS] TGC01 half-band wedge verified on all %d pairs (even 20 <= k <= 198, 1 <= c <= k; + 90 pairs for even 2 <= k <= 18 = 9900 total).\n", wedge_pairs);
+    printf("[PASS] TGC01 half-band wedge verified on all %d pairs (even 20 <= k <= 198, 1 <= c <= k).\n", wedge_pairs);
 
     /* Check small even rows k = 10, 12, 14, 16, 18 within 1 <= c <= k */
     const int small_k[5] = {10, 12, 14, 16, 18};

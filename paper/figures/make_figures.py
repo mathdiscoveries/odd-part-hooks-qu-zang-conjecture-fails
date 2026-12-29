@@ -315,7 +315,9 @@ def make_architecture() -> None:
 
 
 def make_bands_and_certs() -> None:
-    """Section 4 figure: c_max(k) vs k-1 and log-scale certificate absorption margin."""
+    """Figure 2 in Section 3 compares endpoints and counts with k-1
+    and shows certificate margins.
+    """
     fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(6.40, 2.15), dpi=300)
     fig.subplots_adjust(left=0.09, right=0.98, top=0.87, bottom=0.20, wspace=0.31)
 
@@ -380,7 +382,9 @@ def make_bands_and_certs() -> None:
 
 
 def make_complement_and_odd() -> None:
-    """Section 4 figure: Fixed-complement law (Thm 10) and odd-k universal curve (Thm 13)."""
+    """Figure 3 in Section 3 shows fixed complements and odd-k scaling,
+    discussed in Section 4.
+    """
     fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(6.40, 2.15), dpi=300)
     fig.subplots_adjust(left=0.09, right=0.98, top=0.87, bottom=0.20, wspace=0.31)
 
