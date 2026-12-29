@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-title: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
+title: "Hooks in odd-part partitions: Qu-Zang Conjecture 1.7 fails for every even k >= 10 (least witness b(10,13) = 5 < 6 = b(11,13)), with exact failure bands"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

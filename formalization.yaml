@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
+  name: "Hooks in odd-part partitions: Qu-Zang Conjecture 1.7 fails for every even k >= 10 (least witness b(10,13) = 5 < 6 = b(11,13)), with exact failure bands"
   description: "Let b(k,n) count hook-length-k cells across odd-part partitions of n. Qu and Zang conjectured b(k,n) >= b(k+1,n) for even k >= 8 and n != k+1 (Conjecture 1.7). This fails for even k >= 10: b(k,k+3) = 5 and b(k+1,k+3) = ⌊(k+3)/2⌋ for k >= 3; least counterexample (even k >= 8, n != k+1): b(10,13) = 5 < 6 = b(11,13). For n != k+1, it holds at k = 8, and even 10 <= k <= 60 fail exactly when n = k+c (c odd, 3 <= c <= c_{max}(k)). Companions prove a fixed-complement decomposition of b(H,H+c) via OEIS A090868, the near-band parity law for even k >= 20 and 1 <= c <= k (including c = 1, n = k+1), exact negative sets for odd 3 <= k <= 13, and the uniform odd-k crossing asymptotic N^*(k) = (π^2/12)k^3(k+1)(1 - (7/12 + 6/π^2)/k^2 + O(1/k^3)). Lean 4 proves 12 of 13 main results unconditionally (83 compared theorems). Classifying the six negative sets for k∈{3,5,7,9,11,13}, including their infinite tails, uses external certificates and Dong-Ji log-concavity. https://mathdiscoveries.org/results/odd-part-hooks-qu-zang-conjecture-fails"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05A17", "11P82", "68V15"]
 
 sources:
-  - title: "Refuting Qu-Zang Conjecture 1.7 on Odd-Part Partition Hooks: Exact Failure Bands, Complement Laws, and Crossings"
+  - title: "Hooks in odd-part partitions: Qu-Zang Conjecture 1.7 fails for every even k >= 10 (least witness b(10,13) = 5 < 6 = b(11,13)), with exact failure bands"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24745020"

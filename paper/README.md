@@ -6,7 +6,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 | --- | --- | --- | --- |
 | `paper/compute.py` | Recompute the generated tables and values without manuscript data. | Sections 1, 3, 4, 7 | 3 s |
 | `paper/figures/make_figures.py` | Generate the four 300-DPI figures of the paper on odd-part hook counts. | Section 7 | 4 s |
-| `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
+| `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 | `paper/replay/replay.sh` | Deterministic replay of the exact verifiers (Methods A, B and C). | Section 4 | not run for this page |
 | `paper/replay/verify_diagrams.py` | Methods A1 & A2: - Method A1: Direct recursive enumeration of OddPart(n) with Young diagram conjugate hook lengths h(i,j) = lambda_i - j + lambda'_j - i + 1. | not named in the text | not run for this page |
 | `paper/replay/verify_marked_positive.c` | Method B + IMG01 + TGC01 + OEIS A090868: - Method B: Strictly nonnegative, zero-cancellation marked-cell generating product for 1 <= k <= 181, 0 <= n <= 365 (exact 64-bit/128-bit integer arithmetic with explicit overflow assertions, NO Craig-Dawsey-Han / Theorem 3.1). | Sections 3, 4 | not run for this page |
@@ -23,14 +23,14 @@ Programs may also serve as cross-checks. A cross-check repeats a result establis
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+The Python import scan found matplotlib, numpy.
 The programs in C need a C compiler.
 
 These files belong to the edition 2026-12-28-v9 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `345f1fe051b6850ce36af269db2d3ef4dd26b4e352672dd8c72146e7f28ee5ff`; of this copy: `f061be18fed34c07f75e5aa3e87fdf6faf08524083c236f33b2114f645ac7d52`.
-- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
+- `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.
