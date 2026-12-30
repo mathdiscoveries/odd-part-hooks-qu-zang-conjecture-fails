@@ -298,7 +298,7 @@ automation:
   spend_usd: "not tracked"
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
-  divergences: "Spec.laurent_De and Spec.laurent_Df are proved as algebraic differences of laurentE and laurentF for all k >= 1, while the companion paper identifies laurentE and laurentF with the Laurent coefficients of R_H for H >= 3 (not at H = 1). All ordered-field crossing lemmas (Spec.Fk_quadratic through Spec.crossing_main) match Lemma 16 of the companion paper at their exact stated domains."
+  divergences: "Spec.laurent_De and Spec.laurent_Df are proved as algebraic differences of laurentE and laurentF for all k >= 1, while the companion paper identifies laurentE and laurentF with the Laurent coefficients of R_H for H >= 3 (laurentE disagrees at H = 1, and laurentF disagrees at H = 1, 2). All ordered-field crossing lemmas (Spec.Fk_quadratic through Spec.crossing_main) match Lemma 16 of the companion paper at their exact stated domains."
 
 review:
   status: agent-reviewed
@@ -430,7 +430,7 @@ alignment:
     - name: "laurent_De"
       informal: "Algebraic constant-term difference: for every k >= 1, laurentE k - laurentE (k + 1) = 1/2 - D_a/2 (equals the constant Laurent coefficient D_e of R_k - R_{k+1} for H >= 3 by the written expansion; not at H = 1)."
     - name: "laurent_Df"
-      informal: "Algebraic linear-term difference: for every k >= 1, laurentF k - laurentF (k + 1) = -k/4 - (3 + (-1)^k)/24 - D_a/12 (equals the linear Laurent coefficient D_f of R_k - R_{k+1} for H >= 3 by the written expansion; not at H = 1)."
+      informal: "Algebraic linear-term difference: for every k >= 1, laurentF k - laurentF (k + 1) = -k/4 - (3 + (-1)^k)/24 - D_a/12 (equals the linear Laurent coefficient D_f of R_k - R_{k+1} for k >= 3 by the written expansion; not at k = 1, 2)."
     - name: "Fk_quadratic"
       informal: "Quadratic form of F_k(y) over any ordered field: for k > 0, c, and y != 0, k(k+1)y * F_k(y) = -(k(k+1)y^2 - (k(k+1) - c)y + (k/2 + 1/6))."
     - name: "Fk_half_pos"

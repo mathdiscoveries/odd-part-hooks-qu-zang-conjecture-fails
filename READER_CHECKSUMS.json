@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "Challenge.lean",
-      "source_sha256": "9550f7e1978a746d4adbf29bce1eb03ed4b62cf25f9621fc0f72dedf8f4f3b74",
+      "source_sha256": "d3d7cc889e564febd3963195fcebc332dbbd622b3c6d3cb094ea1885b674ec65",
       "source_lines": 831,
-      "reader_sha256": "9550f7e1978a746d4adbf29bce1eb03ed4b62cf25f9621fc0f72dedf8f4f3b74",
+      "reader_sha256": "d3d7cc889e564febd3963195fcebc332dbbd622b3c6d3cb094ea1885b674ec65",
       "reader_lines": 831,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "295c5d12a69dacb2d8e5af0e0ee378ccc58eb9ebf52fec4bfc6b0e1541467304",
@@ -4873,12 +4873,12 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/SpecDefsAsymp.lean",
-      "source_sha256": "b813e0dec0d07892835ffd7cae2c204108a1a5b23c4b238ef608ff0a6f7526fb",
+      "source_sha256": "150ba3bf5cb392e48258fdd8e68e20df2d313baeb3eef25473bb4c25401f3e82",
       "source_lines": 66,
-      "reader_sha256": "b813e0dec0d07892835ffd7cae2c204108a1a5b23c4b238ef608ff0a6f7526fb",
+      "reader_sha256": "150ba3bf5cb392e48258fdd8e68e20df2d313baeb3eef25473bb4c25401f3e82",
       "reader_lines": 66,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "cbf81bc20c57503a6782838bb57a0f4a1d72eff07ade386e560eecbda7fbdb83",
+      "dossier_sha256": "b813e0dec0d07892835ffd7cae2c204108a1a5b23c4b238ef608ff0a6f7526fb",
       "dossier_code_sha256": "410202d60c0630041a6d10199f0d6bbeaa597b8c469e1f9a48869c14eb5d1a85",
       "dossier_doc_slots": [
         [
@@ -4943,6 +4943,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "b813e0dec0d07892835ffd7cae2c204108a1a5b23c4b238ef608ff0a6f7526fb",
         "cbf81bc20c57503a6782838bb57a0f4a1d72eff07ade386e560eecbda7fbdb83",
         "1170032f5cab5002b0006838102b71a6500a254f59a1ee0f72ff06e98268a6ef"
       ]
@@ -5839,15 +5840,15 @@
       "path": "OddPartHooksQuZangConjectureFails/fidelity.json",
       "source_sha256": "ef7f0e6025b9cdae5347931803960463f95b21b0c7189b1a1ec6a7669234c203",
       "source_lines": 1903,
-      "reader_sha256": "b1279b8090fa5d7a35fa4160ea9032633eb3a8401f7a1f0b5cedbe5f354d2820",
+      "reader_sha256": "a0ebbe7aee17ba8139fa8b9c3c2a768400645b52047ba0f023d75580a3b40cdf",
       "reader_lines": 1802,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/receipt.json",
-      "source_sha256": "df04779feaedc735c7a79ad1e6cdb13c17c9472f080d38367d0f36ad109b5ede",
-      "source_lines": 16364,
-      "reader_sha256": "5349ba6b2d89b48b19f0d2e42ba06308095c77cb6488e6f6667b9277f6bd65be",
+      "source_sha256": "61c92d4e43bf360a522de6a531b2cf4a62e09971e1aa7b087e4d8889bd5de74c",
+      "source_lines": 16366,
+      "reader_sha256": "69ae60da1bc7a78464c860789d5e726af915dc765a0c49d179dc986fb964b3ab",
       "reader_lines": 14796,
       "summary": "standalone reader metadata export"
     },
@@ -5861,9 +5862,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "7ef622372d7e8a808f7493a18a40b9ec5993aa24ff7b814df8aca091d466cf59",
+      "source_sha256": "3f81637466d827a8321c6320958397d323c61313fc7363de673f4c6b299329b7",
       "source_lines": 482,
-      "reader_sha256": "9f140e673e28b892b00da02e8b7d8ae9c4cd5e632b2c2b94b4c8ac8c6d47448a",
+      "reader_sha256": "646fd64362dffe8104026b972e9fbe6165024927013269e75373e0927ec480cf",
       "reader_lines": 479,
       "summary": "standalone reader metadata export"
     },

@@ -39,7 +39,7 @@ def laurentA (H : Nat) : Rat :=
 /-- The rational expression `e_H = −(H + A_H)/2`; equals the constant Laurent coefficient of `R_H` at `q = 1` for `H ≥ 3` by the written expansion (not at `H = 1`). -/
 def laurentE (H : Nat) : Rat := -((H : Rat) + laurentA H) / 2
 
-/-- The rational expression `f_H = 1 + (H² − ⌊H²/4⌋)/6 − A_H/12`; equals the linear Laurent coefficient of `R_H` at `q = 1` for `H ≥ 3` by the written expansion (not at `H = 1`). -/
+/-- The rational expression `f_H = 1 + (H² − ⌊H²/4⌋)/6 − A_H/12`; equals the linear Laurent coefficient of `R_H` at `q = 1` for `H ≥ 3` by the written expansion (not at `H = 1, 2`). -/
 def laurentF (H : Nat) : Rat :=
   1 + ((H * H - H * H / 4 : Nat) : Rat) / 6 - laurentA H / 12
 
