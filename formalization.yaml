@@ -428,7 +428,7 @@ alignment:
     - name: "laurent_Da"
       informal: "Leading Laurent residue difference: for every k >= 1, laurentA k - laurentA (k + 1) = (-1)^k / (2k(k + 1)) (matching the residue D_a of R_k - R_{k+1} and Craig-Dawsey-Han / Qu-Zang Eq. (3.8))."
     - name: "laurent_De"
-      informal: "Algebraic constant-term difference: for every k >= 1, laurentE k - laurentE (k + 1) = 1/2 - D_a/2 (equals the constant Laurent coefficient D_e of R_k - R_{k+1} for H >= 3 by the written expansion; not at H = 1)."
+      informal: "Algebraic constant-term difference: for every k >= 1, laurentE k - laurentE (k + 1) = 1/2 - D_a/2 (equals the constant Laurent coefficient D_e of R_k - R_{k+1} for k >= 3 by the written expansion; not at k = 1)."
     - name: "laurent_Df"
       informal: "Algebraic linear-term difference: for every k >= 1, laurentF k - laurentF (k + 1) = -k/4 - (3 + (-1)^k)/24 - D_a/12 (equals the linear Laurent coefficient D_f of R_k - R_{k+1} for k >= 3 by the written expansion; not at k = 1, 2)."
     - name: "Fk_quadratic"
