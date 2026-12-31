@@ -289,7 +289,7 @@ def make_architecture() -> None:
         f"12 of 13 main results,\nLemmas 14-16, and structural\nsteps of Theorem 12\n{LEAN_COMPARED} compared theorems\n0 sorry, 0 native_decide\nstandard 3 axioms",
         fc=green_fc, ec=green_ec, title_color=green_tc, lw=1.1)
     box(56.6, 1.1, 20.4, 18.9, "Checks Outside Lean",
-        "2 blind verifier runs\nC+GMP verifiers, rerun by\nthe authoring system\nhermetic compute.py\nDong-Ji log-concavity\n(Thm 12 only)",
+        "C+GMP verifiers, rerun by\nthe authoring system\nhermetic compute.py\nDong-Ji log-concavity\n(Thm 12 only)",
         fc=TINT, ec=NAVY, title_color=NAVY, lw=1.0)
     box(80.6, 16.5, 18.6, 24.2, "Main Results",
         "Lean kernel (12):\nResults 1-11 and\nTheorem 13\n\nCertificates + Lean (1):\nTheorem 12\n(odd 3 <= k <= 13)",
