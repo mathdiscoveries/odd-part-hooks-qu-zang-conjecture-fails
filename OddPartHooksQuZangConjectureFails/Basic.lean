@@ -30,7 +30,7 @@ public import OddPartHooksQuZangConjectureFails.Cert60
 # Qu–Zang Conjecture 1.7 fails (`OddPartHooksQuZangConjectureFails`)
 
 Pure-kernel Lean 4 proofs of the first seven frozen statements in `Challenge.lean`
-(parts (i)–(iv) of `theoretician/note-d1.md`), with zero `sorry`, zero
+(the core parts (i)–(iv)), with zero `sorry`, zero
 `native_decide`, zero external hypotheses, and standard axioms only.
 
 Generated and checked by AI systems.

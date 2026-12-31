@@ -6,11 +6,11 @@ Authors: Tyler B. Hughes
 module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 /-!
-# Frozen statements: Qu–Zang Conjecture 1.7 fails (note D1, core parts (i)–(iv))
+# Frozen statements: Qu–Zang Conjecture 1.7 fails (core parts (i)–(iv))
 
-Frozen Spec for pod `odd-part-hooks-qu-zang-conjecture-fails`, from
-`theoretician/note-d1.md` (draft 2, commit 16eefde3), Sections 1–2, parts (i)–(iv) of the
-aligned statement, extended through unconditional `thm:compD` and `thm:compC-asymp`.
+Frozen statements for `odd-part-hooks-qu-zang-conjecture-fails`: the core parts (i)–(iv), which are
+the witness, the line `n = k + 3`, the least failure and the exact bands with the case `k = 8`,
+extended through unconditional `thm:compD` and `thm:compC-asymp`.
 It imports only `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` (for `ℝ`, `Real.pi`,
 and `Real.sqrt`) and is not part of the library; `SpecDefs*.lean` carry the exact same
 definitions, and the library's statements are compared against this file.
@@ -105,8 +105,8 @@ theorem conjecture17_false : ¬ Conjecture17 := by
 theorem least_failure (k n : Nat) (he : k % 2 = 0) (hk : 8 ≤ k) (hn : n ≠ k + 1)
     (hfail : b k n < b (k + 1) n) : 13 ≤ n := by
   sorry
-/-- The certified band ends `c_max(k)` for even `8 ≤ k ≤ 60` (note D1 §2 (iv); falsify-ZL
-`band-all.log`). Other arguments map to `0` and are never used. -/
+/-- The certified band ends `c_max(k)` for even `8 ≤ k ≤ 60`, proved in theorem `bands`
+(part (iv)). Other arguments map to `0` and are never used. -/
 def cmax : Nat → Nat
   | 8 => 0 | 10 => 5 | 12 => 7 | 14 => 9 | 16 => 13 | 18 => 15 | 20 => 19 | 22 => 21
   | 24 => 25 | 26 => 29 | 28 => 33 | 30 => 39 | 32 => 43 | 34 => 47 | 36 => 53 | 38 => 57

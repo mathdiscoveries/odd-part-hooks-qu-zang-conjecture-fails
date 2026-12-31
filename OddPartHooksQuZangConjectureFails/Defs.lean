@@ -8,7 +8,8 @@ module
 /-!
 # Shared definitions for `OddPartHooksQuZangConjectureFails`
 
-Computable definitions of `theoretician/note-d1.md` (Draft 2, 16eefde3), Section 1.
+Computable definitions of the odd-part partitions, their hook lengths, the count `b(k, n)`,
+Conjecture 1.7 and the band ends `c_max(k)`.
 This module uses only Lean core (zero Mathlib imports). The generator `gen` recurses on its fuel,
 and no other definition here is recursive. The auxiliary predicate `IsOddPartition` has no
 counterpart in `Challenge.lean`.
@@ -61,8 +62,8 @@ def b (k n : Nat) : Nat := ((oddParts n).map (fun l => (hooks l).count k)).sum
 def Conjecture17 : Prop :=
   ∀ k n : Nat, k % 2 = 0 → 8 ≤ k → n ≠ k + 1 → b (k + 1) n ≤ b k n
 
-/-- The certified band ends `c_max(k)` for even `8 ≤ k ≤ 60` (note D1 §2 (iv); falsify-ZL
-`band-all.log`). Other arguments map to `0` and are never used. -/
+/-- The certified band ends `c_max(k)` for even `8 ≤ k ≤ 60`, proved in theorem `bands`
+(part (iv)). Other arguments map to `0` and are never used. -/
 def cmax : Nat → Nat
   | 8 => 0 | 10 => 5 | 12 => 7 | 14 => 9 | 16 => 13 | 18 => 15 | 20 => 19 | 22 => 21
   | 24 => 25 | 26 => 29 | 28 => 33 | 30 => 39 | 32 => 43 | 34 => 47 | 36 => 53 | 38 => 57

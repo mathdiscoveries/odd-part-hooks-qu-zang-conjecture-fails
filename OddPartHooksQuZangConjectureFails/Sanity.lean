@@ -881,8 +881,8 @@ theorem tailPer_pos_def :
     [1, 2, 4, 6, 26, 36].map (Spec.tailPer 315) = [1, 2, 4, 2, 26, 4] := by decide +kernel
 theorem tailPer_neg_def : Spec.tailPer 315 6 ≠ 6 := by decide +kernel
 
-/-- `tailScale 315 k` for the eight certified `k` is the `P_lcm` printed by the external
-verifier. -/
+/-- `tailScale 315 k` for the eight certified `k` is the `P_lcm` that the C program
+`paper/replay/verify_thm31_certs.c` prints when it is run with `--side-15-17`. -/
 theorem tailScale_pos_def :
     Spec.tailScale 1 1 = 4 ∧
       [3, 5, 7, 9, 11, 13, 15, 17].map (Spec.tailScale 315) =

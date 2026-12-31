@@ -17,7 +17,7 @@ import Mathlib.Tactic.Linarith
 # Formal power series and marked-cell generating function for `OddPartHooksQuZangConjectureFails`
 
 Proves the Craig–Dawsey–Han / Qu–Zang marked-row generating function identity
-in pure `FPS := Nat → Int` form (note D1 §7.1, Eq. 7.1):
+in pure `FPS := Nat → Int` form (called Eq. (7.1) in this file):
 
   `B_H = oddPartsFPS * ∑_{A=0}^{H-1} ∑_{r=0}^{⌊A/2⌋} (-1)^r div1Minus (2*(h+1+r)) (...)`
 

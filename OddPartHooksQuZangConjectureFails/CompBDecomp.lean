@@ -21,7 +21,7 @@ above the marked row, the `H − 1 − A` leg rows `M` and the rows `L` below th
   `colList c` (the triples `(a, U, V)` counted by `Ccol c`);
 - first row beyond the corner: `j ≥ 2`, `U = []`; in bijection with the realizable part of
   `rowList (H % 2) c` (the triples `(j, W, e)` counted by `Rrow (H % 2) c`);
-- interior: `j ≥ 2`, `U ≠ []`; empty when `c ≤ H + 1` (note D1, Lemma 1(d)).
+- interior: `j ≥ 2`, `U ≠ []`; empty when `c ≤ H + 1` (part (d) of the Outside-Cell Lemma).
 
 Generated and checked by AI systems.
 -/

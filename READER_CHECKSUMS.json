@@ -12,9 +12,9 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "d3d7cc889e564febd3963195fcebc332dbbd622b3c6d3cb094ea1885b674ec65",
+      "source_sha256": "32610d9f545f2deff32deaf33649b8eebcf5115fc9032d54b7073913e30202d0",
       "source_lines": 831,
-      "reader_sha256": "d3d7cc889e564febd3963195fcebc332dbbd622b3c6d3cb094ea1885b674ec65",
+      "reader_sha256": "32610d9f545f2deff32deaf33649b8eebcf5115fc9032d54b7073913e30202d0",
       "reader_lines": 831,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "295c5d12a69dacb2d8e5af0e0ee378ccc58eb9ebf52fec4bfc6b0e1541467304",
@@ -998,12 +998,12 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/Basic.lean",
-      "source_sha256": "9e308d3e0a37233bb21deb34eec21a9d48774397cbc26315d5e831d253c9063e",
+      "source_sha256": "c34db167ef864a599e907851506979acb0fccd179f1b091d9ffc74411081bac2",
       "source_lines": 139,
-      "reader_sha256": "9e308d3e0a37233bb21deb34eec21a9d48774397cbc26315d5e831d253c9063e",
+      "reader_sha256": "c34db167ef864a599e907851506979acb0fccd179f1b091d9ffc74411081bac2",
       "reader_lines": 139,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "ce02175e4f9db054ec6e22e726e0c6c4db0e640f30cd7db99478727f7237411e",
+      "dossier_sha256": "9e308d3e0a37233bb21deb34eec21a9d48774397cbc26315d5e831d253c9063e",
       "dossier_code_sha256": "94599a1c69e85f4d4972f8dced5a00941285c5f31ba8f6f818dafb553d383efe",
       "dossier_doc_slots": [
         [
@@ -1048,6 +1048,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "9e308d3e0a37233bb21deb34eec21a9d48774397cbc26315d5e831d253c9063e",
         "ce02175e4f9db054ec6e22e726e0c6c4db0e640f30cd7db99478727f7237411e",
         "bcdcc9371ae630191596ca2f1ee64b6a64aff2ab62c65e5b3d7ab36cb4b9daaa"
       ]
@@ -1695,12 +1696,12 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/CompBDecomp.lean",
-      "source_sha256": "04c93aa4732b647a7a319b62886c4979efd99b7c66cb4f7c4ecc0c635c8c0286",
+      "source_sha256": "17fca0b04d5778ec81d85662462c6958d65801579c631ce92c4abc972d95a212",
       "source_lines": 719,
-      "reader_sha256": "04c93aa4732b647a7a319b62886c4979efd99b7c66cb4f7c4ecc0c635c8c0286",
+      "reader_sha256": "17fca0b04d5778ec81d85662462c6958d65801579c631ce92c4abc972d95a212",
       "reader_lines": 719,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "53c08a3db62468697bf35667d927d2651850f8c148e8d55faf705cca6904a810",
+      "dossier_sha256": "04c93aa4732b647a7a319b62886c4979efd99b7c66cb4f7c4ecc0c635c8c0286",
       "dossier_code_sha256": "57685c4eecd662b995eeda59821149173748f5d803b7fa9f2998087a37106909",
       "dossier_doc_slots": [
         [
@@ -1820,6 +1821,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "04c93aa4732b647a7a319b62886c4979efd99b7c66cb4f7c4ecc0c635c8c0286",
         "53c08a3db62468697bf35667d927d2651850f8c148e8d55faf705cca6904a810",
         "4768f851d8bba5d97ec2fdb4106414ad9dd3ed943642d57f3356665832d370b0"
       ]
@@ -3920,12 +3922,12 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/Defs.lean",
-      "source_sha256": "9fe75b0be4f8b6ef9adbdc0e1a04889090deeebbfac5f8409d0679d65e3e4a27",
-      "source_lines": 72,
-      "reader_sha256": "9fe75b0be4f8b6ef9adbdc0e1a04889090deeebbfac5f8409d0679d65e3e4a27",
-      "reader_lines": 72,
+      "source_sha256": "fa5ca87bfc65d9adaebaa7586db93331bb197d9f9c470c12c9e1d68812b97b4d",
+      "source_lines": 73,
+      "reader_sha256": "fa5ca87bfc65d9adaebaa7586db93331bb197d9f9c470c12c9e1d68812b97b4d",
+      "reader_lines": 73,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "1029006b68305a37cb898f34953068e75d0d99b3ce8ba33f9e6e82d5ed4fee8d",
+      "dossier_sha256": "9fe75b0be4f8b6ef9adbdc0e1a04889090deeebbfac5f8409d0679d65e3e4a27",
       "dossier_code_sha256": "81d2b013dbba0095dbe7e67fb1bb9ddb9aeaa43365fddbf0350ce473b97132d5",
       "dossier_doc_slots": [
         [
@@ -3985,6 +3987,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "9fe75b0be4f8b6ef9adbdc0e1a04889090deeebbfac5f8409d0679d65e3e4a27",
         "1029006b68305a37cb898f34953068e75d0d99b3ce8ba33f9e6e82d5ed4fee8d",
         "36f4a0e4865fd51670f2aba5d002822090a570972a9dfb50740fadb25fdd817b"
       ]
@@ -4233,9 +4236,9 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/Sanity.lean",
-      "source_sha256": "415555ef463658a24e174ca0e09f192b8898dbea962f183c6671efdddf47cc3e",
+      "source_sha256": "f4fdb44c25ddef0f452f44832b9f6ec9de2c9570d0d9aa1f25105cb1bd4c9be8",
       "source_lines": 1055,
-      "reader_sha256": "415555ef463658a24e174ca0e09f192b8898dbea962f183c6671efdddf47cc3e",
+      "reader_sha256": "f4fdb44c25ddef0f452f44832b9f6ec9de2c9570d0d9aa1f25105cb1bd4c9be8",
       "reader_lines": 1055,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "13fdd9bb8ee2a3108d4f514322c4aab5a36c8632214b13c79cbf72db4dde4cda",
@@ -4549,12 +4552,12 @@
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/Series.lean",
-      "source_sha256": "645e9d963eab3dd1e1dc59978b6fa900d7308016c20793246a8b976589a7738e",
+      "source_sha256": "da1932f14f56055ee27cf460e09030635044831e0337ae8735e1a72ef4a238f9",
       "source_lines": 2119,
-      "reader_sha256": "645e9d963eab3dd1e1dc59978b6fa900d7308016c20793246a8b976589a7738e",
+      "reader_sha256": "da1932f14f56055ee27cf460e09030635044831e0337ae8735e1a72ef4a238f9",
       "reader_lines": 2119,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "d6c7c8ba5819ad85aac2c574f204c50d1f41407a282945bec1333eb7d0cc1b3a",
+      "dossier_sha256": "645e9d963eab3dd1e1dc59978b6fa900d7308016c20793246a8b976589a7738e",
       "dossier_code_sha256": "e8a78656a66cdf2f17ce0d597e6b0b7f8caff6a2de221d3ea655c0e9dce42ae1",
       "dossier_doc_slots": [
         [
@@ -4679,18 +4682,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "645e9d963eab3dd1e1dc59978b6fa900d7308016c20793246a8b976589a7738e",
         "d6c7c8ba5819ad85aac2c574f204c50d1f41407a282945bec1333eb7d0cc1b3a",
         "f136097d25330f07461d58467380331bee7ad481b62ae592efcb0bd7ef6a500d"
       ]
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/SpecDefs.lean",
-      "source_sha256": "fa9e004b04075ff0cd75a4d7350ec728757d1efc2b272b7af62fef4f944365dc",
+      "source_sha256": "70466b43300f53c59c067e7b0c4755b2c79fe425e8b472f243cba1f69a520e88",
       "source_lines": 189,
-      "reader_sha256": "fa9e004b04075ff0cd75a4d7350ec728757d1efc2b272b7af62fef4f944365dc",
+      "reader_sha256": "70466b43300f53c59c067e7b0c4755b2c79fe425e8b472f243cba1f69a520e88",
       "reader_lines": 189,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "561dc6078080be3673b6423e64bf7ccd75af96b196af5aac19c5e19a020cc05d",
+      "dossier_sha256": "fa9e004b04075ff0cd75a4d7350ec728757d1efc2b272b7af62fef4f944365dc",
       "dossier_code_sha256": "e4501c357237e403484914f8928dc85aae57370366a7539d99837063f46a39f6",
       "dossier_doc_slots": [
         [
@@ -4875,6 +4879,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "fa9e004b04075ff0cd75a4d7350ec728757d1efc2b272b7af62fef4f944365dc",
         "561dc6078080be3673b6423e64bf7ccd75af96b196af5aac19c5e19a020cc05d",
         "73eed15d5fded2714b36a1e9e01bab63f6d8cb95ed767d0aaaaee017fcda2190"
       ]
@@ -5848,15 +5853,15 @@
       "path": "OddPartHooksQuZangConjectureFails/fidelity.json",
       "source_sha256": "ef7f0e6025b9cdae5347931803960463f95b21b0c7189b1a1ec6a7669234c203",
       "source_lines": 1903,
-      "reader_sha256": "a0ebbe7aee17ba8139fa8b9c3c2a768400645b52047ba0f023d75580a3b40cdf",
+      "reader_sha256": "e3d8a89e47ed1527df4a42a94029fe0d82260e39e12e47c89d4b8fe3dfb78c0c",
       "reader_lines": 1802,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OddPartHooksQuZangConjectureFails/receipt.json",
-      "source_sha256": "0b91ccb32bd369ed06c7ac0eab223b735283e2e38bdda8e024208e12d23671d9",
-      "source_lines": 16366,
-      "reader_sha256": "69ae60da1bc7a78464c860789d5e726af915dc765a0c49d179dc986fb964b3ab",
+      "source_sha256": "de5263a7db29910596c64af9bc06d6fab8c40fbc8bd9bd7204a98f5f39fc53d9",
+      "source_lines": 16372,
+      "reader_sha256": "ac99c577125f6306f6604a5c8112385083f81835aa5011413105728fdf985240",
       "reader_lines": 14796,
       "summary": "standalone reader metadata export"
     },
@@ -5870,9 +5875,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "6e1206243b277b56bc32f1f72cab3dbb765d48f3de33ad2f33c57403dcc478c9",
+      "source_sha256": "c5cf40f9b5300337cdf3de43bd668c8b2ba569733d7b2dc78ae6899be8551990",
       "source_lines": 482,
-      "reader_sha256": "3289922d3660bd10b2d04f0a58e1863d5d3c074c257e79adbabbd7c89edfcce2",
+      "reader_sha256": "94be588754870770dfca2af4a1491b76a4128e8ebe36b024497708401387b184",
       "reader_lines": 479,
       "summary": "standalone reader metadata export"
     },
