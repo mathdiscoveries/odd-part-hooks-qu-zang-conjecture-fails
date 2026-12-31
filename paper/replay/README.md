@@ -7,6 +7,13 @@ certificates for all large n in exact arithmetic. For the six odd k it also scan
 signs of D(k, n) for 0 <= n <= 30,000. The inequality 2K D(k, n) <= C q(n) - Q_1(n) is
 evaluated at each of these n by `compute.py`, not by the C program.
 
+**Which tables are compared.** In `verify_thm31_certs.c`, the header
+(lines 7–9) and the table-loading comment (line 1234) refer to two linked
+checks. Method C reads only Method B's `method_b_table.bin` and compares
+29,646 entries for 1 <= k <= 81 and 0 <= n <= 365. The comparison with
+Methods A1/A2 in `diagrams_n35.json` is made by `verify_marked_positive.c`
+(Method B) for 1 <= k <= 35 and 0 <= n <= 35 (1,260 entries).
+
 **Which statement rests on them.** The theorem on the complete negative sets for
 odd k in {3, 5, 7, 9, 11, 13} (`thm:compC-finite`): the finite scans to
 n = 30,000 and the certificates for the rest.

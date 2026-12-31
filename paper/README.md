@@ -4,7 +4,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Recompute the generated tables and values without manuscript data. | Sections 1, 3, 4, 7 | 4 s |
+| `paper/compute.py` | Recompute the generated tables and values without manuscript data. | Sections 1, 3, 4, 7 | 3 s |
 | `paper/figures/make_figures.py` | Generate the four 300-DPI figures of the paper on odd-part hook counts. | Section 7 | 5 s |
 | `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 | `paper/replay/replay.sh` | Deterministic replay of the exact verifiers (Methods A, B and C). | Sections 4, 7 | not run for this page |
@@ -35,7 +35,9 @@ The programs in C need a C compiler.
 
 A folder that the paper names is here inside `paper/`: `replay/` is `paper/replay/`.
 
-These files belong to the edition 2026-12-30-v10 of the paper.
+These files belong to the edition 2026-12-31-v9 of the paper.
+<!-- One edition, two numbers: readers count the editions that were published, the folder below is numbered by draft. -->
+<!-- edition folder 2026-12-31-v11 -->
 
 ## Checksums
 

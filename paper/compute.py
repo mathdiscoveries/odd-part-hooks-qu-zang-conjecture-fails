@@ -170,14 +170,19 @@ _CERT_CACHE: dict[int, tuple[int, int, int, int, int, int, int]] = {}
 
 def kernel_cert_row(k: int, u: int, a_bound: int,
                     t_a: int) -> tuple[int, int, int, int, int, int, int]:
-    """Replay the absorption conditions of a kernel certificate on an explicit prefix.
+    """Check selected absorption conditions on a finite prefix.
 
     F' = (R_k - R_{k+1}) / prod_{odd a < u} (1 - q^a), the series that `checkBandCert`
     builds (the base set S_0 and the chain of added parts only split this product).
     Returns (c_max, cnt, A_mass, e_plus_u, min over even s in [e + u, N] of F'(s), N, ok),
-    where N = 3 (e + u) is the stated finite prefix and ok records every kernel condition
-    on that prefix: negative indices odd, mass equal to the bound A, max N < e + u,
-    F'(s) >= A for even s >= e + u and for all s >= T_A, and F'(s) >= 0 elsewhere.
+    where N = 3 * (k + 1 + u). For the supplied triple (u, A, T_A), ok checks
+    that the negative indices are odd, start at e = k + 1 and lie below e + u,
+    and that the observed negative mass equals A. Through N it also checks
+    F'(s) >= A for even s >= e + u and for all s >= T_A, and nonnegativity
+    outside the negative set. Lean requires mass at most A and also checks
+    certificate fields and prefix conditions omitted here, including the
+    signs of D in checkDPrefix. The cache is keyed only by k and assumes
+    one fixed triple per k.
     """
     if k in _CERT_CACHE:
         return _CERT_CACHE[k]
